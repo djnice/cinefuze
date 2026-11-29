@@ -11,7 +11,13 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.6:** **lyrics from the internet** (lrclib.net, synced, for tracks without their own; off by default)
+> **CineFuze 1.7.7:** large **Jellyfin and Emby libraries** (thousands of movies) load without running out of
+> memory; on Realtek players a 4K movie the box's own player gives no picture for plays on with libVLC, and Blu-rays
+> made of many clips no longer stutter; the HDMI mode is kept when the display reconnects; a `.nomedia` or
+> `.cinefuze_disabled` file leaves a folder out of the library; macOS's `._` files no longer show up as a second
+> version of a movie.
+>
+> **1.7.6:** **lyrics from the internet** (lrclib.net, synced, for tracks without their own; off by default)
 > gliding line by line; a Blu-ray folder or ISO without its menu shows "Opening the disc…" while it opens; titles
 > numbered within a saga ("Harry Potter 1 Sorcerers Stone") identified; after a 1080p movie the HDMI mode no longer
 > stays at 1080p behind a video / AV processor; on Realtek players an audio format left out of the bitstream formats
@@ -126,7 +132,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   folders and TMDB; whatever it gets wrong can be set by hand from the item's menu – in a movies-only source too, and a
   whole season in one file is found as well.
 - Sources refresh by themselves when files change on the server (SMB change notifications while the app is open, a
-  regular check otherwise); an unplugged drive's titles leave the walls and come back with it.
+  regular check otherwise); an unplugged drive's titles leave the walls and come back with it. A `.nomedia` or `.cinefuze_disabled`
+  file in a folder leaves it, and everything under it, out of the library.
 - Local Kodi .nfo files beside the movies and shows (their TMDB / IMDb ids, titles, sort titles and plots) and the
   poster / fanart images next to them, when you keep your library in Kodi's way.
 - Metadata from TMDB in 20 languages (titles, plots, posters, backdrops, title logos), disc art from fanart.tv; the
