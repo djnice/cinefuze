@@ -11,7 +11,14 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.5:** **WebDAV servers** as library sources (a cloud service such as Premiumize, a Nextcloud, a NAS);
+> **CineFuze 1.7.6:** **lyrics from the internet** (lrclib.net, synced, for tracks without their own; off by default)
+> gliding line by line; a Blu-ray folder or ISO without its menu shows "Opening the disc…" while it opens; titles
+> numbered within a saga ("Harry Potter 1 Sorcerers Stone") identified; after a 1080p movie the HDMI mode no longer
+> stays at 1080p behind a video / AV processor; on Realtek players an audio format left out of the bitstream formats
+> plays as PCM on discs too; remotes' AUDIO and SUBTITLE buttons without a key code work; white names and values in
+> Vision Discovery Gold.
+>
+> **1.7.5:** **WebDAV servers** as library sources (a cloud service such as Premiumize, a Nextcloud, a NAS);
 > **Emby servers** next to Jellyfin; **music and photo libraries** from Jellyfin and Emby (a "Home videos and photos"
 > library split into its photos and its videos); the server's **intro markers** for "Skip intro" and Emby's preview
 > images; NFO-only TV shows with their own show, season and episode images; one show in two sources is one show;
@@ -234,7 +241,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   if you like.
 - Music: album wall with covers and disc art (MusicBrainz, Cover Art Archive, fanart.tv), an album page with a
   spinning record, and a player with four visualizers – bars, ring, neon wave and piano lights – and the track's
-  lyrics (embedded in the file or a .lrc beside it, synced ones following the music); FLAC, APE and the
+  lyrics (embedded in the file or a .lrc beside it, or from lrclib.net if you turn it on; synced ones following the
+  music); FLAC, APE and the
   usual formats, WavPack and DSD (DSF / DFF). On Dune HD boxes music can play at the track's own sample rate; on
   Zidoo boxes (experimental) through the Zidoo's own music engine.
 
