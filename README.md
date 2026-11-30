@@ -11,7 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.7:** large **Jellyfin and Emby libraries** (thousands of movies) load without running out of
+> **CineFuze 1.7.8:** **better movie identification** - for a name with a year the movie of exactly that title comes
+> first, an unknown movie of the same year no longer takes its place; an .nfo file holding just a title and a year
+> no longer leaves a movie unidentified, it is looked up by its name. Movies hit by either are looked up again at the
+> next library refresh.
+>
+> **1.7.7:** large **Jellyfin and Emby libraries** (thousands of movies) load without running out of
 > memory; on Realtek players a 4K movie the box's own player gives no picture for plays on with libVLC, and Blu-rays
 > made of many clips no longer stutter; the HDMI mode is kept when the display reconnects; a `.nomedia` or
 > `.cinefuze_disabled` file leaves a folder out of the library; macOS's `._` files no longer show up as a second
@@ -135,7 +140,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   regular check otherwise); an unplugged drive's titles leave the walls and come back with it. A `.nomedia` or `.cinefuze_disabled`
   file in a folder leaves it, and everything under it, out of the library.
 - Local Kodi .nfo files beside the movies and shows (their TMDB / IMDb ids, titles, sort titles and plots) and the
-  poster / fanart images next to them, when you keep your library in Kodi's way.
+  poster / fanart images next to them, when you keep your library in Kodi's way. An .nfo with only a title and a
+  year (a media server's or a renamer's) is left aside: the movie is looked up by its name.
 - Metadata from TMDB in 20 languages (titles, plots, posters, backdrops, title logos), disc art from fanart.tv; the
   age rating of your TMDB language's country and the production countries. A TMDB id, an IMDb id or a link can be
   typed when a title needs to be matched by hand, and the results show their posters and plots; an own TMDB server
