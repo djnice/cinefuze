@@ -11,7 +11,13 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.8:** **better movie identification** - for a name with a year the movie of exactly that title comes
+> **CineFuze 1.7.9:** on **Realtek players** every movie and stream (add-ons, Jellyfin, Emby, WebDAV) plays with
+> the box's own player, as the Dune HD player plays it: **TrueHD and DTS-HD MA** reach the amplifier as a bitstream
+> instead of silence, and where the box's player gives no picture CineFuze's own takes over with sound (TrueHD as
+> PCM, DTS-HD as its DTS core); a 24 fps movie from a stream plays at 24 Hz, not 23.976; with a setting, a movie you
+> rate is marked watched too.
+>
+> **1.7.8:** **better movie identification** - for a name with a year the movie of exactly that title comes
 > first, an unknown movie of the same year no longer takes its place; an .nfo file holding just a title and a year
 > no longer leaves a movie unidentified, it is looked up by its name. Movies hit by either are looked up again at the
 > next library refresh.
@@ -132,7 +138,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   rewatch" …), independent of the folders – a movie or TV show can be in several, an add-on's movies and series
   too. "Lists…" in a poster's menu, the green key for Favourites; a title you watch leaves Watch later. Each list has
   its own wall, a tab in the menu, a home tile with a cover of your own; the posters show how many lists a title is in.
-- **Your own rating** from 0.5 to 10 on movies and TV shows: on the poster's corner, a "My rating" sort and a home row.
+- **Your own rating** from 0.5 to 10 on movies and TV shows: on the poster's corner, a "My rating" sort and a home row;
+  with a setting, a movie you rate is marked watched too.
 - **Movies and TV shows in one source:** episodes are told apart by their names (S01E02, 1x02, Season 1 …), their
   folders and TMDB; whatever it gets wrong can be set by hand from the item's menu – in a movies-only source too, and a
   whole season in one file is found as well.
@@ -271,9 +278,9 @@ plays in the box's own Realtek player under CineFuze's controls.
   access for the kernel module); everything else plays. The Dune HD app's player can be chosen, TrueHD is decoded by
   the TV / amplifier or by the box (a setting), Dolby Vision movies get black letterbox bars, and the refresh rate
   follows Android's "match content frame rate" setting.
-- Realtek players (Dune HD Real Vision 4K, Zappiti – experimental): Dolby Vision movies play in the box's own Realtek
-  player, with Dolby Vision output and CineFuze's controls, tracks, subtitles and resume; profile 7 FEL plays without
-  its enhancement layer, as in the Dune HD player. Blu-ray folders and ISO images start with the Dune HD's disc menu
+- Realtek players (Dune HD Real Vision 4K, Zappiti – experimental): movies and streams play in the box's own Realtek
+  player, as in the Dune HD player, with CineFuze's controls, tracks, subtitles and resume: Dolby Vision output,
+  TrueHD and DTS-HD MA as a bitstream; profile 7 FEL plays without its enhancement layer, as in the Dune HD player. Blu-ray folders and ISO images start with the Dune HD's disc menu
   and the main movie goes on in CineFuze. Frame stepping is not possible there.
 
 ## Screenshots
