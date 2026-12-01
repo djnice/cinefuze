@@ -11,7 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.9:** on **Realtek players** every movie and stream (add-ons, Jellyfin, Emby, WebDAV) plays with
+> **CineFuze 1.7.10:** **DVD folders** (VIDEO_TS) play with or without the disc's menu, like a DVD image; a
+> setting builds the **music library from the files' own tags and covers** only, nothing from the internet; on Realtek
+> players TrueHD and DTS-HD no longer switch the output to PCM mid-playback (a hum), and Blu-ray folders' Dolby
+> Digital tracks get their names and languages; YouTube trailers play again; the Gold theme's clock is white.
+>
+> **1.7.9:** on **Realtek players** every movie and stream (add-ons, Jellyfin, Emby, WebDAV) plays with
 > the box's own player, as the Dune HD player plays it: **TrueHD and DTS-HD MA** reach the amplifier as a bitstream
 > instead of silence, and where the box's player gives no picture CineFuze's own takes over with sound (TrueHD as
 > PCM, DTS-HD as its DTS core); a 24 fps movie from a stream plays at 24 Hz, not 23.976; with a setting, a movie you
@@ -209,8 +214,9 @@ plays in the box's own Realtek player under CineFuze's controls.
   the main movie in CineFuze; a movie can resume without the menu too. A 3D Blu-ray's Java (BD-J) menu can be played
   by CineFuze itself on S928X / S905X4 boxes (experimental, the
   [Java runtime](https://github.com/djnice/bdj-runtime-android) downloaded once).
-- **DVD ISO images:** in CineFuze's own player on every box, with the disc's menu (the remote's arrows and OK steer
-  it; MENU brings it back from the chapter list) or straight into the movie, with the resume point.
+- **DVD ISO images and DVD folders (VIDEO_TS):** in CineFuze's own player, with the disc's menu (the remote's arrows
+  and OK steer it; MENU brings it back from the chapter list) or straight into the movie, with the resume point; an
+  ISO on every box, a folder from an SMB share the box can mount (Dune HD firmware).
 - **Audio and subtitle languages:** the languages a movie starts with, a "forced subtitles only" mode as in Kodi, and
   the tracks you switch to are remembered for each movie (each episode).
 - The Dune HD player can be chosen instead: movies and episodes then play in the Dune HD's own player (its OSD), with
@@ -259,7 +265,8 @@ plays in the box's own Realtek player under CineFuze's controls.
 - Photo wall with dates and places (EXIF), a full-screen viewer with a map of where the photo was taken.
 - A live slideshow rendered on the GPU in five styles – Polaroid, Photo table, Gallery wall, Collage zoom, Memories – with music
   if you like.
-- Music: album wall with covers and disc art (MusicBrainz, Cover Art Archive, fanart.tv), an album page with a
+- Music: album wall with covers and disc art (MusicBrainz, Cover Art Archive, fanart.tv – or only the files' own tags
+  and covers, with a setting), an album page with a
   spinning record, and a player with four visualizers – bars, ring, neon wave and piano lights – and the track's
   lyrics (embedded in the file or a .lrc beside it, or from lrclib.net if you turn it on; synced ones following the
   music); FLAC, APE and the
