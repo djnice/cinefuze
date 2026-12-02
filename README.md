@@ -11,7 +11,14 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **CineFuze 1.7.10:** **DVD folders** (VIDEO_TS) play with or without the disc's menu, like a DVD image; a
+> **CineFuze 1.8:** **sorting your way** - every tab keeps its own order and layout, your lists and the TMDB
+> collections their own order, arranged by hand if you like; **sort titles and genres** editable in CineFuze, a
+> **Movies and TV shows** category, **favourite actors**; for TV shows **P+ / P-** to the next episode, a **Next
+> episode** button in the credits and a **best rated seasons** row; **.strm files**, a **CSV export** of the library,
+> **theme songs** on the walls, Emby multi-part movies; **ASS subtitles** with their styles and places; Settings,
+> Library, **Storage** shows what CineFuze's data takes; large Emby libraries no longer freeze.
+>
+> **1.7.10:** **DVD folders** (VIDEO_TS) play with or without the disc's menu, like a DVD image; a
 > setting builds the **music library from the files' own tags and covers** only, nothing from the internet; on Realtek
 > players TrueHD and DTS-HD no longer switch the output to PCM mid-playback (a hum), and Blu-ray folders' Dolby
 > Digital tracks get their names and languages; YouTube trailers play again; the Gold theme's clock is white.
