@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.1:** a DVD with its menu plays its movie with the **hardware decoder** on the Amlogic players; DVD
+> and Blu-ray folders play from the **Folders** view, outside the library too; a Blu-ray **TrueHD track to an optical
+> output** as its Dolby Digital 5.1 core; a **black theme**; the **yellow key** goes to the home screen from any wall;
+> the library **backup** can go to a drive of the player; missing posters are fetched again; a faster Dolby Vision
+> FEL composition (libdvfelplay 2026.11.17.1).
+>
 > **CineFuze 1.8:** **sorting your way** - every tab keeps its own order and layout, your lists and the TMDB
 > collections their own order, arranged by hand if you like; **sort titles and genres** editable in CineFuze, a
 > **Movies and TV shows** category, **favourite actors**; for TV shows **P+ / P-** to the next episode, a **Next
