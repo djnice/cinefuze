@@ -11,6 +11,11 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.2:** two new **slideshow styles**, Vintage and Watercolor; a movie's **collection set by hand**; a
+> per-source **"Extras folders"** switch; a **debug log** with a Send button; an **Off** choice for the front display,
+> which also follows the Dune's own setting; a single HDMI switch when a **Dolby Vision** movie ends; **3D frame
+> packing** on the Realtek players; Blu-ray discs pick the 4K playlist, Emby multi-part movies, Castilian Spanish logos.
+>
 > **CineFuze 1.8.1:** a DVD with its menu plays its movie with the **hardware decoder** on the Amlogic players; DVD
 > and Blu-ray folders play from the **Folders** view, outside the library too; a Blu-ray **TrueHD track to an optical
 > output** as its Dolby Digital 5.1 core; a **black theme**; the **yellow key** goes to the home screen from any wall;
