@@ -11,6 +11,10 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.3:** the **Zappiti's own player** starts from CineFuze again (Dolby Vision, 3D, TrueHD / DTS-HD);
+> **collections of your own** and the last used one at the top of the picker; a Jellyfin library's **Blu-ray folders
+> in the Dune's player** over a share; the loading screen with the logo in the middle; a larger trailer size to choose.
+>
 > **CineFuze 1.8.2:** two new **slideshow styles**, Vintage and Watercolor; a movie's **collection set by hand**; a
 > per-source **"Extras folders"** switch; a **debug log** with a Send button; an **Off** choice for the front display,
 > which also follows the Dune's own setting; a single HDMI switch when a **Dolby Vision** movie ends; **3D frame
