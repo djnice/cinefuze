@@ -11,6 +11,11 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.4:** a much **faster start** with a large library; leaving a movie on a box whose menu is in Dolby
+> Vision is **one switch** back to the menu's mode (no flashing, no "No Signal"); Zidoo USB drives the system doesn't
+> report show up; the layout picked in Settings stays; the Dune's player comes back to CineFuze at the movie's end; the
+> debug log survives a hang and a restart.
+>
 > **CineFuze 1.8.3:** the **Zappiti's own player** starts from CineFuze again (Dolby Vision, 3D, TrueHD / DTS-HD);
 > **collections of your own** and the last used one at the top of the picker; a Jellyfin library's **Blu-ray folders
 > in the Dune's player** over a share; the loading screen with the logo in the middle; a larger trailer size to choose.
