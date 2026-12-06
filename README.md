@@ -11,6 +11,11 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.5:** **no FEL hitch** about every 40 s on the Dune firmware 261128 (on r25 with the DV FEL plugin
+> 2026.12.06.1); **home page rows of your own**; TMDB's TV shows in Identify; add-on tabs in the source list; trailers
+> in French, German, Spanish and Swedish, titles sorted by their language's alphabet; a subtitle file added to a movie
+> shows up in the Realtek player.
+>
 > **CineFuze 1.8.4:** a much **faster start** with a large library; leaving a movie on a box whose menu is in Dolby
 > Vision is **one switch** back to the menu's mode (no flashing, no "No Signal"); Zidoo USB drives the system doesn't
 > report show up; the layout picked in Settings stays; the Dune's player comes back to CineFuze at the movie's end; the
