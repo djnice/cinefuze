@@ -11,6 +11,11 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.6:** **the movie's own resolution** as an option – a 1080p movie at 1080p, your display upscales it
+> (Homatics firmware, Direct refresh rate switching); episodes identified by their show's title; forced / name / format in
+> the subtitle list (the Realtek player too); FEL kept when a UHD disc image is resumed; the sound no longer runs ahead
+> after a long pause; Emby's Watching order.
+>
 > **CineFuze 1.8.5:** **no FEL hitch** about every 40 s on the Dune firmware 261128 (on r25 with the DV FEL plugin
 > 2026.12.06.1); **home page rows of your own**; TMDB's TV shows in Identify; add-on tabs in the source list; trailers
 > in French, German, Spanish and Swedish, titles sorted by their language's alphabet; a subtitle file added to a movie
