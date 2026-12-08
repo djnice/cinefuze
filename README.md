@@ -11,6 +11,9 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.8.7 (hotfix):** no more background re-read of the whole library after the update to 1.8.6 – the
+> subtitle track names are read just before a movie plays.
+>
 > **CineFuze 1.8.6:** **the movie's own resolution** as an option – a 1080p movie at 1080p, your display upscales it
 > (Homatics firmware, Direct refresh rate switching); episodes identified by their show's title; forced / name / format in
 > the subtitle list (the Realtek player too); FEL kept when a UHD disc image is resumed; the sound no longer runs ahead
