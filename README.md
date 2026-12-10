@@ -11,6 +11,17 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **New in CineFuze 1.9:** the **Zappiti 4K HDR series (Android 6, RTD1295): experimental** – a separate APK with
+> the box's own Realtek player, frame rate and HDR switching, Blu-ray and DVD menus from a NAS; a film's
+> **versions** as one poster or each its own, one file taken out with its own collection, the playing version on its
+> button; Blu-rays without the menu **ask which playlist is the film** (cuts) and skip decoy playlists; a Blu-ray
+> track's **forced captions only** as an entry of their own; a film's own trailers and extras on its page; Jellyfin /
+> Emby favourites both ways and skip recap / preview / credits; track picks kept for a whole show; watch counters and
+> seasons by your rating; Start Page rows to the end; [home automation](EXTERNAL-CONTROL.md) – open an item, read
+> and control what plays (Home Assistant); a **screensaver** while paused, six animated styles; subtitles raised for
+> scope screens and on time to the frame; one folder scanned again; HDMI content type (Amlogic); a share whose login
+> the player is refused with plays through the box's own connection.
+>
 > **CineFuze 1.8.7 (hotfix):** no more background re-read of the whole library after the update to 1.8.6 – the
 > subtitle track names are read just before a movie plays.
 >
@@ -171,8 +182,11 @@ plays in the box's own Realtek player under CineFuze's controls.
   Nextcloud, a NAS) over HTTPS with a login, read only.
 - **Jellyfin and Emby servers** as sources: login by password (or Quick Connect on Jellyfin), the movies and TV shows
   with the server's own metadata and artwork, its music and photos too, played as they are (Dolby Vision, HDR10+, no transcoding), resume points and watched marks
-  synced with the server.
+  synced with the server; favourites synced both ways (movies, series, favourite people as favourite actors); a
+  Blu-ray folder's or image's real audio and video facts read from the disc through the box's share.
 - **Statistics:** movies, files with every version, 4K, 3D, Dolby Vision, HDR10+, collections, TV shows and episodes.
+- **Scan one folder again** from a movie's menu (a new or replaced file, a trailer added) – the rest of the library
+  stays as it was.
 - **Library backup and restore:** identifications, artwork, watched states and resume points saved in the player's
   storage, and restored from there into another CineFuze on the same player.
 - Movies, TV shows, other videos, photos and music, each with its own wall – or all of them as folders.
@@ -187,7 +201,7 @@ plays in the box's own Realtek player under CineFuze's controls.
   with a setting, a movie you rate is marked watched too.
 - **Movies and TV shows in one source:** episodes are told apart by their names (S01E02, 1x02, Season 1 …), their
   folders and TMDB; whatever it gets wrong can be set by hand from the item's menu – in a movies-only source too, and a
-  whole season in one file is found as well.
+  whole season in one file is found as well. A folder identified as a TV show is that show, whatever is in it.
 - Sources refresh by themselves when files change on the server (SMB change notifications while the app is open, a
   regular check otherwise); an unplugged drive's titles leave the walls and come back with it. A `.nomedia` or `.cinefuze_disabled`
   file in a folder leaves it, and everything under it, out of the library.
@@ -205,20 +219,25 @@ plays in the box's own Realtek player under CineFuze's controls.
 - Media info read from the files themselves: resolution, HDR10 / HDR10+ / HLG, Dolby Vision profile and FEL / MEL,
   MaxCLL / MaxFALL and the RPU's L6, Atmos / DTS:X / DTS-HD MA audio, subtitles, chapters.
 - Watched marks, resume points and favorite scenes shared between boxes through the NAS.
+- **Watch counters** for movies, TV shows and seasons (set by hand), shown on the poster and the page, with a sort by
+  them.
+- **Your own collections** ("3D", "Christmas") with a poster and background of their own from an image file.
 - The interface in English, Hungarian, Russian, German, French, Spanish, Swedish and Simplified Chinese (Settings →
   Appearance; the last five machine translated – corrections are welcome).
 
 ### Browsing
 - **Home screen** (off by default): a spotlight with the movies under way and the new ones, rows (Watching, Recently
   added, New episodes, Collections, Top rated, My top rated, Favourites, Watch later, In the most lists) and two rows
-  of tiles for tabs, categories, lists and genres, each with a cover image of your own if you like; in 16:9 and in
-  the 2.39:1 band.
+  of tiles for tabs, categories, lists and genres, each with a cover image of your own if you like; rows of your own;
+  every row scrolls to its last title; in 16:9 and in the 2.39:1 band.
 - Four wall layouts: Highlight (the selected title large), Full wall, Large posters, and 2.39:1 variants for scope
   screens, three rows of small posters among them.
 - Sort and filter chips: A–Z, rating, runtime, date added, year, category (3D and 4K first, then TMDB's genres),
   folder; page jumps with P+ / P-.
 - Detail page: backdrop, title logo, director, a technical card, cast with face-centred photos and biographies
-  (an actor's movies from there, the ones in your library first), extras (TMDB videos, soundtrack), and the trailer in a soft-edged window.
+  (an actor's movies from there, the ones in your library first), extras (the movie's own trailers and extras from
+  its folder first, then TMDB videos and the soundtrack; any file can be made an extra by hand, online trailers can be
+  turned off), and the trailer in a soft-edged window.
 - TV shows: episode detection from folders and file names, season posters, episode stills, a countdown to the next
   episode, Blu-ray discs whose chapters are episodes.
 - **Folders view** for those who prefer folders to a poster wall: the sources' folders and files as a list, the file
@@ -228,8 +247,11 @@ plays in the box's own Realtek player under CineFuze's controls.
   Appearance → Menu).
 - **Spoiler protection** for TV shows: the stills of unwatched episodes blurred, their plots hidden if you like.
 - A **"4K ULTRA HD" band** across 4K movies' posters, as on a UHD Blu-ray case (off by default).
-- Versions of a movie (4K and 1080p, 3D, other cuts) on one poster, in collections too; the Versions window shows
-  each one's file name. The labels on the posters (versions, collection size, edition) can be turned off.
+- Versions of a movie (4K and 1080p, 3D, other cuts) on one poster, in collections too: the versions button shows
+  the one playing ("2160p · DV 1/3"), the Versions window each one's file name. The grouping can be turned off, or one
+  file taken out as a movie of its own, with its own collection. The labels on the posters (versions, collection
+  size, edition) can be turned off.
+- The TV wall **by your seasons' ratings:** a poster for each rated season, the best first, with a range filter.
 - **Watching** comes first: the movies and TV shows you left part way, the latest first – from the library and from
   add-ons.
 
@@ -253,27 +275,44 @@ plays in the box's own Realtek player under CineFuze's controls.
   (HDMV and BD-J; when the main movie starts, CineFuze takes over, over SMB or NFS), or without the menu, straight into
   the main movie in CineFuze; a movie can resume without the menu too. A 3D Blu-ray's Java (BD-J) menu can be played
   by CineFuze itself on S928X / S905X4 boxes (experimental, the
-  [Java runtime](https://github.com/djnice/bdj-runtime-android) downloaded once).
+  [Java runtime](https://github.com/djnice/bdj-runtime-android) downloaded once). Without the menu, a disc with
+  several film-length playlists (cuts) asks once which one is the movie; decoy playlists are skipped.
 - **DVD ISO images and DVD folders (VIDEO_TS):** in CineFuze's own player, with the disc's menu (the remote's arrows
   and OK steer it; MENU brings it back from the chapter list) or straight into the movie, with the resume point; an
   ISO on every box, a folder from an SMB share the box can mount (Dune HD firmware).
 - **Audio and subtitle languages:** the languages a movie starts with, a "forced subtitles only" mode as in Kodi, and
-  the tracks you switch to are remembered for each movie (each episode).
+  the tracks you switch to are remembered for each movie (each episode); a track picked in an episode is kept for
+  the rest of the show.
 - The Dune HD player can be chosen instead: movies and episodes then play in the Dune HD's own player (its OSD), with
   the resume point saved; a disc starts with its menu or in lite mode.
 - Favorite scenes: mark the start and end while a movie plays; scene cards and a timeline on the detail page;
   playlists of scenes from any movies, played back to back (a Scenes tab).
-- **Skiptro:** a TV episode with its `.skiptro.json` beside it shows "OK: skip the intro" while the intro runs.
+- **Skiptro:** a TV episode with its `.skiptro.json` beside it shows "OK: skip the intro" while the intro runs; a
+  Jellyfin server's media segments give skip buttons for the recap, the preview and the intro, and "Next episode"
+  at the credits.
+- **Screensaver while paused:** six animated, OLED-friendly styles (neon flowers, flow, aurora, liquid neon, stardust,
+  silk) or a random one; it can also be set as the box's own Android screensaver.
+- **HDMI content type** (Amlogic): Cinema while a movie plays, Graphics in the menus, for TVs and projectors that
+  switch their picture mode by it.
+- A share whose login CineFuze's player is refused with (a Windows PC's account, say) plays through the box's own
+  connection to it (Dune HD).
+- **Home automation:** open a movie or an episode from outside, read what plays and control it (Home Assistant,
+  scripts) – see [EXTERNAL-CONTROL.md](EXTERNAL-CONTROL.md).
 
 ### Subtitles
 - Text subtitles (subtitle files, an MKV's SRT / ASS / WebVTT tracks) are drawn by CineFuze itself over the picture,
-  as the Dune HD player draws them; Blu-ray (PGS) subtitles by libVLC. Color, size (up to 200 %), background.
+  as the Dune HD player draws them, on time to the frame; Blu-ray (PGS) subtitles by libVLC. Color, size (up to
+  200 %), background, and their **position** – raised by a percent of the screen's height for scope screens, in the
+  settings or while the movie plays.
+- **Forced subtitles:** a forced subtitle of the audio's language comes on by itself, as in Kodi; a Blu-ray track
+  whose forced captions are flagged inside the full track gets a "forced captions only" entry of its own.
 - Subtitle files next to the movie (`Movie.hu.srt`, a `Subs` folder) are found by themselves; any file can be loaded
   from the network (SMB) or the box's drives while the movie plays, in its language's usual code page when it is not
   UTF-8.
 - **Online subtitles** from the subtitle panel, with no key or login: OpenSubtitles (for your own files the
   subtitles made for that very release first, by the file's hash; for add-on streams by the IMDb id) and, with a
-  Hungarian TMDB language, feliratok.eu.
+  Hungarian TMDB language, feliratok.eu; with a setting a downloaded subtitle is saved next to the movie as
+  `<movie>.<language>.srt`.
 - **AI subtitle translation (Gemini):** an English text subtitle translated to your language while the movie plays,
   ahead of the playing position; a free Google AI Studio key is enough (typed, or pasted from a phone by a QR code).
   Lines translated once are kept for the next time.
@@ -320,11 +359,17 @@ plays in the box's own Realtek player under CineFuze's controls.
   Newer modules come as a Dune HD plugin from [vlc-fel-android](https://github.com/djnice/vlc-fel-android/releases).
 - R_volution players are handled the same way.
 - S905X4 (Dune HD r24; r22 not tested): CineFuze installs its S905X4 kernel module with the first FEL movie, the same
-  way. 3D MVC is not tested there yet. R_volution's S905X4 players should work the same way, but are not tested yet.
+  way. 3D MVC plays there on the hardware decoder (from 1.1.2). R_volution's S905X4 players should work the same way,
+  but are not tested yet.
 - Dune HD boxes with Homatics firmware (the Dune HD app on Android 14): **no Dolby Vision FEL** (there is no root
   access for the kernel module); everything else plays. The Dune HD app's player can be chosen, TrueHD is decoded by
   the TV / amplifier or by the box (a setting), Dolby Vision movies get black letterbox bars, and the refresh rate
   follows Android's "match content frame rate" setting.
+- Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
+  `CineFuze-<version>-android6.apk` from the release (the main APK needs Android 7). Movies play in the box's own
+  Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
+  in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
+  (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
 - Realtek players (Dune HD Real Vision 4K, Zappiti – experimental): movies and streams play in the box's own Realtek
   player, as in the Dune HD player, with CineFuze's controls, tracks, subtitles and resume: Dolby Vision output,
   TrueHD and DTS-HD MA as a bitstream; profile 7 FEL plays without its enhancement layer, as in the Dune HD player. Blu-ray folders and ISO images start with the Dune HD's disc menu
@@ -388,7 +433,8 @@ epgshare01 guide; the programme texts are the guide's, in Hungarian.)</sub>
 
 ## Requirements
 - A Dune HD or R_volution player with an Amlogic S928X or S905X4 (a Dune HD with Dune HD or Homatics firmware),
-  Android 11 or newer; or a Realtek player (Dune HD Real Vision 4K, Zappiti – experimental).
+  Android 11 or newer; or a Realtek player (Dune HD Real Vision 4K, Zappiti – experimental); or a Zappiti 4K HDR
+  series player (Android 6, RTD1295 – experimental, its own APK).
 - A 32-bit (armeabi-v7a) userspace.
 - Media on a NAS / PC (SMB), a WebDAV, Jellyfin or Emby server, or a drive connected to the box.
 
@@ -406,6 +452,8 @@ The APK is under [Releases](https://github.com/djnice/cinefuze/releases). Instal
   question), so FEL in the Dune HD player works as before. The two are updated separately: the plugin from the
   [vlc-fel-android releases](https://github.com/djnice/vlc-fel-android/releases) (for the Dune HD player), CineFuze
   with a newer APK.
+- **Home automation:** CineFuze can be opened on an item and controlled from outside (Home Assistant, scripts) –
+  see [EXTERNAL-CONTROL.md](EXTERNAL-CONTROL.md).
 - CineFuze appears as one more app among the box's apps: start it from there, and the Home button takes you back to
   the Dune HD shell. It does not replace the launcher and has no start-at-boot option of its own.
 
