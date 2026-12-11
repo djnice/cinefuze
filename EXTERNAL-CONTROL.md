@@ -36,7 +36,13 @@ film and TV show.
 
 For a film with several files (4K and 1080p, editions), `version=<n>` picks the n-th one as the film's page lists them
 (1 = the best, the one the wall shows). It applies to `tmdb:` and Emby / Jellyfin IDs; a CineFuze ID always names one
-file.
+file. For an Emby title with several versions, the ID on its Emby page works too: CineFuze asks the server which files
+belong to it.
+
+### `part` – one part of a film in parts
+
+For a film split into several files ("Part 1", "Part 2"), `part=<n>` opens or plays its n-th part (1 = the first). It
+can be combined with `version`.
 
 ### Examples
 
@@ -49,6 +55,9 @@ adb shell am start -a android.intent.action.VIEW -d "cinefuze://open?id=<Emby it
 
 # Play the second version of a film from 12:34
 adb shell am start -a android.intent.action.VIEW -d "cinefuze://open?id=tmdb:603&do=play&t=754&version=2"
+
+# Play the second part of a film in two parts from its beginning
+adb shell am start -a android.intent.action.VIEW -d "cinefuze://open?id=tmdb:120&do=start&part=2"
 ```
 
 In Home Assistant, the same command runs through the
@@ -113,7 +122,7 @@ sensor:
     resource: http://192.168.1.50:8099/status
     scan_interval: 5
     value_template: "{{ value_json.state }}"
-    json_attributes: [title, show, season, episode, position, duration, kind, id, video, audio, subtitles]
+    json_attributes: [state, title, show, season, episode, position, duration, kind, id, serverId, showId, video, audio, subtitles]
 ```
 
 ### The media session
