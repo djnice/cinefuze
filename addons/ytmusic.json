@@ -1,0 +1,70 @@
+{
+  "id": "hu.djnice.cinefuze.ytmusic",
+  "version": "1.0.0",
+  "name": "YouTube Music",
+  "description": "Albums from YouTube Music: new releases and search, played by CineFuze's music player (sound only, no account).",
+  "logo": "https://music.youtube.com/img/favicon_144.png",
+  "types": ["album"],
+  "idPrefixes": ["ytm:"],
+  "resources": ["catalog", "meta", "stream"],
+  "catalogs": [
+    {"type": "album", "id": "new", "name": "New releases", "posterShape": "square", "params": {"browseId": "FEmusic_new_releases_albums"}},
+    {"type": "album", "id": "search", "name": "Albums", "posterShape": "square", "extra": [{"name": "search", "isRequired": true}]}
+  ],
+  "cinefuze": {
+    "headers": {
+      "Origin": "https://music.youtube.com",
+      "Referer": "https://music.youtube.com/",
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+    },
+    "catalog": {
+      "url": "https://music.youtube.com/youtubei/v1/browse?prettyPrint=false",
+      "post": {
+        "context": {"client": {"clientName": "WEB_REMIX", "clientVersion": "1.20251201.01.00", "hl": "{tmdb.lang~^([a-z]+)}"}},
+        "browseId": "{catalog.browseId}"
+      },
+      "items": "contents.singleColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.*.gridRenderer.items.*",
+      "searchUrl": "https://music.youtube.com/youtubei/v1/search?prettyPrint=false",
+      "searchPost": {
+        "context": {"client": {"clientName": "WEB_REMIX", "clientVersion": "1.20251201.01.00", "hl": "{tmdb.lang~^([a-z]+)}"}},
+        "query": "{search}",
+        "params": "EgWKAQIYAWoMEAMQBBAJEA4QChAF"
+      },
+      "searchItems": "contents.tabbedSearchResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.*.musicShelfRenderer.contents.*",
+      "meta": {
+        "id": "ytm:{musicTwoRowItemRenderer.navigationEndpoint.browseEndpoint.browseId||musicResponsiveListItemRenderer.navigationEndpoint.browseEndpoint.browseId}",
+        "name": "{musicTwoRowItemRenderer.title.runs.0.text||musicResponsiveListItemRenderer.flexColumns.0.musicResponsiveListItemFlexColumnRenderer.text.runs.0.text}",
+        "poster": "{musicTwoRowItemRenderer.thumbnailRenderer.musicThumbnailRenderer.thumbnail.thumbnails.0.url||musicResponsiveListItemRenderer.thumbnail.musicThumbnailRenderer.thumbnail.thumbnails.0.url~^([^=]+)}=w544-h544-l90-rj",
+        "info": [
+          "{musicTwoRowItemRenderer.subtitle.runs.2.text||musicResponsiveListItemRenderer.flexColumns.1.musicResponsiveListItemFlexColumnRenderer.text.runs.2.text}",
+          "{musicResponsiveListItemRenderer.flexColumns.1.musicResponsiveListItemFlexColumnRenderer.text.runs.4.text~(\\d\\d\\d\\d)}"
+        ]
+      }
+    },
+    "meta": {
+      "url": "https://music.youtube.com/youtubei/v1/browse?prettyPrint=false",
+      "post": {
+        "context": {"client": {"clientName": "WEB_REMIX", "clientVersion": "1.20251201.01.00", "hl": "{tmdb.lang~^([a-z]+)}"}},
+        "browseId": "{id}"
+      },
+      "fields": {
+        "name": "{contents.twoColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.0.musicResponsiveHeaderRenderer.title.runs.0.text}",
+        "artist": "{contents.twoColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.0.musicResponsiveHeaderRenderer.straplineTextOne.runs.0.text}",
+        "releaseInfo": "{contents.twoColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.0.musicResponsiveHeaderRenderer.subtitle.runs.2.text~(\\d\\d\\d\\d)}",
+        "poster": "{contents.twoColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.0.musicResponsiveHeaderRenderer.thumbnail.musicThumbnailRenderer.thumbnail.thumbnails.0.url~^([^=]+)}=w1200-h1200-l90-rj",
+        "description": "{contents.twoColumnBrowseResultsRenderer.tabs.0.tabRenderer.content.sectionListRenderer.contents.0.musicResponsiveHeaderRenderer.description.musicDescriptionShelfRenderer.description.runs.0.text}"
+      },
+      "videos": {
+        "items": "contents.twoColumnBrowseResultsRenderer.secondaryContents.sectionListRenderer.contents.0.musicShelfRenderer.contents.*",
+        "video": {
+          "id": "ytm:{musicResponsiveListItemRenderer.playlistItemData.videoId}",
+          "title": "{musicResponsiveListItemRenderer.flexColumns.0.musicResponsiveListItemFlexColumnRenderer.text.runs.0.text}",
+          "episode": "{musicResponsiveListItemRenderer.index.runs.0.text}",
+          "duration": "{musicResponsiveListItemRenderer.fixedColumns.0.musicResponsiveListItemFixedColumnRenderer.text.runs.0.text}",
+          "artist": "{musicResponsiveListItemRenderer.flexColumns.1.musicResponsiveListItemFlexColumnRenderer.text.runs.0.text}"
+        }
+      }
+    },
+    "stream": {"youtube": "{id}"}
+  }
+}

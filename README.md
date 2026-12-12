@@ -16,7 +16,8 @@ plays in the box's own Realtek player under CineFuze's controls.
 > bar below a 2.39 picture (madVR DSO) and the player's screen within the picture; the Realtek player takes the
 > subtitles' colour and size; [home automation](EXTERNAL-CONTROL.md): an Emby title's ID, `part=`, audio and subtitle
 > tracks, stop back to the page of what played; the home screen's spotlight can be turned off; FEL on Android 14 boxes
-> with the Codec2 decoder.
+> with the Codec2 decoder; a ready-made **[YouTube Music add-on](#add-ons)** – new album releases and album search in
+> the music player.
 >
 > **New in CineFuze 1.9:** the **Zappiti 4K HDR series (Android 6, RTD1295): experimental** – a separate APK with
 > the box's own Realtek player, frame rate and HDR switching, Blu-ray and DVD menus from a NAS; a film's
@@ -334,6 +335,9 @@ plays in the box's own Realtek player under CineFuze's controls.
   technical card.
 - Add-ons are added in Settings → Add-ons (an address, an `smb://` path or a file on the box), each can have a tab of
   its own; adult add-ons ask once before they open. Add-on files can also build catalogs from TMDB's lists.
+- **YouTube Music** (CineFuze 1.9.2+): add
+  `https://raw.githubusercontent.com/djnice/cinefuze/main/addons/ytmusic.json` in Settings → Add-ons – new album
+  releases and album search, the albums played in CineFuze's music player (sound only, no account needed).
 
 ### Live TV (IPTV)
 - Your provider's **M3U playlist** (URL or file) or **Xtream Codes** login, with its **XMLTV programme guide**.
