@@ -113,6 +113,11 @@ An example while an episode plays:
 
 The endpoint is read only and answers on the local network only while the setting is on.
 
+The endpoint is plain HTTP. A Home Assistant dashboard opened over HTTPS (for example in Fully Kiosk Browser) blocks
+the `/poster` and `/backdrop` pictures as mixed content; a
+[Generic Camera](https://www.home-assistant.io/integrations/generic/) with `http://<box>:8099/poster` as its still
+image serves them through Home Assistant over HTTPS (tip from the #121 discussion).
+
 In Home Assistant, a [RESTful sensor](https://www.home-assistant.io/integrations/sensor.rest/) reads it:
 
 ```yaml
@@ -142,9 +147,12 @@ adb shell am start -a android.intent.action.VIEW -d "cinefuze://control?do=<ACTI
 | `do=seek&t=754.5` | To 12:34.5, exactly (not the key frame before) – e.g. an intro's end. |
 | `do=seek&t=%2B30` / `do=seek&t=-10` | 30 s on / 10 s back from where it is (`%2B` is `+` in a link). |
 | `do=pause` / `do=play` / `do=toggle` | Pause, play, or the one it is not doing now. |
-| `do=stop` | Closes the player (as Back; the resume point is kept). |
+| `do=stop` | Closes the player (as Back; the resume point is kept) – back on the page of what played. |
+| `do=audio&id=2` | The audio track with that `id` in the status endpoint's `audio` list. |
+| `do=subtitle&id=4` / `do=subtitle&id=off` | The subtitle track with that `id` in its `subtitles` list / no subtitles. |
 
-A control does nothing when nothing plays.
+A control does nothing when nothing plays, or when the track `id` is not in the list. A track picked so is kept for
+the film, as one picked in the player's own panel.
 
 A "Skip intro" button with Emby's intro markers, for example:
 
