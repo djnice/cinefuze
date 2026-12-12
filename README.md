@@ -11,6 +11,13 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.2:** a Jellyfin / Emby film's **own trailers and extras from the server**; the trailer can wait
+> when you come back from the film; Dolby Vision FEL stays in 4K with the Dune's automatic resolution; subtitles in the
+> bar below a 2.39 picture (madVR DSO) and the player's screen within the picture; the Realtek player takes the
+> subtitles' colour and size; [home automation](EXTERNAL-CONTROL.md): an Emby title's ID, `part=`, audio and subtitle
+> tracks, stop back to the page of what played; the home screen's spotlight can be turned off; FEL on Android 14 boxes
+> with the Codec2 decoder.
+>
 > **New in CineFuze 1.9:** the **Zappiti 4K HDR series (Android 6, RTD1295): experimental** – a separate APK with
 > the box's own Realtek player, frame rate and HDR switching, Blu-ray and DVD menus from a NAS; a film's
 > **versions** as one poster or each its own, one file taken out with its own collection, the playing version on its
