@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.3:** a film's **versions in order** – 4K, 3D, 1080p, 720p, a set's discs together; a TV show's
+> **poster and background chosen** from TMDB's; a **WebDAV server's folders chosen** one by one, as an SMB share's;
+> Emby / Jellyfin `.strm` items play their address directly; dual-track Dolby Vision MP4s read once over the network
+> (the right bitrate, faster seeks); 1080i VC-1 / MPEG-2 at 50 / 59.94 Hz with every field on Homatics firmware; a
+> Blu-ray's forced-only subtitles without its menu too.
+>
 > **CineFuze 1.9.2:** a Jellyfin / Emby film's **own trailers and extras from the server**; the trailer can wait
 > when you come back from the film; Dolby Vision FEL stays in 4K with the Dune's automatic resolution; subtitles in the
 > bar below a 2.39 picture (madVR DSO) and the player's screen within the picture; the Realtek player takes the
