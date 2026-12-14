@@ -242,7 +242,8 @@ plays in the box's own Realtek player under CineFuze's controls.
 ### Browsing
 - **Home screen** (off by default): a spotlight with the movies under way and the new ones, rows (Watching, Recently
   added, New episodes, Collections, Top rated, My top rated, Favourites, Watch later, In the most lists) and two rows
-  of tiles for tabs, categories, lists and genres, each with a cover image of your own if you like; rows of your own;
+  of tiles for tabs, categories, lists and genres, each with a cover image of your own if you like (ready-made
+  [genre pictures](genre-pictures/) by @Cotignac); rows of your own;
   every row scrolls to its last title; in 16:9 and in the 2.39:1 band.
 - Four wall layouts: Highlight (the selected title large), Full wall, Large posters, and 2.39:1 variants for scope
   screens, three rows of small posters among them.
