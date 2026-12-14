@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.4:** a new layout, **Spotlight + small posters** – two rows of small posters under the spotlight
+> in 16:9; the **4K mark** on posters off or as a small badge, the **watched check** can be turned off; **Favourite
+> movies** and **Favourite TV shows** in home rows of their own; elapsed / remaining time and the end time on the
+> **INFO panel**; Blu-rays without the menu: a playlist that ends before its clip plays, and a disc with several cuts
+> shows its track languages; the network search no longer hangs on a rooted box that isn't a Dune.
+>
 > **CineFuze 1.9.3:** a film's **versions in order** – 4K, 3D, 1080p, 720p, a set's discs together; a TV show's
 > **poster and background chosen** from TMDB's; a **WebDAV server's folders chosen** one by one, as an SMB share's;
 > Emby / Jellyfin `.strm` items play their address directly; dual-track Dolby Vision MP4s read once over the network
@@ -245,8 +251,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   of tiles for tabs, categories, lists and genres, each with a cover image of your own if you like (ready-made
   [genre pictures](genre-pictures/) by @Cotignac); rows of your own;
   every row scrolls to its last title; in 16:9 and in the 2.39:1 band.
-- Four wall layouts: Highlight (the selected title large), Full wall, Large posters, and 2.39:1 variants for scope
-  screens, three rows of small posters among them.
+- Wall layouts: Highlight (the selected title large; with one row of posters or two rows of small ones), Full wall,
+  Large posters, and 2.39:1 variants for scope screens, three rows of small posters among them.
 - Sort and filter chips: A–Z, rating, runtime, date added, year, category (3D and 4K first, then TMDB's genres),
   folder; page jumps with P+ / P-.
 - Detail page: backdrop, title logo, director, a technical card, cast with face-centred photos and biographies
