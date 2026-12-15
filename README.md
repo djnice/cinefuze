@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.5:** a bug-fix release – the menus no longer stand still while **sleeping USB drives** spin up;
+> **VC-1** films without skipped pictures on the Pro Vision 4K (and 29.97 ones on Homatics boxes); UHD Blu-rays made of
+> **many clips** play without stalls at the start; dual-track Dolby Vision MP4s no longer buffer over the network; a rare
+> freeze at a film's start with bitstream sound is gone; a TV show's page shows the episode's **audio track** and opens
+> with the first unwatched episode; sorting by release date goes by the **exact date**.
+>
 > **CineFuze 1.9.4:** a new layout, **Spotlight + small posters** – two rows of small posters under the spotlight
 > in 16:9; the **4K mark** on posters off or as a small badge, the **watched check** can be turned off; **Favourite
 > movies** and **Favourite TV shows** in home rows of their own; elapsed / remaining time and the end time on the
@@ -390,7 +396,7 @@ plays in the box's own Realtek player under CineFuze's controls.
   the TV / amplifier or by the box (a setting), Dolby Vision movies get black letterbox bars, and the refresh rate
   follows Android's "match content frame rate" setting.
 - Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
-  `CineFuze-<version>-android6.apk` from the release (the main APK needs Android 7). Movies play in the box's own
+  `CineFuze-<version>-zappiti-android6.apk` from the release (the main APK needs Android 7). Movies play in the box's own
   Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
   in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
   (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
