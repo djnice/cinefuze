@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.7:** **big libraries** – with tens of thousands of files the menus no longer freeze while the media info
+> is read, and a big Emby library is read in much faster; accented names in **MP3** files no longer turn into Chinese
+> characters; a movie's **own trailers and extras** are found in the folders of all its versions; the **number keys** jump
+> on the walls (5: the middle); in the 2.39:1 layouts nothing reaches into the black bars; no more crash when the NAS
+> can't be reached as a movie starts.
+>
 > **CineFuze 1.9.6:** with everything from 1.9.5, which was withdrawn on the day it came out – on **Zappiti and Realtek
 > Dune** boxes no more crash when one movie follows another, and no start that hangs on the loading screen for good; a
 > video that crashes the app while its **seek previews** are made is left out; the **debug log** tells the reason of an
