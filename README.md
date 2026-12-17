@@ -11,6 +11,12 @@ plays in the box's own Realtek player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
+> **CineFuze 1.9.8 – Christmas Edition:** a festive logo and a **Christmas screensaver**; **VC-1** films at 23.976, 25i
+> and 29.97i without stutter; far less work for the processor while a film plays; on **Homatics** firmware no burst of
+> noise at the start of a DTS-HD film; the **library backup** works with very large libraries and asks for the storage
+> access it needs; your preferred **audio and subtitle language** first on the movie page; the **category's name** on
+> its wall.
+>
 > **CineFuze 1.9.7:** **big libraries** – with tens of thousands of files the menus no longer freeze while the media info
 > is read, and a big Emby library is read in much faster; accented names in **MP3** files no longer turn into Chinese
 > characters; a movie's **own trailers and extras** are found in the folders of all its versions; the **number keys** jump
@@ -404,7 +410,8 @@ plays in the box's own Realtek player under CineFuze's controls.
   the TV / amplifier or by the box (a setting), Dolby Vision movies get black letterbox bars, and the refresh rate
   follows Android's "match content frame rate" setting.
 - Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
-  `CineFuze-<version>-zappiti-android6.apk` from the release (the main APK needs Android 7). Movies play in the box's own
+  `CineFuze-<version>-zappiti-android6.apk` from the latest release that has one (now
+  [1.9.7](https://github.com/djnice/cinefuze/releases/tag/v1.9.7); the main APK needs Android 7). Movies play in the box's own
   Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
   in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
   (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
