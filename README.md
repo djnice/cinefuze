@@ -411,7 +411,7 @@ plays in the box's own Realtek player under CineFuze's controls.
   follows Android's "match content frame rate" setting.
 - Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
   `CineFuze-<version>-zappiti-android6.apk` from the latest release that has one (now
-  [1.9.7](https://github.com/djnice/cinefuze/releases/tag/v1.9.7); the main APK needs Android 7). Movies play in the box's own
+  [1.9.8](https://github.com/djnice/cinefuze/releases/tag/v1.9.8); the main APK needs Android 7). Movies play in the box's own
   Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
   in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
   (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
