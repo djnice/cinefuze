@@ -12,7 +12,14 @@ player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **New in CineFuze 2.0 – Christmas Edition:** **Dolby Vision FEL on the Amlogic Zidoo players**, such as the Z9X 8K; a
+> **New in CineFuze 2.0.1 – Christmas Edition:** far fewer dropped pictures after a **seek** or a resume, and Dolby
+> Vision FEL runs smoothly on Zidoo players; the seek preview images always leave **free space** on the box; the place
+> where you stopped is kept, with Jellyfin and Emby too; discs played without their menu show their **forced subtitles**;
+> on **Realtek** players movies with both Dolby Vision and HDR10+ go out as HDR10+ on TVs that support it; live TV and
+> add-ons no longer freeze or close CineFuze when a server stops answering; Arabic among the audio and subtitle
+> languages.
+>
+> **CineFuze 2.0 – Christmas Edition:** **Dolby Vision FEL on the Amlogic Zidoo players**, such as the Z9X 8K; a
 > **video processor** on Dune HD boxes with the S928X – dynamic tone mapping to SDR or HDR10 for HDR10, HDR10+ and
 > Dolby Vision, black bars followed live, CinemaScope screens and anamorphic lenses, subtitles in the scene's color and
 > brightness; the **speakers on screen** with the INFO panel, live in a 3D room, with a Dolby Atmos track's objects
@@ -499,7 +506,7 @@ firmware loads (Realtek plays 3D without one).<br>
   the refresh rate follows Android's "match content frame rate" setting.
 - Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
   `CineFuze-<version>-zappiti-android6.apk` from the latest release that has one (now
-  [2.0](https://github.com/djnice/cinefuze/releases/tag/v2.0); the main APK needs Android 7). Movies play in the box's own
+  [2.0.1](https://github.com/djnice/cinefuze/releases/tag/v2.0.1); the main APK needs Android 7). Movies play in the box's own
   Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
   in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
   (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
@@ -586,8 +593,8 @@ The APK is under [Releases](https://github.com/djnice/cinefuze/releases). Instal
 
 | File | For |
 |---|---|
-| `CineFuze-2.0-armeabi-v7a.apk` | every player but the Zappiti 4K HDR series |
-| `CineFuze-2.0-zappiti-android6.apk` | the Zappiti 4K HDR series (Android 6: Zappiti One, Duo, Mini 4K HDR) – experimental |
+| `CineFuze-2.0.1-armeabi-v7a.apk` | every player but the Zappiti 4K HDR series |
+| `CineFuze-2.0.1-zappiti-android6.apk` | the Zappiti 4K HDR series (Android 6: Zappiti One, Duo, Mini 4K HDR) – experimental |
 
 - **Updates (from 1.0):** at its start CineFuze looks for a newer release here and offers it with its changelog;
   Settings → About shows the version and checks by hand. The first time, Android asks you to allow CineFuze to install
