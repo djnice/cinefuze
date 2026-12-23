@@ -330,16 +330,16 @@ player under CineFuze's controls.
 | | Amlogic **S928X**<br>Dune HD firmware | Amlogic **S928X**<br>Zidoo (Z9X 8K) | Amlogic **S905X4**<br>Dune HD firmware | Amlogic **S905X4**<br>Homatics firmware | **Realtek**<br>RTD1619 / RTD1295 |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Dolby Vision profile 7 **FEL** | ✅ | ✅ | ✅ | – | – |
-| **3D Blu-ray** (MVC) | ✅ | – | ✅ | – | – |
+| **3D Blu-ray** (MVC) | ✅ | – | ✅ | – | ✅ ² |
 | **Video processor:** dynamic tone mapping, picture controls, measured brightness, black bars followed live, subtitles in the scene's color | ✅ ¹ | – | – | – | – |
 | **Picture size:** fill, anamorphic lens, scope screen (bars from the seek preview images) | ✅ | ✅ | ✅ | ✅ | not tested |
 | **Speakers on screen**, live levels, 3D room | ✅ | ✅ | ✅ | ✅ | only the layout, no levels ² |
 | **Dolby Atmos objects** in the 3D room (Atmos sent as a bitstream) | ✅ | ✅ | ✅ | ✅ | – |
 
 <sub>Dune HD firmware: the players of Dune HD and R_volution. FEL and 3D need the kernel module that CineFuze or the
-firmware loads.<br>
+firmware loads (Realtek plays 3D without one).<br>
 ¹ Tested on firmware r25; on r22 / r24 CineFuze installs the module itself, not tested yet.<br>
-² Movies play in the box's own Realtek player there, which gives CineFuze no levels.</sub>
+² Movies play in the box's own Realtek player there: it plays 3D Blu-ray by itself, and gives CineFuze no speaker levels.</sub>
 
 ### Playback
 - **Dolby Vision profile 7 FEL with its full enhancement layer**, composited on the GPU on the S928X and by the
