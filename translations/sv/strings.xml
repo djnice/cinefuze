@@ -3,7 +3,7 @@
     <string name="app_name">CineFuze</string>
 
     <!-- wall -->
-    <string name="empty_library">Inga filmer ännu.</string>
+    <string name="empty_library">Inga filmer har adderats ännu.</string>
     <string name="empty_add_sources">Lägg till källor</string>
 
     <!-- detail page -->
@@ -11,38 +11,48 @@
     <string name="genre_many">Genrer</string>
     <string name="director_one">Regissör</string>
     <string name="director_many">Regissörer</string>
-    <string name="cast_one">Rollista</string>
-    <string name="cast_many">Rollista</string>
+    <string name="cast_one">Medverkande</string>
+    <string name="cast_many">Medverkande</string>
     <string name="not_identified">"Ej identifierad  –  "</string>
-    <string name="hint_resume">OK: återuppta (%1$s)</string>
-    <string name="hint_play">OK: spela</string>
-    <string name="hint_menu">"   MENU / håll OK: mer"</string>
+    <string name="hint_resume">OK = fortsätt spela (%1$s)</string>
+    <string name="hint_play">OK = spela</string>
+    <string name="hint_menu">"   MENU / långt tryck på OK = mer info"</string>
     <string name="play">Spela</string>
-    <string name="identify_tmdb">Identifiera (TMDB)</string>
+    <string name="identify_tmdb">Identifiera i TMDB</string>
+    <string name="rescan_folder">Skanna den här mappen igen</string>
+    <string name="rescan_source">Skanna den här källan igen</string>
+    <string name="rescan_started">Skannar igen – resten av biblioteket påverkas inte</string>
     <string name="play_from_start">Spela från början</string>
     <string name="mark_unwatched">Markera som osedd</string>
     <string name="mark_watched">Markera som sedd</string>
-    <string name="hide_from_wall">Dölj från väggen</string>
-    <string name="resume_from">Återuppta från %1$s</string>
+    <string name="hide_from_wall">Visa ej på väggen</string>
+    <string name="as_film_trailer">Den här filen är filmens trailer</string>
+    <string name="as_film_extra">Den här filen är extramaterial till filmen</string>
+    <string name="resume_from">Fortsätt spela från %1$s</string>
 
     <!-- identification -->
     <string name="identify">Identifiera</string>
     <string name="field_title">Titel</string>
     <string name="field_year">År</string>
+    <string name="identify_id_hint">I stället för titeln går det också att skriva ett TMDB-nummer\neller ID från IMDb (som börjar med tt…).</string>
     <string name="search">Sök</string>
     <string name="searching">Söker …</string>
-    <string name="no_results">Inga resultat.</string>
+    <string name="no_results">Inga resultat tillgängligt.</string>
     <string name="error_fmt">Fel: %1$s</string>
-    <string name="downloading">Hämtar detaljerna: %1$s …</string>
-    <string name="hint_pick">"OK: välj   Tillbaka: avbryt"</string>
+    <string name="downloading">Hämtar detaljerad information: %1$s …</string>
+    <string name="hint_pick">"OK = välj   ·   TILLBAKA = avbryt"</string>
 
     <!-- player -->
-    <string name="playback_error">Uppspelningsfel</string>
+    <string name="playback_error">Fel vid uppspelning</string>
+    <string name="playback_not_prepared">Filmen startade inte = spelaren kunde inte öppna den på 15 sekunder.\nEn enhet på nätverket som en NAS eller server kan ta tid på sig för att svara.\nFörsök igen om en stund.</string>
+    <string name="file_missing">Filen finns inte längre kvar.\nDen kan vara omdöpt eller flyttad. %1$s → %2$s → %3$s läser in de nya namnen</string>
     <string name="chapter_of">Kapitel %1$d / %2$d</string>
     <string name="note_audio_none">Ljud: inget</string>
-    <string name="note_codec_unsupported">Formatet kan inte spelas: %1$s. Annat spår: AUDIO</string>
-    <string name="note_codec_unknown">Ett spår med okänt format kan inte spelas. Annat spår: AUDIO</string>
+    <string name="note_jump_percent">Hoppa: %1$d%%</string>
+    <string name="note_codec_unsupported">Detta format kan inte spelas: %1$s. Annat ljudspår: AUDIO</string>
+    <string name="note_codec_unknown">Ett ljudspår med okänt format kan inte spelas. Annat ljudspår: AUDIO</string>
     <string name="note_audio">Ljud %1$d / %2$d: %3$s</string>
+    <string name="note_frame">Bildruta %1$d · %2$s</string>
     <string name="note_subs_none">Undertext: ingen</string>
     <string name="note_subs">Undertext %1$d / %2$d: %3$s</string>
     <string name="note_subs_off">Undertext: av</string>
@@ -50,42 +60,81 @@
     <string name="audio_track_n">Ljudspår %1$d</string>
     <string name="subtitles">Undertext</string>
     <string name="subtitles_n">Undertext %1$d</string>
-    <string name="subtitles_file">Undertextfil</string>
+    <string name="subtitles_file">Fil med undertext</string>
     <string name="subtitles_forced">%1$s (tvingad)</string>
+    <string name="subtitles_load_network">Läs in en undertextfil från nätverket…</string>
+    <string name="subtitles_load_drive">Läs in en undertext från en lagringsenhet på enheten…</string>
+    <string name="set_ai_subs">AI-översättning av undertext med Google Gemini</string>
+    <string name="set_ai_subs_on">På (med registrerad API-nyckel)</string>
+    <string name="set_ai_subs_off">Av (ingen API-nyckel registrerad)</string>
+    <string name="set_ai_subs_hint">Engelska undertexter översätts medan filmen spelas (undertextpanelen).</string>
+    <string name="ai_key_note">En gratis API-nyckel från Google Gemini AI Studio (aistudio.google.com/apikey).\nSkriv in den manuellt eller klistra in den med hjälp av Google TV-appen i telefonen.\nSaknas informationen = funktionen avstängd.</string>
+    <string name="ai_key">Gemini API-nyckel</string>
+    <string name="ai_key_checking">Kontrollerar nyckeln…</string>
+    <string name="ai_key_bad">Nyckeln är felaktig: %1$s</string>
+    <string name="set_ai_lang">Språk att översätta till med AI</string>
+    <string name="set_ai_lang_hint">Språk som de engelska undertexterna översätts till.</string>
+    <string name="ai_key_phone">Eller skanna nyckeln med telefonen och klistra in den</string>
+    <string name="ai_key_phone_saved">Sparad, den visas även på enheten.</string>
+    <string name="ai_key_no_network">Telefonen är inte ansluten till nätverket</string>
+    <string name="phone_entry">Skriv in på telefonen</string>
+    <string name="phone_entry_scan">Skanna koden med telefonen\noch skriv eller klistra in den</string>
+    <string name="phone_entry_sent">Skickad, enheten tar hand om resten.</string>
+    <string name="phone_need_http">Det är ingen webbadress. Den måste börja med http:// eller https://</string>
+    <string name="phone_need_addon">Det är ingen adress för tillägget. Den måste börja med https://, http:// eller stremio:// (…/manifest.json).</string>
+    <string name="phone_addon_note">Klistra in tilläggets manifestadress (…/manifest.json). Enheten installerar tilläggen sedan.</string>
+    <string name="phone_iptv_note">Spellistans fält på telefonen. Tryck på OK för att lägga till den på enheten.</string>
+    <string name="help_phone_entry">Använd telefonen för långa adresser. Skanna dess QR-kod med telefonens kamera och klistra sedan in adressen. (Telefonen måste vara ansluten till samma nätverk som enheten du använder för CineFuze).</string>
+    <string name="ai_sub_row">%1$s (AI-översättning)</string>
+    <string name="ai_sub_short">%1$s (AI)</string>
+    <string name="ai_sub_src_mkv">filmens egna engelska undertexter (%1$s)</string>
+    <string name="ai_sub_no_key">Det krävs en API-nyckel för Google Gemini. Gå till Inställningar › Uppspelning</string>
+    <string name="ai_waiting">AI-översättning pågar…</string>
+    <string name="ai_busy">AI-översättning: Gemini är upptagen, försöker igen…</string>
+    <string name="online_subs">Undertexter online (från OpenSubtitles)</string>
+    <string name="online_searching">Söker…</string>
+    <string name="online_none">Inga på %1$s</string>
+    <string name="online_no_id">Okänd (filmen saknar ID för IMDb)</string>
+    <string name="online_error">Inte möjlig att kontakta: %1$s</string>
+    <string name="online_this_file">gjord för den här filen</string>
+    <string name="online_subs_sources">Undertexter online (%1$s)</string>
+    <string name="online_season_pack">säsongspaket</string>
+    <string name="note_subs_loading">Undertexter: läser in %1$s…</string>
+    <string name="note_subs_loaded">Undertexter: %1$s inläst</string>
     <string name="off">Av</string>
-    <string name="label_none">inget</string>
+    <string name="label_none">ingen</string>
     <string name="label_off">av</string>
-    <string name="ends_at">Slut: %1$s</string>
+    <string name="ends_at">Slutar: %1$s</string>
     <string name="btn_pause">"❚❚  Paus"</string>
     <string name="btn_play">"▶  Spela"</string>
     <string name="btn_audio">Ljud: %1$s</string>
     <string name="btn_subs">Undertext: %1$s</string>
     <string name="no_such_track">Inget sådant spår.</string>
-    <string name="dv_demo_on">FEL-demoläge: på</string>
-    <string name="dv_demo_off">FEL-demoläge: av</string>
-    <string name="dv_demo_no_fel">FEL-demo: bara när en Dolby Vision FEL-film spelas med FEL-komposition</string>
+    <string name="dv_demo_on">Demoläge av FEL: på</string>
+    <string name="dv_demo_off">Demoläge av FEL: av</string>
+    <string name="dv_demo_no_fel">Demoläge av FEL: bara när en Dolby Vision FEL-film spelas med en FEL-komposition</string>
 
     <!-- sources -->
     <string name="sources">Källor</string>
     <string name="refresh_library">Uppdatera biblioteket</string>
     <string name="restore_hidden">Återställ dolda filmer (%1$d)</string>
-    <string name="no_sources">Inga källor ännu.</string>
+    <string name="no_sources">Inga källor har adderats ännu.</string>
     <string name="delete">Ta bort</string>
     <string name="new_smb">Ny SMB-källa</string>
     <string name="server">Server</string>
-    <string name="share">Resurs</string>
+    <string name="share">Delning</string>
     <string name="share_hint">t.ex. My Passport</string>
     <string name="folder">Mapp</string>
-    <string name="folder_hint">t.ex. Filmer (tomt: resursens rot)</string>
+    <string name="folder_hint">t.ex. Filmer (tomt = delningens rot)</string>
     <string name="user">Användare</string>
     <string name="password">Lösenord</string>
     <string name="test_connection">Testa anslutningen</string>
     <string name="connecting">Ansluter: %1$s …</string>
-    <string name="connected">OK: %1$s, %2$d objekt i mappen</string>
+    <string name="connected">OK = %1$s, %2$d objekt i mappen</string>
     <string name="failed">Misslyckades: %1$s</string>
     <string name="add">Lägg till</string>
-    <string name="need_server">Server och resurs krävs.</string>
-    <string name="added">Tillagd: %1$s, uppdaterar biblioteket</string>
+    <string name="need_server">Server och delningen krävs.</string>
+    <string name="added">Adderad: %1$s, biblioteket läses in</string>
     <string name="add_source">Ny källa</string>
     <string name="browse_network_btn">Bläddra i nätverket</string>
     <string name="browse_local_btn">Lokal enhet (USB, disk)</string>
@@ -97,66 +146,74 @@
     <string name="browse_connecting">Ansluter till %1$s…</string>
     <string name="browse_reading">Läser mappen…</string>
     <string name="browse_login">Inloggning till %1$s</string>
-    <string name="browse_list_shares">Lista resurserna</string>
-    <string name="browse_dune_login">Dunes sparade inloggning (%1$s)</string>
-    <string name="browse_login_failed">Fel användare eller lösenord (eller ingen gåtkomst som gäst): ange inloggningen.</string>
-    <string name="browse_login_needed">Servern kräver inloggning (ingen gåtkomst som gäst): ange användare och lösenord.</string>
-    <string name="browse_dune_no_root">Dunes sparade inloggningar kan bara läsas med root-åtkomst: slå på root-åtkomst i Dunes inställningar och bläddra sedan igen.</string>
-    <string name="browse_root_title">Dunes sparade inloggning</string>
-    <string name="browse_root_text">Dune kan känna till inloggningen för den här servern, men den kan bara läsas med root-åtkomst, som är avstängd på den här spelaren. Slå på root-åtkomst för att läsa den? Den stängs av igen direkt efteråt. (Utan: ange användare och lösenord.)</string>
+    <string name="browse_list_shares">Lista delningarna</string>
+    <string name="browse_dune_login">Sparad inloggning till Dune (%1$s)</string>
+    <string name="browse_login_failed">Fel användare eller lösenord (eller ingen åtkomst som gäst): ange inloggningen.</string>
+    <string name="browse_login_needed">Servern kräver inloggning (ingen åtkomst som gäst): ange användarnamn och lösenord.</string>
+    <string name="browse_dune_no_root">Den sparade inloggningen till Dune kan bara läsas med root-åtkomst.\nSlå på root-åtkomst i Dunes inställningar och försök sedan igen.</string>
+    <string name="browse_root_title">Den sparade inloggningen i Dune</string>
+    <string name="browse_root_text">Dune kan känna till inloggningen för den här servern, men den kan bara läsas\nmed root-åtkomst, som är avstängd på den här spelaren.\nVill du slå på root-åtkomst för att läsa den?\nDen stängs av igen direkt efteråt. (Annars: ange användarnamn och lösenord.)</string>
     <string name="browse_root_yes">Ja, slå på den för läsningen</string>
     <string name="browse_root_no">Nej, jag anger inloggningen</string>
     <string name="browse_root_busy">Slår på root-åtkomst, läser Dunes inloggningar…</string>
-    <string name="browse_root_failed">Root-åtkomst kunde inte slås på: ange inloggningen.</string>
-    <string name="browse_drives">Boxens enheter</string>
-    <string name="browse_no_access">Ge CineFuze åtkomst till filerna i fönstret som visas (eller: Inställningar › Appar › CineFuze › Behörigheter)</string>
-    <string name="browse_add_movies">✓ Lägg till mappen: filmer</string>
-    <string name="browse_add_tv">✓ Lägg till mappen: serier</string>
-    <string name="browse_add_videos">✓ Lägg till mappen: övriga videor</string>
-    <string name="browse_add_photos">✓ Lägg till mappen: foton</string>
-    <string name="browse_up">upp en mapp</string>
-    <string name="browse_empty">Inget här.</string>
-    <string name="browse_exists">Mappen är redan en källa.</string>
+    <string name="browse_root_failed">Root-åtkomst kunde inte aktiveras.\nSkriv in användarnamn och lösenord.</string>
+    <string name="browse_drives">Enhetens lagringsenheter</string>
+    <string name="browse_no_access">Ge CineFuze åtkomst till filerna i fönstret som visas.\n(Eller gå till: Inställningar › Appar › CineFuze › Behörigheter)</string>
+    <string name="browse_all_files">Tillåt åtkomst till alla filer…</string>
+    <string name="browse_media_only">Bara mediefilerna visas (videor, bilder, musik).\nFör att visa resten behöver CineFuze åtkomst till alla filer</string>
+    <string name="browse_media_only_files">Bara mediefilerna visas. Tilläggsfiler (.json) behöver åtkomst till alla filer</string>
+    <string name="browse_media_only_subs">Bara mediefiler visas. Undertextfiler kräver åtkomst till alla filer</string>
+    <string name="browse_all_files_none">Den här enheten har ingen sida för åtkomst till alla filer.\nÖppna Inställningar › Appar › CineFuze › Behörigheter, eller bläddra i nätverket.</string>
+    <string name="browse_add_movies">✓ Lägg till denna mapp = Filmer</string>
+    <string name="browse_add_tv">✓ Lägg till denna mapp = Serier</string>
+    <string name="browse_add_videos">✓ Lägg till denna mapp = Övriga videor</string>
+    <string name="browse_add_photos">✓ Lägg till denna mapp = Fotografier</string>
+    <string name="browse_up">upp en nivå</string>
+    <string name="browse_empty">Det finns ingenting här.</string>
+    <string name="browse_exists">Mappen är redan angiven som källa.</string>
     <string name="browse_exists_short">redan en källa</string>
-    <string name="local_internal">Boxens lagring</string>
+    <string name="local_internal">Enhetens lagringsenheter</string>
     <string name="local_unreadable">Kan inte läsa %1$s</string>
-    <string name="local_no_access">Ingen åtkomst till boxens enheter: tryck på \"Tillåt åtkomst\" och tillåt i fönstret som visas</string>
+    <string name="local_no_access">Ingen åtkomst till enhetens lagringsenheter.\nTryck på \"Tillåt åtkomst\" och acceptera sedan i fönstret som visas</string>
     <string name="local_grant">Tillåt åtkomst</string>
-    <string name="local_partial_access">Bara delvis åtkomst: Dune indexerar inte enheten, så filerna förblir dolda. Slå på root-åtkomst i Dunes inställningar och välj sedan \"Tillåt åtkomst\"</string>
-    <string name="no_tmdb_key">Byggd utan TMDB-nyckel: bara filnamn, inga affischer.</string>
-    <string name="scan_walk">Listar: %1$s</string>
+    <string name="local_partial_access">Endast delvis åtkomst = Dune indexerar inte enheten, så filerna förblir dolda.\nSlå på root-åtkomst i Dunes inställningar och välj sedan \"Tillåt åtkomst\"</string>
+    <string name="local_partial_access_other">Vid delvis åtkomst = Android visar bara enhetens mediefiler för CineFuze,\ninga Blu-ray-mappar eller skivavbilder visas.\nTryck på \"Tillåt åtkomst\" och slå på \"Åtkomst till alla filer\" för CineFuze</string>
+    <string name="no_tmdb_key">Byggd utan TMDB-nyckel = endast filnamn, inga affischer.</string>
+    <string name="scan_walk">Skannar: %1$s</string>
 
     <!-- library scan -->
     <string name="phase_tmdb">Söker på TMDB</string>
-    <string name="phase_media">Mediainfo</string>
-    <string name="phase_language">Metadata på systemspråket</string>
+    <string name="phase_media">Skannar biblioteket</string>
+    <string name="phase_language">Metadata på samma språk som enheten</string>
     <string name="phase_tv">Serier på TMDB</string>
     <string name="scan_shows">, %1$d serier</string>
     <plurals name="scan_done">
-        <item quantity="one">Klart: %1$d film</item>
-        <item quantity="other">Klart: %1$d filmer</item>
+        <item quantity="one">Färdigt: %1$d film</item>
+        <item quantity="other">Färdigt: %1$d filmer</item>
     </plurals>
-    <string name="scan_unmatched">, %1$d ej identifierade</string>
+    <string name="scan_unmatched">, %1$d kunde inte identifieras</string>
     <!-- information panel (INFO) -->
     <string name="info_title">Uppspelningsinformation</string>
     <string name="info_video">Video</string>
     <string name="info_audio">Ljud</string>
     <string name="info_meta">Metadata</string>
     <string name="info_range">Dynamiskt omfång</string>
-    <string name="info_output">Utmatningsläge</string>
+    <string name="info_output">Läge för uppspelning</string>
     <string name="info_stream">Videoström</string>
     <string name="info_bitrate">Bithastighet</string>
     <string name="info_bit_depth">Bitdjup</string>
-    <string name="info_bits">%d bit</string>
+    <string name="info_bits">%d bits</string>
     <string name="info_hz">%1$s Hz</string>
     <string name="info_fps">%1$s fps</string>
     <string name="info_mbps">%1$s Mb/s</string>
     <string name="info_kbps">%1$s kb/s</string>
     <string name="info_aspect">Bildformat</string>
     <string name="info_decoder">Avkodare</string>
-    <string name="info_decoder_hw">MediaCodec (hårdvara)</string>
+    <string name="info_decoder_hw">Media Codec (hårdvara)</string>
     <string name="info_decoder_rtk">Realtek-spelare (RTMediaPlayer)</string>
     <string name="info_decoder_sw">libavcodec (mjukvara)</string>
+    <string name="info_decoder_mvc_hw">3D MVC · Amlogics MVC-avkodare (hårdvara)</string>
+    <string name="info_decoder_mvc_sw">3D MVC · båda vyerna på CPU (mjukvara)</string>
     <string name="info_format">Format</string>
     <string name="info_cm">CM-version</string>
     <string name="info_structure">Struktur</string>
@@ -166,21 +223,57 @@
     <string name="info_profile">Profil</string>
     <string name="info_layers">Lager</string>
     <string name="info_el_type">EL-typ</string>
+    <string name="info_drops">Missade bilder</string>
+    <string name="info_drops_fmt">%1$d av %2$d</string>
+    <string name="info_rpu_levels">RPU-nivåer</string>
+    <string name="info_soc_temp">SoC %1$s °C</string>
+    <string name="info_mem">RAM %1$d %%</string>
     <string name="info_processing">Bearbetning</string>
     <string name="info_fel">FEL-komposition (GPU)</string>
     <string name="info_fel_sc2">FEL-komposition (Dolby Vision-kärna)</string>
     <string name="info_converted">konverterad till profil 8.1</string>
+    <string name="info_mel_same">8.1 · samma bild</string>
+    <string name="info_mel_no_data">ingen bilddata</string>
+    <string name="info_hdr10plus_dv">HDR10+ → Dolby Vision 8.1</string>
     <string name="info_dv_decoder">Dolby Vision-avkodare</string>
     <string name="info_nits">%1$s / %2$s nits</string>
-    <string name="info_l1">L1 min / snitt / max</string>
+    <string name="info_l1">L1 min / genomsnitt / max</string>
+    <string name="info_analyzer">Uppmätt ljusstyrka</string>
+    <string name="info_an_wait">Mäter…</string>
+    <string name="info_an_peak">Högsta värdet (scen, utjämnad) / medelvärde</string>
+    <string name="info_an_fmt">%1$d / %2$d / %3$d nits</string>
+    <string name="info_an_dtm_on">Dynamisk tonmappning: %1$d nits som SDR-vitt</string>
+    <string name="info_an_dtm_on_hdr">Dynamisk tonmappning: %1$d nits topp, HDR10-utgång</string>
+    <string name="info_an_dtm_on_dv">Dynamisk tonmappning efter Dolby Vision-kärnan: %1$d nits topp, HDR10-utgång</string>
+    <string name="info_an_scene">Scen</string>
+    <string name="info_an_smooth">Utjämnad</string>
+    <string name="info_an_avg">Medelvärde</string>
+    <string name="info_an_unit">nits</string>
+    <string name="info_an_30s">sista 30 sek</string>
+    <string name="tune_title">Bildinställningar</string>
+    <string name="tune_keys">▲▼ = välj   ·   ◀▶ = ändra   ·   INFO = stänger</string>
+    <string name="tune_target">Ljusstyrka</string>
+    <string name="tune_knee">Högdagrar</string>
+    <string name="tune_shadow">Skuggor</string>
+    <string name="tune_peak">Skydd mot toppvärden</string>
+    <string name="tune_speed">Reaktion</string>
+    <string name="tune_target_hint">Tonmappningens mål är SDR-vitt, eller med HDR10-utmatning skärmens toppvärde.</string>
+    <string name="tune_knee_hint">Plus = bilden förblir 1:1 längre, högdagrarna rundas av senare och hårdare\nMinus = en tidigare, mjukare avrundning</string>
+    <string name="tune_shadow_hint">Lyfter (plus) eller fördjupar (minus) bildens mörkaste del, under cirka 10 nits</string>
+    <string name="tune_peak_hint">Andelen pixlar där scenens toppvärde mäts. Högre värde skyddar små högdagrar, lägre ger en ljusare bild.</string>
+    <string name="tune_speed_hint">Hur snabbt kurvan följer en ljusare eller mörkare scen (scenbyten sker alltid direkt)</string>
+    <string name="tune_white">Högdagerblekning</string>
+    <string name="tune_white_hint">Hur mycket de ljusaste högdagrarna tonas mot vitt (mot grått = alltid inom färgomfånget, nyansen behålls)</string>
+    <string name="info_an_dtm_off">Dynamisk tonmappning avstängd: endast mätning</string>
     <string name="info_l1_fmt">%1$s / %2$s / %3$s nits</string>
     <string name="info_l1_wait">väntar …</string>
     <string name="info_l5">L5 aktivt område</string>
     <string name="trailer_query">%1$s trailer</string>
     <string name="trailer_words">trailer|teaser</string>
     <string name="trailer_dubbed">dubbad</string>
-    <string name="trailer_subtitled">textad|svensk text</string>
+    <string name="trailer_subtitled">svensk undertext</string>
     <string name="sort_heading">Sortera / Filtrera</string>
+    <string name="sort_hide_watched">Dölj titlar som visats</string>
     <string name="sort_filters">filter</string>
     <string name="sort_title_asc">Från A till Ö</string>
     <string name="sort_title_desc">Från Ö till A</string>
@@ -191,17 +284,18 @@
     <string name="sort_time_desc">Längd: längst först</string>
     <string name="sort_rating_asc">Betyg: lägst först</string>
     <string name="sort_rating_desc">Betyg: högst först</string>
-    <string name="sort_added_asc">Tillagd: äldst först</string>
-    <string name="sort_added_desc">Tillagd: nyast först</string>
+    <string name="sort_added_asc">Adderad: äldst först</string>
+    <string name="sort_added_desc">Adderad: nyast först</string>
     <string name="filter_all">Alla</string>
     <string name="filter_all_year">Alla</string>
     <string name="days_short">d</string>
     <!-- the left menu and the settings page -->
     <string name="menu_movies">Filmer</string>
-    <string name="menu_recent">Nyligen tillagt</string>
+    <string name="menu_recent">Nyligen adderade</string>
     <string name="menu_uhd">4K</string>
+    <string name="menu_3d">3D</string>
     <string name="menu_collections">Samlingar</string>
-    <string name="menu_watching">Pågående</string>
+    <string name="menu_watching">Fortsätt titta</string>
     <string name="menu_tv">Serier</string>
     <string name="disc_n">Skiva %1$d</string>
     <string name="disc_chapter">Skiva %1$d, kapitel %2$d</string>
@@ -213,143 +307,230 @@
     <string name="created_by">Skapad av</string>
     <string name="mark_season_watched">Markera säsongen som sedd</string>
     <string name="mark_season_unwatched">Markera säsongen som osedd</string>
-    <string name="identify_show">Identifiera serien (TMDB)</string>
+    <string name="identify_show">Identifiera serien i TMDB</string>
     <string name="next_up">Nästa avsnitt</string>
     <string name="osd_episodes">Avsnitt</string>
     <string name="osd_chapters">Kapitel</string>
+    <string name="osd_disc_menu">Skivmeny</string>
     <string name="osd_no_chapters">Filmen har inga kapitel</string>
-    <string name="osd_episode_now">Spelas nu</string>
-    <string name="next_in">Startar om %1$d s</string>
+    <string name="osd_episode_now">Visas nu</string>
+    <string name="next_in">Startar om %1$d sekunder</string>
     <string name="play_now">Spela nu</string>
     <string name="cancel">Avbryt</string>
-    <string name="no_episodes">Inga avsnittsfiler i den här säsongen</string>
+    <string name="no_episodes">Det finns inga avsnitt för den här säsongen</string>
     <string name="menu_exit">Avsluta</string>
-    <string name="exit_ask">Avsluta CineFuze?</string>
+    <string name="exit_ask">Vill du avsluta CineFuze?</string>
     <string name="exit_yes">Ja</string>
-    <string name="watching_remove">Ta bort från Pågående</string>
+    <string name="watching_remove">Ta bort från \"Fortsätt titta\"</string>
     <string name="watching_remove_note">Nästa gång spelas den från början.</string>
     <string name="content_fmt">Innehåll: %1$s</string>
     <string name="content_movies">Filmer</string>
     <string name="content_tv">Serier</string>
     <string name="content_videos">Övriga videor</string>
-    <string name="content_photos">Foton</string>
+    <string name="content_photos">Fotografier</string>
     <string name="content_music">Musik</string>
     <!-- music: the wall, the album page, the player -->
     <string name="menu_music">Musik</string>
     <string name="menu_folders">Mappar</string>
-    <string name="browse_add_music">✓ Lägg till mappen: musik</string>
-    <string name="empty_music">Ingen musik ännu.</string>
+    <string name="browse_add_music">✓ Lägg till denna mapp = Musik</string>
+    <string name="empty_music">Ingen musik har adderats ännu.</string>
     <string name="scan_music">, %1$d album</string>
     <string name="phase_music">Musiktaggar</string>
     <string name="sort_artist">Artist</string>
-    <string name="album_tracks">%1$d spår</string>
-    <string name="album_hint">"OK: spela   ·   MENU / håll OK: identifiera   ·   Tillbaka: till väggen"</string>
-    <string name="album_hint_disc">"OK: spela med Dunes Blu-ray-spelare   ·   MENU / håll OK: identifiera   ·   Tillbaka: till väggen"</string>
+    <string name="music_various">Blandade artister</string>
+    <string name="album_tracks">%1$d melodier</string>
+    <string name="album_hint">"OK = spela   ·   MENU / långt tryck på OK = identifiera   ·   TILLBAKA = till väggen"</string>
+    <string name="album_hint_disc">"OK = spela med Dunes Blu-ray-spelare   ·   MENU / långt tryck på OK = identifiera   ·   TILLBAKA = till väggen"</string>
+    <string name="album_hint_addon">"OK = spela   ·   TILLBAKA = tillbaka"</string>
     <string name="badge_bd_audio">Blu-ray Audio</string>
     <string name="badge_dvd_audio">DVD Audio</string>
     <string name="mix_stereo">stereo</string>
-    <string name="album_identify">Identifiera albumet (MusicBrainz)</string>
+    <string name="album_identify">Identifiera albumet i MusicBrainz</string>
     <string name="field_artist">Artist</string>
     <string name="field_album">Album</string>
     <string name="album_no_art">Det finns ingen bild av albumet på MusicBrainz / fanart.tv</string>
-    <string name="album_art_got">Albumets bilder är på plats</string>
-    <string name="music_hint">"OK: paus   ·   ◀ ▶: −/+ 10 s   ·   ▲ ▼: föregående / nästa spår   ·   MENU / håll OK: spektrum   ·   Tillbaka: albumet"</string>
+    <string name="album_art_got">Albumets bilder har adderats</string>
+    <string name="music_hint">"OK = paus   ·   ◀ ▶ = ±10 sek   ·   ▲ ▼ = föregående / nästa spår   ·   MENU / långt tryck på OK = spektrum   ·   TILLBAKA = albumet"</string>
     <string name="music_next">Nästa: %1$s</string>
     <string name="music_paused">Pausad</string>
-    <string name="vis_bars">Spektrum: staplar</string>
-    <string name="vis_ring">Spektrum: ring</string>
-    <string name="vis_wave">Spektrum: neonvåg</string>
-    <string name="vis_piano">Spektrum: pianoljus</string>
+    <string name="vis_bars">Spektrum = Staplar</string>
+    <string name="vis_ring">Spektrum = Ring</string>
+    <string name="vis_wave">Spektrum = Neonvåg</string>
+    <string name="vis_piano">Spektrum = Pianoljus</string>
+    <string name="vis_lyrics">Sångtext</string>
+    <string name="lyrics_none">Det finns ingen sångtext i den här filen</string>
+    <string name="music_hint_lyrics">"OK = paus   ·   ◀ ▶ = ±10 sek   ·   ▲ ▼ = rulla sångtexten   ·   P+ / P− = nästa / föregående melodi   ·   MENU = spektrum   ·   TILLBAKA = albumet"</string>
     <!-- other videos and photos: the wall, the photo viewer -->
     <string name="menu_videos">Övriga videor</string>
-    <string name="menu_photos">Foton</string>
-    <string name="empty_tv">Inga serier ännu.</string>
-    <string name="empty_watching">Filmer du avbrutit mitt i och serier du tittar på visas här.</string>
-    <string name="empty_videos">Inga övriga videor ännu.</string>
-    <string name="empty_photos">Inga foton ännu.</string>
+    <string name="menu_photos">Fotografier</string>
+    <string name="empty_tv">Inga serier har adderats ännu.</string>
+    <string name="empty_watching">Filmer du inte tittat färdigt på och serier du tittar på visas här.</string>
+    <string name="empty_videos">Inga övriga videor har adderats ännu.</string>
+    <string name="empty_photos">Inga fotografier har adderats ännu.</string>
+    <string name="empty_all_watched">Allt här är har redan tittats på.</string>
+    <string name="show_watched_too">Visa de som setts också</string>
     <string name="scan_videos">, %1$d övriga videor</string>
-    <string name="scan_photos">, %1$d foton</string>
+    <string name="scan_photos">, %1$d fotografier</string>
     <string name="sort_folder">Mapp</string>
     <string name="sort_date_desc">Datum: nyast först</string>
     <string name="sort_date_asc">Datum: äldst först</string>
     <string name="sort_file_year">År</string>
-    <string name="photo_hint">"OK: bildspel   ·   ◀ ▶: föregående / nästa   ·   INFO: karta   ·   Tillbaka: till väggen"</string>
-    <string name="photo_no_gps">Ingen plats i det här fotot</string>
+    <string name="photo_hint">"OK = bildspel   ·   ◀ ▶ = föregående / nästa   ·   INFO = karta   ·   TILLBAKA = till väggen"</string>
+    <string name="photo_no_gps">Ingen geografik plats finns för detta fotografi</string>
     <string name="photo_slideshow">Bildspel</string>
-    <string name="photo_error">Fotot kan inte visas</string>
+    <string name="photo_error">Detta fotografi kan inte visas</string>
     <string name="settings">Inställningar</string>
     <string name="on">På</string>
-    <string name="set_sources">Nätverkskällor</string>
+    <string name="set_sources">Källor för media</string>
     <string name="set_sources_value">%1$d</string>
-    <string name="set_sources_hint">Bibliotekets källor: SMB-resurser (NAS, PC), lokala enheter (USB, disk); uppdatera biblioteket</string>
-    <string name="set_fel_demo">P7 FEL-demoläge</string>
-    <string name="set_fel_demo_hint">Varje P7 FEL-film startar med delad bild (FEL / baslager) och uppmätt L1</string>
-    <string name="set_fel_demo_sc2">Inte tillgängligt på S905X4: dess Dolby Vision-kärna komponerar FEL-bilden</string>
+    <string name="set_sources_hint">Bibliotekets källor = SMB-delningar (NAS, PC etc), lokala enheter (USB, disk),\nJellyfin, Emby, WebDAV samt manuell uppdatering av biblioteket.</string>
+    <string name="set_fel_demo">Demoläge för P7 FEL</string>
+    <string name="set_fel_demo_hint">Varje P7 FEL-film startar med en delad bild (FEL / baslager) och uppmätt L1.</string>
+    <string name="set_fel_demo_sc2">Detta är inte tillgängligt i enheter med Amlogics S905X4 systemchip. Dess Dolby Vision-kärna sätter själv samman FEL-bilden</string>
+    <string name="set_dtm">Dynamisk tonmappning</string>
+    <string name="set_dtm_nits">%1$d nits</string>
+    <string name="set_dtm_hint">Varje scen mäts och dess högdagrar anpassas till dessa nits i stället för att klippas.\nDet gäller för filmer i formaten HDR10, HDR10+ och Dolby Vision.\nMed SDR-utgång blir dessa nits SDR-vitt (Dunes HDR-inställning återställs efter filmen).</string>
+    <string name="set_dtm_module">Kräver videoprocessorns modul (dvfel_vp).\nDess Dune-tillägg ”DV video processor”, eller starta en Dolby Vision FEL-film en gång och svara Ja på frågan (appens egen modul läses in bredvid FEL-modulen)</string>
+    <string name="set_dtm_out">Värde för tonmappningen</string>
+    <string name="set_dtm_out_hint">HDR10 = för en HDR-projektor eller TV anpassas filmen till denna toppvärde och skickas ut som HDR10.\nSDR = dessa nits blir SDR-vitt.\nGäller även Dolby Vision (profil 7, 8). Dunes Dolby Vision-utgång anpassas under filmen och återställs efteråt.</string>
+    <string name="set_dtm_dv_src">Högsta nivå för scenen i Dolby Vision</string>
+    <string name="set_dtm_dv_src_l1">Från filmen (L1)</string>
+    <string name="set_dtm_dv_src_measured">Uppmätt</string>
+    <string name="set_dtm_dv_src_hint">L1 = högsta nivån som metadata för filmens Dolby Vision anger för varje scen, från hela mastern.\nUppmätt = enheten mäter bilden själv, som för HDR10-filmer.</string>
+    <string name="set_hdr10plus_dv">HDR10+ visas som Dolby Vision</string>
+    <string name="set_hdr10plus_dv_hint">Filmer i formatet HDR10+ skickas till TV:n som Dolby Vision profil 8.1, med scenens metadata omvandlad (som i SamuriHL:s CoreELEC).</string>
+    <string name="set_hdr10plus_dv_realtek">Realtek-enheter: gäller endast MKV-filmer, spelas av Realtek-spelaren som Dolby Vision 8.1 (experimentellt)</string>
+    <string name="set_hybrid_hdr">Hybridfilmer (Dolby Vision &amp; HDR10+)</string>
+    <string name="set_hybrid_hdr_hint">Välj vilket format som skall skickas till TV:n. Vissa TV-apparater, som t.ex. Philips och MediaTek, väljer HDR10+ när båda formaten är tillgängliga.</string>
     <string name="set_mvc_decoder">3D MVC-avkodare</string>
     <string name="set_mvc_hardware">Hårdvara</string>
     <string name="set_mvc_software">Mjukvara</string>
-    <string name="set_mvc_decoder_hint">S928X. Gäller från nästa film.</string>
-    <string name="set_trickplay">Förhandsbilder vid spolning (trickplay)</string>
-    <string name="set_trickplay_hint">Skapas i bakgrunden medan inget spelas; en film tar cirka 1,5 minuter</string>
-    <string name="set_trailer_auto">Trailer på detaljsidan</string>
-    <string name="set_trailer_auto_hint">Startar av sig själv 2 s efter att en films sida öppnats; extramaterialet spelar den ändå när detta är av</string>
-    <string name="set_trailer_volume">Trailerns volym</string>
-    <string name="set_trailer_volume_hint">Jämfört med filmens egen volym</string>
+    <string name="set_mvc_decoder_hint">S928X. Aktiveras från nästa film.</string>
+    <string name="set_trickplay">Bilder vid spolning (trickplay)</string>
+    <string name="set_trickplay_hint">Skapas i bakgrunden när inget spelas; en film tar cirka 1,5 till 2 minuter.</string>
+    <string name="set_afr_direct">Byte av uppdateringsfrekvens</string>
+    <string name="set_afr_direct_on">Direkt (HDMI-läge)</string>
+    <string name="set_afr_direct_off">Android</string>
+    <string name="set_afr_direct_hint">Direkt = CineFuze ställer in HDMI-läget till filmens bildfrekvens med nuvarande upplösning och återställer den efteråt – när TV:n bibehåller 60 Hz.\nAndroid = enhetens egen inställning av bildfrekvens bestämmer.\nZidoo = Använder Direkt som standard.</string>
+    <string name="set_afr_resolution">Upplösning</string>
+    <string name="set_afr_resolution_native">Filmens</string>
+    <string name="set_afr_resolution_desktop">Menyns</string>
+    <string name="set_afr_resolution_hint">Filmens upplösning = en 1080p-film skickas i 1080p (720p vid 50/60 Hz) och TV:n eller projektorn skalar upp den till inställd upplösning (som högst menyns upplösning).\nMenyns =  allt i menyns upplösning, enheten skalar upp till inställd upplösning.</string>
+    <string name="set_front_display">Display på spelarens framsida</string>
+    <string name="set_front_display_clock">Klocka</string>
+    <string name="set_front_display_elapsed">Förfluten tid</string>
+    <string name="set_front_display_remaining">Återstående tid</string>
+    <string name="set_front_display_hint">Vad displayen på spelarens framsida visar medan en film spelas i CineFuze.</string>
+    <string name="help_front_display">Förfluten eller återstående tid = filmens timmar, minuter och sekunder (på en 6-siffrig display)\nKlocka = spelarens klocka visas.\nAv = ingenting visas under tiden en film visas. Efter filmen kommer klockan tillbaka.</string>
+    <string name="trickplay_line">Förhandsbilder: %1$s %2$d%% – %3$d kvar</string>
+    <string name="set_status_server">Aktivering av hemautomation</string>
+    <string name="set_status_server_hint">Vad som spelas från den lokala nätverket. Avsett för Home Assistant och liknande: %1$s.</string>
+    <string name="set_online_extras">Trailers och extramaterial online</string>
+    <string name="set_online_extras_hint">På = Trailers, extramaterial och soundtrack från YouTube visas på filmens detaljsida.\nAv = inget från YouTube visas, bara dina egna filer.</string>
+    <string name="set_trailer_auto">Visa trailer på detaljsidan</string>
+    <string name="set_trailer_auto_hint">Startar av sig själv efter att en films detaljsida öppnats; extramaterialet spelar trailern ändå när denna inställning är avstängd.</string>
+    <string name="set_trailer_again">Trailer spelas igen efter filmen är slut</string>
+    <string name="set_trailer_again_hint">På = trailern visas på detaljsidan när man sett klart på filmen.\nAv = trailern visas först nästa gång du öppnar detaljbilden för filmen.</string>
+    <string name="set_trailer_volume">Ljudvolym för trailern</string>
+    <string name="set_trailer_volume_hint">I jämförelse med filmens egen volym.</string>
+    <string name="set_trailer_place">Placering av trailern</string>
+    <string name="set_trailer_place_window">I ett eget fönster</string>
+    <string name="set_trailer_place_corner">Övre högra hörnet</string>
+    <string name="set_trailer_place_corner_large">Uppe till höger i större format</string>
+    <string name="set_trailer_place_hint">I ett fönster bredvid texten, eller större i skärmens övre högra hörn, med vänstra och nedre kanten uttonade.</string>
+    <string name="set_loading_cover">Medan en film laddas</string>
+    <string name="set_loading_cover_on">Bakgrundsbild och logo</string>
+    <string name="set_loading_cover_off">Svart</string>
+    <string name="set_loading_cover_hint">Fram till första bilden visas, till filmens bakgrundsbild med logo visas, eller en svart skärm.</string>
+    <string name="set_hdmi_content_type">Typ av innehåll via HDMI</string>
+    <string name="set_hdmi_content_type_hint">Information till en videoprocessor (madVR, Lumagen) eller TV:n finns i HDMI-signalen.\nInformation om filmen medan den spelas, grafik som visas i menyerna.\nEn del TV-apparater byter bildläge baserat på den informationen.</string>
     <string name="set_trailer_silent">Tyst</string>
-    <string name="set_sub_size">Undertextstorlek</string>
+    <string name="set_sub_position">Undertextens placering</string>
+    <string name="set_sub_position_hint">Höjd från nederkanten i procent av skärmens höjd.\n(Cirka 13% hamnar den inne i bilden på en 2.39-film på en CinemaScope-duk.)\nVärden under 0 placerar den i det svarta fältet under en 2.39-film (för madVR\'s Dynamic Subtitle Overlay).\nDet går även att ändra värdet under uppspelning i listan med undertexter.</string>
+    <string name="set_sub_size">Storlek på undertexten</string>
     <string name="set_sub_size_normal">Normal</string>
-    <string name="set_sub_bg">Undertextbakgrund</string>
+    <string name="set_sub_bg">Bakgrund för undertexten</string>
     <string name="set_sub_bg_none">Ingen</string>
     <string name="set_sub_bg_half">Halvtransparent</string>
     <string name="set_sub_bg_black">Svart</string>
-    <string name="set_sub_hint">I CineFuze-spelaren, från nästa film</string>
-    <string name="set_audio_lang">Ljudspråk</string>
+    <string name="set_sub_hint">I CineFuze-spelaren, aktiveras från nästa film.</string>
+    <string name="set_audio_lang">Språk för ljudet</string>
     <string name="set_audio_lang_orig">Original</string>
-    <string name="set_audio_lang_hint">Ljudspåret en film startar med; Original: filens eget (dess första, standardspår). Ett spår du byter till under en film behålls för den filmen</string>
-    <string name="set_audio_best">Bästa ljudspår</string>
-    <string name="set_audio_best_hint">Av språkets ljudspår (med Original filens standardspårs språk) det bästa: förlustfritt och Atmos / DTS:X först, sedan flest kanaler; inga kommentarer. Av: det första</string>
+    <string name="set_audio_lang_hint">Ljudspåret som en film startar med.\nOriginal = filmens eget (det första standardspåret). Byter du ljudspår för en film sparas det för den filmen.</string>
+    <string name="set_audio_best">Bästa ljudspåret</string>
+    <string name="set_audio_best_hint">Av ljudspåren som finns för det valda språket. Vid valet \"Orginal\" väljs filmens bästa ljudspår för orginalspråket.\nBästa ljudspåret = förlustfritt och Atmos / DTS:X först, sedan ljudspåret med flest kanaler; inga ljudspår med kommentarer.\nAvstängd = det första ljudspåret.</string>
     <string name="set_audio_delay">Ljudfördröjning</string>
-    <string name="set_audio_delay_hint">Flyttar ljudet i förhållande till bilden i alla filmer, om det kommer för tidigt eller för sent med den här tv:n och receivern (+: senare). Även i spelarens ljudpanel (Vänster / Höger)</string>
-    <string name="set_sub_lang">Undertextspråk</string>
-    <string name="set_sub_lang_file">Som filen anger</string>
-    <string name="set_sub_lang_hint">Undertexten en film startar med; Som filen anger: dess standard- eller tvingade spår. Undertext du byter till under en film behålls för den filmen</string>
-    <string name="set_sub_forced">Endast tvingad undertext</string>
-    <string name="set_sub_forced_hint">Bara det valda språkets tvingade spår (främmande dialog, skyltar) när filmen har ett; annars ingen undertext</string>
+    <string name="set_audio_delay_hint">Justerar ljudet i förhållande till bilden för alla filmer, när ljudet kommer för tidigt eller för sent med den aktuella TV:n och receivern. n+ innebär att ljudet kommer senare. Denna inställning finns även i spelarens ljudpanel (Vänster / Höger).</string>
+    <string name="set_audio_delay_fine">Ljudfördröjning i steg om 5 ms</string>
+    <string name="set_audio_delay_fine_hint">Av = steg om 25 ms. I spelarens ljudpanel justerar knapparna  Vänster / Höger fortfarande ±25 ms.</string>
+    <string name="set_track_keys">Knapparna LJUD / UNDERTEXT</string>
+    <string name="set_track_keys_list">Visar lista över melodier/kapitel</string>
+    <string name="set_track_keys_next">Hoppare till nästa melodi/avsnitt</string>
+    <string name="set_track_keys_hint">Avgör vad fjärrkontrollens ljud- och undertextknappar gör under uppspelning. Visar lista över melodier/kapitel eller hoppar direkt till nästa melodi.</string>
+    <string name="set_sub_lang">Språk för undertexter</string>
+    <string name="set_sub_lang_file">Som det definierats i filen</string>
+    <string name="set_sub_lang_hint">Undertexten som en film startar med.\nSom det definierats i filen = filmens standard- eller tvingade undertext.\nByter man undertext för en film sparas det för den filmen.</string>
+    <string name="set_sub_forced">Endast tvingad undertexter</string>
+    <string name="set_sub_forced_hint">Bara de tvingande undertexterna för det valda språket (dialog och symboler) visas när de finns några. I övrigt visas inga undertexter.</string>
+    <string name="set_save_online_subs">Spara nedladdade undertexter</string>
+    <string name="set_save_online_subs_hint">En undertext som laddas ner under uppspelning sparas i samma katalog som filmen (med namnet \"Filmens namn.sv.srt\"), så att den finns där nästa gång filmen spelas. Delningen av katalogen måste tillåta att man får skriva där.</string>
+    <string name="note_sub_saved">Sparad tillsammans med filmen: %1$s</string>
+    <string name="note_sub_save_exists">Finns redan tillsammans med filmen: %1$s</string>
+    <string name="note_sub_save_failed">Kunde inte sparas tillsammans med filmen: %1$s</string>
+    <string name="set_sub_foreign">Undertexter för ljudspår i ett annat språk</string>
+    <string name="set_sub_foreign_hint">När ljudets språk inte är på ditt eget språk (Inställningar › Uppspelning › Ljudspråk)\nvisas dina undertexter. Det gäller vid start av filmen och när du väljer ett annat ljudspår.\nDitt eget språk = undertexten vald ovan eller om det är avstängt väljs ljudspårets språk.</string>
     <string name="set_player">Spelare</string>
     <string name="set_player_cinefuze">CineFuze</string>
     <string name="set_player_dune">Dune</string>
-    <string name="set_player_hint">Dune: filmer, avsnitt och övriga videor spelas i Dunes egen spelare (dess OSD och inställningar), positionen sparas; Blu-ray-mappar och ISO-filer stannar i Dune hela vägen</string>
-    <string name="set_player_no_fel">I den här firmwaren (r22 / r24) saknar Dunes spelare Dolby Vision FEL: P7 FEL-filmer spelas utan</string>
-    <string name="set_player_no_fel_app">Dune-appens spelare saknar Dolby Vision FEL: P7 FEL-filmer spelas utan</string>
-    <string name="dune_fallback">Dunes spelare startade inte: försöker igen på ett annat sätt</string>
+    <string name="set_player_hint">CineFuze = CineFuze egen spelare (Dolby Vision FEL, informationspanelen, undertexten online, favoritscener).\nBlu-ray-mappar och ISO-filer = menyer visas i Dunes externa spelare, filmer som startas därifrån visas i CineFuze (filmer som består av flera delar spelas i Dune). Filmer utan menyer spelas i CineFuze.\nDune = filmer, avsnitt och övriga videor spelas i Dunes externa spelare (med dess OSD och inställningar). Uppspelad position i filmen sparas. Blu-ray-mappar och ISO-filer spelas alltid i Dune - med eller utan menyer.</string>
+    <string name="set_player_hint_realtek">CineFuze = CineFuze egen spelare (informationspanelen, undertexten online, favoritscener).\nBlu-ray-mappar och ISO-filer = menyn visas i Dunes externa spelare, filmen som startas därifrån visas i CineFuze (filmer som består av flera delar spelas i Dune). Filmer utan menyer spelas i CineFuze.\nDune = filmer, avsnitt och övriga videor spelas i Dunes externa spelare (med dess OSD och inställningar). Uppspelad position i filmen sparas. Blu-ray-mappar och ISO-filer spelas alltid i Dune - med eller utan menyer.</string>
+    <string name="set_player_no_fel">Med denna spelares interna mjukvara (r22/r24) saknar Dunes-spelare Dolby Vision FEL. Filmer med P7 FEL spelas utan denna funktion</string>
+    <string name="set_player_no_fel_app">Dune externa spelare saknar stöd för Dolby Vision FEL. Filmer med P7 FEL spelas utan denna funktion</string>
+    <string name="dune_fallback">Dunes externa spelare startade inte, försöker igen på ett annat sätt</string>
     <string name="set_layout">Layout</string>
-    <string name="set_layout_hint">Spotlight (den valda titeln stor, en rad under), en hel affischvägg eller två rader stora affischer (bara 16:9), på en 16:9-skärm eller i ett 2,39:1-band för en CinemaScope-skärm</string>
+    <string name="set_layout_hint">Spotlight = den valda titeln visas detaljerat, en rad under, eller två rader med\nsmå affischer (endast för 16:9).\nEn hel affischvägg eller två rader stora affischer (endast för 16:9), eller tre rader\nmed små affischer (endast 2.39:1).\nPå en 16:9-skärm eller i ett 2.39:1-band för en CinemaScope-duk.</string>
+    <string name="set_layout_set">Vad layoutknappen växlar mellan</string>
+    <string name="set_layout_set_all">Alla layouter</string>
+    <string name="set_layout_set_16x9">Endast 16:9 layouter</string>
+    <string name="set_layout_set_scope">Endast 2.39:1 layouter</string>
+    <string name="set_layout_set_hint">Vilka layouter som menyradens layoutknapp och fjärrkontrollens röda knapp växlar mellan. Välj det format som stämmer överens med den storlek på skärm/duk som används.</string>
     <string name="menu_layout">Layout</string>
     <string name="layout_mode">%1$d rader · %2$s</string>
-    <string name="set_tmdb_lang">TMDB-språk</string>
-    <string name="set_tmdb_lang_hint">Titlar, handlingar, affischer och logotyper från TMDB på det här språket</string>
-    <string name="set_lang_ui">Gränssnittsspråk (%1$s)</string>
-    <string name="set_footer">"◀ ▶: kategorier / inställningar   OK: ändra   TILLBAKA: till väggen"</string>
-    <string name="set_sync">Synka visningsstatus mellan boxar</string>
-    <string name="set_sync_hint">Återupptagningspunkter och sedd-markeringar delas med de andra boxarna, i källornas mappar (.cinefuze)</string>
-    <string name="sync_off">Av: inget läses eller skrivs på resurserna</string>
-    <string name="sync_never">Inte synkad ännu</string>
-    <string name="sync_ok">Senaste synk: %1$s · %2$s</string>
+    <string name="set_tmdb_lang">Språk för TMDB</string>
+    <string name="set_tmdb_lang_hint">Titlar, beskrivningar, affischer och logotyper hämtas från TMDB på det valda språket.</string>
+    <string name="set_tmdb_server">TMDB-server</string>
+    <string name="set_tmdb_server_default">TMDB</string>
+    <string name="set_tmdb_server_own_key">egen API-nyckel</string>
+    <string name="set_tmdb_server_hint">När TMDB är blockerad = Ange en adress för en spegel eller proxy eller en egen API-nyckel.</string>
+    <string name="tmdb_server_note">Ett tomt fält använder TMDB:s adresser och den inbyggda nyckeln.\nEtt värddatornamn ensamt får TMDB:s sökväg (/3, /t/p).</string>
+    <string name="tmdb_api_base">API-adress</string>
+    <string name="tmdb_image_base">Adress för bilder</string>
+    <string name="tmdb_api_key">API-nyckel</string>
+    <string name="tmdb_api_key_hint">den inbyggda</string>
+    <string name="set_lang_ui">Språk i gränssnittet (%1$s)</string>
+    <string name="set_footer">"◀ ▶ = kategorier / inställningar   ·   OK = ändra   ·   TILLBAKA = till väggen"</string>
+    <string name="set_sync">Synkronisera status avseende det du tittat på mellan enheterna</string>
+    <string name="set_sync_hint">Lägen för att återuppta tittandet på en film samt information om det man tidigare\nsett delas med andra enheter. Informationen sparas i källornas mappar i filen .cinefuze.</string>
+    <string name="sync_off">Av = inget läses eller skrivs till de delande enheterna lokalt eller på nätverket</string>
+    <string name="sync_never">Inte har synkroniserats ännu</string>
+    <string name="sync_ok">Senaste synkronisering: %1$s · %2$s</string>
     <plurals name="sync_boxes">
-        <item quantity="one">%1$d box (%2$s)</item>
-        <item quantity="other">%1$d boxar (%2$s)</item>
+        <item quantity="one">%1$d enhet (%2$s)</item>
+        <item quantity="other">%1$d enheter (%2$s)</item>
     </plurals>
     <string name="sync_read_error">Läsfel: %s</string>
     <string name="sync_write_error">Skrivfel: %s</string>
-    <string name="set_box_name">Boxens namn</string>
-    <string name="set_box_name_hint">De andra boxarna ser den här boxens fil under det här namnet (ID %s)</string>
+    <string name="set_box_name">Enhetens namn</string>
+    <string name="set_box_name_hint">De andra enheterna ser den här enhetens fil under det här namnet (ID %s).</string>
     <string name="box_name_save">Spara</string>
     <string name="box_name_default">Standard (%s)</string>
     <!-- cast, extras and soundtrack -->
-    <string name="cast_title">Rollista</string>
+    <string name="cast_title">Medverkande</string>
     <string name="sub_up">Detaljer</string>
     <string name="bio_role">som %1$s</string>
     <string name="extras_title">Extramaterial</string>
+    <string name="local_extra_trailer">Trailer</string>
+    <string name="local_extra_extra">Extramaterial</string>
     <string name="soundtrack_title">Soundtrack</string>
     <string name="extras_cue">Extramaterial och soundtrack</string>
     <string name="extra_trailer">Trailer</string>
@@ -357,83 +538,99 @@
     <string name="extra_featurette">Featurette</string>
     <string name="extra_behind">Bakom kulisserna</string>
     <string name="extra_clip">Klipp</string>
-    <string name="extra_bloopers">Misstag</string>
-    <string name="extra_opening">Öppningstexter</string>
-    <string name="soundtrack_searching">Söker efter soundtracket…</string>
-    <string name="extra_unplayable">Videon kan inte spelas</string>
+    <string name="extra_bloopers">Misslyckade scener</string>
+    <string name="extra_opening">Inledande texter</string>
+    <string name="soundtrack_searching">Söker efter soundtrack…</string>
+    <string name="extra_unplayable">Denna video kan inte spelas</string>
     <string name="extra_loading">Laddar…</string>
-    <string name="cast_loading">Laddar rollistan…</string>
-    <string name="cast_none">TMDB har ingen rollista för den här titeln.</string>
-    <string name="cast_error">Rollistan kunde inte laddas: %1$s</string>
+    <string name="cast_loading">Laddar information om medverkande…</string>
+    <string name="cast_none">TMDB har inga uppgifter avseende medverkande för den här titeln.</string>
+    <string name="cast_error">Information om medverkande kunde inte laddas: %1$s</string>
     <string name="bio_born">Född: %1$s</string>
     <string name="bio_died">Död: %1$s</string>
     <string name="bio_age">%1$d år gammal</string>
     <string name="bio_lived">blev %1$d år</string>
-    <string name="bio_none">Ingen biografi finns på TMDB.</string>
+    <string name="bio_none">Ingen biografi om personen finns på TMDB.</string>
+    <string name="bio_films_button">Filmer</string>
+    <string name="bio_text_button">Biografi</string>
+    <string name="bio_films_loading">Laddar filmerna…</string>
+    <string name="bio_films_none">TMDB hittar inga filmer för denna person</string>
+    <string name="bio_films_error">Filmerna kunde inte laddas: %1$s</string>
+    <string name="bio_films_count">Filmer: %1$d</string>
+    <string name="bio_films_count_own">Totalt antal filmer: %1$d   ·   I biblioteket finns: %2$d</string>
+    <string name="bio_film_own">I biblioteket</string>
     <string name="nfs_export">NFS (Dune BD)</string>
-    <string name="nfs_export_hint">tomt: över SMB med den här källans inloggning; eller en NFS-export (t.ex. %1$s)</string>
-    <string name="bd_unsupported">Blu-ray-mappar och skivavbildningar spelas bara med Dunes egen spelare</string>
-    <string name="disc_with_menu">Spela med skivmenyn</string>
-    <string name="disc_without_menu">Spela utan menyn</string>
-    <string name="disc_lite">Spela i lite-läge (bara filmen)</string>
-    <string name="update_title">Ny version: %1$s</string>
-    <string name="update_current">Den här: %1$s</string>
+    <string name="nfs_export_hint">Om det lämnas tomt = via SMB med den här källans inloggning eller via en NFS-export (t.ex. %1$s).</string>
+    <string name="jf_dune_share">Adress för Dunes externa spelare</string>
+    <string name="jf_dune_share_hint">smb://server/utdelning/mapp eller nfs://server:/export/mapp</string>
+    <string name="bd_unsupported">Blu-ray-mappar och kopior av diskar spelas bara med Dunes externa spelare</string>
+    <string name="dvd_folder_unsupported">Den här DVD-mappen kan bara spelas från en nätverksresurs som\nenheten kan montera (en DVD-kopia, .ISO, spelas från alla källor)</string>
+    <string name="disc_with_menu">Spela med diskens meny</string>
+    <string name="disc_without_menu">Spela utan meny</string>
+    <string name="disc_lite">Spela i enkelt läge (bara filmen)</string>
+    <string name="update_title">Ny version finns att ladda ner: %1$s</string>
+    <string name="update_current">Denna version är installerad: %1$s</string>
+    <string name="update_main_apk">Den här enheten har en version av CineFuze avsedd för Android 6 installerad.\nDet finns en version av CineFuze tillgänglig för den Android-version som enheten har.</string>
     <string name="update_install">Uppdatera</string>
     <string name="update_later">Senare</string>
     <string name="update_skip">Hoppa över den här versionen</string>
     <string name="update_downloading">Hämtar… %1$d %%</string>
     <string name="update_download_failed">Hämtningen misslyckades. Försök igen senare.</string>
     <string name="update_failed">Uppdateringen misslyckades: %1$s</string>
-    <string name="disc_no_menu_failed">Skivan kan inte startas utan sin meny (filmen består av flera klipp)</string>
-    <string name="bd_fallback">Dunes Blu-ray-spelare startade inte: försöker igen på ett annat sätt</string>
-    <string name="set_iphone_dv">iPhone Dolby Vision-videor (50 / 60 fps)</string>
+    <string name="disc_no_menu_failed">Skivan kan inte startas utan sin meny (filmen består av flera klipp/sektioner)</string>
+    <string name="bd_fallback">Dunes externa spelare startade inte. Försöker igen på ett annat sätt</string>
+    <string name="set_iphone_dv">iPhone Dolby Vision-videor (50/60 fps)</string>
     <string name="set_iphone_dv_hlg">HLG</string>
     <string name="set_iphone_dv_dv">Dolby Vision</string>
-    <string name="set_iphone_dv_hint">HLG: mjukt; Dolby Vision: boxen tappar bildrutor i många av dessa 4K60-klipp</string>
+    <string name="set_iphone_dv_hint">HLG = spelas utan avbrott.\nDolby Vision = enheten tappar bildrutor i många av dessa klipp i 4K60-formatet.</string>
     <string name="set_cat_library">Bibliotek</string>
     <string name="set_cat_look">Utseende</string>
     <string name="set_cat_playback">Uppspelning</string>
+    <string name="set_cat_video">Bild</string>
+    <string name="set_cat_subtitles">Undertexter</string>
     <string name="set_cat_audio">Ljud</string>
-    <string name="set_cat_photos">Foton</string>
-    <string name="set_cat_sync">Synk</string>
+    <string name="set_cat_sync">Synkronisering</string>
     <string name="set_cat_about">Om</string>
     <string name="set_about_version">Version</string>
     <string name="set_about_author">Upphovsman</string>
     <string name="set_about_home">Hemsida</string>
     <string name="set_about_update">Sök efter uppdateringar</string>
-    <string name="set_about_update_hint">Letar efter en nyare CineFuze på GitHub</string>
-    <string name="set_about_checking">Letar…</string>
-    <string name="set_about_latest">Det här är den senaste versionen</string>
+    <string name="set_about_update_hint">Letar efter en nyare version av CineFuze på GitHub.</string>
+    <string name="set_about_checking">Söker…</string>
+    <string name="set_about_latest">Du har den senaste versionen installerad</string>
     <string name="set_about_check_failed">GitHub kunde inte nås</string>
-    <string name="set_slideshow">Bildspelsstil</string>
-    <string name="set_slideshow_hint">Polaroid flight: ett kort flyger in över det suddiga fotot; photo table: kameran glider från foto till foto; gallery wall: fotot reser sig ur en vägg av foton; zoom collage: kameran rusar från foto till foto över en collage; minnen: fotot driver i en rundad ram över sin egen svartvita kopia, med ett vitt blixtljus mellan fotona och en handskriven bildtext</string>
+    <string name="set_slideshow">Utseende för bildspelet</string>
+    <string name="set_slideshow_hint">Polaroid flight = ett kort flyger in över det suddiga fotografiet.\nPhoto table = kameran glider från fotografi till fotografi.\nGallery wall = fotografiet reser sig ur en vägg av fotografier.\nZoom collage = kameran rusar från fotografi till fotografi över en collage.\nMinnen = fotografiet driver i en rundad ram över sin egen svartvita kopia, med ett vitt blixtljus mellan fotografierna och en handskriven bildtext.\nVintage = en film bränns mellan fotografierna, varje fotografi först som en gammal svartvit kopia, sedan visad i färg med pensel i en tunn vit ram, färgen rinner ut över ramen, med en handskriven bildtext.\nAkvarell = varje fotografi flyger in på en kopia med krämvit kant över skissat papper, dess färger sipprar fram under den som akvarell, med en bildtext i tunna versaler.</string>
     <string name="slideshow_polaroid">Polaroid flight</string>
     <string name="slideshow_table">Photo table</string>
     <string name="slideshow_gallery">Gallery wall</string>
     <string name="slideshow_zoom">Zoom collage</string>
     <string name="slideshow_memories">Minnen</string>
-    <string name="set_slideshow_sepia">Brunnad filmlook</string>
-    <string name="set_slideshow_sepia_hint">En varm, brunnad filmton på bildspelet (photo tables övriga kopior blir sepia); ljusstyrkan och ljusläckorna finns kvar oavsett</string>
+    <string name="set_slideshow_sepia">Bruntonad filmlook</string>
+    <string name="set_slideshow_sepia_hint">En varm, bruntonad filmton på bildspelet (övriga bilder blir sepia). Ljusstyrkan och ljusläckorna är oförändrade.</string>
     <string name="set_slideshow_music">Musik under bildspelet</string>
-    <string name="set_slideshow_music_hint">Från musikbiblioteket: ett album i ordning, eller all musik blandad; börjar om vid slutet</string>
-    <string name="slideshow_music_shuffle">Blandat (all musik)</string>
-    <string name="slideshow_preview_none">Inga foton i biblioteket ännu</string>
+    <string name="set_slideshow_music_hint">Musik från biblioteket = ett album med melodier i ordning eller musik i slumpmässig ordning. Uppspelningen börjar om i slutet.</string>
+    <string name="slideshow_music_shuffle">Slumpmässigt (all musik)</string>
+    <string name="slideshow_preview_none">Det finns inga fotografier i biblioteket ännu</string>
     <!-- the new look (fuze-look) -->
     <string name="layout_spot">Spotlight</string>
     <string name="layout_full">Hel vägg</string>
     <string name="layout_large">Stora affischer</string>
-    <string name="runtime_hm">%1$d h %2$d min</string>
+    <string name="layout_small">Små affischer</string>
+    <string name="layout_spot_small">Spotlight + små affischer</string>
+    <string name="runtime_hm">%1$d tim %2$d min</string>
     <string name="runtime_m">%1$d min</string>
     <string name="hero_seasons">%1$d säsonger</string>
     <string name="hero_episodes">%1$d avsnitt</string>
     <string name="hero_watched">Sedd</string>
+    <string name="trailer_coming">Trailern börjar strax</string>
     <string name="hero_new">Nytt i biblioteket</string>
     <string name="hero_resume">Fortsätt · %1$s</string>
     <string name="hero_continue">Återuppta · %1$s</string>
     <string name="hero_details">Detaljer</string>
     <string name="hero_open">Öppna</string>
     <string name="hero_episodes_button">Avsnitt</string>
-    <string name="hero_tracks">%1$d spår</string>
+    <string name="hero_tracks">%1$d melodier</string>
     <string name="detail_from_start">Från början</string>
     <string name="detail_extras">Extramaterial</string>
     <string name="detail_more">Mer</string>
@@ -453,14 +650,17 @@
     <string name="tech_subs_unknown">%1$d (inget språk)</string>
     <string name="marked_watched">Markerad som sedd</string>
     <string name="marked_unwatched">Markerad som osedd</string>
-    <string name="director_line">Regi: %1$s</string>
+    <string name="director_line">Regissör: %1$s</string>
+    <plurals name="country_label"><item quantity="one">Land</item><item quantity="other">Länder</item></plurals>
+    <plurals name="company_label"><item quantity="one">Studio</item><item quantity="other">Studior</item></plurals>
+    <string name="streaming_on">Streamar nu</string>
     <string name="chapter_n">KAPITEL %1$d</string>
     <!-- favourite scenes (the Kodi skin's) -->
     <string name="scenes_title">Favoritscener</string>
-    <string name="scene_mark_start">Scenstart</string>
-    <string name="scene_mark_end">Scenslut</string>
-    <string name="scene_marked">Scenstart: %1$s</string>
-    <string name="scene_end_hint">Blå knappen: slutet på scenen</string>
+    <string name="scene_mark_start">Favoritscenens start</string>
+    <string name="scene_mark_end">Favoritscenes slut</string>
+    <string name="scene_marked">Favoritscenens start: %1$s</string>
+    <string name="scene_end_hint">Blå knapp = slutet på scenen</string>
     <string name="scene_need_start">Markera först scenens start med den gula knappen</string>
     <string name="scene_too_short">Scenen måste vara minst 10 sekunder lång</string>
     <string name="scene_unsupported">Favoritscener kan inte sparas för den här videon</string>
@@ -470,33 +670,97 @@
     <string name="scene_name">Titel</string>
     <string name="scene_default_name">Ny favoritscen</string>
     <string name="scene_save">Spara</string>
-    <string name="scene_discard">Kasta</string>
+    <string name="scene_discard">Glöm bort</string>
     <string name="scene_saved">Scenen har sparats (%1$s – %2$s)</string>
     <string name="scene_loop">Slinga</string>
     <string name="scene_rename">Byt namn</string>
     <string name="scene_delete_q">Ta bort scenen ”%1$s”?</string>
-    <string name="scene_looping">Spelar scenen i slinga</string>
+    <string name="scene_looping">Spelar scenen löpande/slinga</string>
     <string name="scene_label">Scen: %1$s</string>
-    <string name="scenes_hint">OK: spela   ·   MENU / håll OK: scenens alternativ</string>
+    <string name="scenes_hint">OK = spela   ·   MENU / långt tryck på OK = alternativ för scenen</string>
+    <!-- spellistor med scener -->
+    <string name="menu_scenes">Favoritscener</string>
+    <string name="scene_add">Lägg till i spellista</string>
+    <string name="scene_add_title">Lägg till ”%1$s” i</string>
+    <string name="scene_added">Tillagd i ”%1$s”</string>
+    <string name="scene_already">Den finns redan i ”%1$s”</string>
+    <string name="scene_in_list">redan där</string>
+    <string name="scene_list_all">Alla favoritscener</string>
+    <string name="scene_list_new">Ny spellista</string>
+    <string name="scene_list_new_hint">En spellista med favoritscener spelar scener från valfria filmer efter varandra.\nOK = namnge den nya spellistan.\nMENU = lägger till scener här eller på filmens detaljsida.</string>
+    <string name="scene_list_repeat">Upprepa</string>
+    <string name="scene_list_name_title">Ny spellista för favoritscener</string>
+    <string name="scene_list_rename_title">Byt namn på spellistan</string>
+    <string name="scene_list_name">Namn</string>
+    <string name="scene_list_default_name">Mina favoritscener</string>
+    <string name="scene_list_delete_q">Radera spellistan ”%1$s”?</string>
+    <string name="scene_list_delete_note">Favoritscenerna finns kvar på respektive film.</string>
+    <string name="scene_list_empty">Spellistan är tom. Lägg till scener från ”Alla favoritscener” eller från en films detaljsida\nTryck på MENU på en scen och välj sedan ”Lägg till i spellista”.</string>
+    <string name="scenes_none">Det finns inga favoritscener ännu. Medan en film spelas markerar du en scens start med den gula knappen och dess slut med den blå.</string>
+    <string name="scene_lists_hint">OK = spela från den här scenen   ·   MENU / långt tryck på OK = scenens alternativ   ·   P+ / P− under uppspelning =: nästa / föregående scen</string>
+    <string name="scene_move_up">Flytta upp</string>
+    <string name="scene_move_down">Flytta ner</string>
+    <string name="scene_remove">Ta bort från spellistan</string>
+    <string name="scene_loop_alone">Bara den här scenen i slinga</string>
+    <plurals name="scene_count">
+        <item quantity="one">%1$d scen</item>
+        <item quantity="other">%1$d scener</item>
+    </plurals>
     <string name="set_full_wall">Helskärmsläge</string>
-    <string name="set_full_wall_hint">Väggen utan logotyp, flikar och filterrad: större affischer i deras ställe. Upp på första raden eller Tillbaka skjuter in dem över väggen</string>
+    <string name="set_full_wall_hint">Väggen utan CineFuze-logo, topprad och sökknapp = större affischer i deras ställe. Men knappen Upp när man står på första raden eller med knappen TILLBAKA visar logo, topprad och sökknapp igen.</string>
     <string name="set_group_collections">Gruppera samlingar</string>
-    <string name="set_group_collections_hint">Filmerna i en serie (Star Wars, Jurassic Park) som en ruta på filmväggen när två eller fler av dem finns i biblioteket; OK på den listar dem i premiärordning</string>
+    <string name="set_group_collections_hint">Filmerna i en serie (Star Wars, Jurassic Park) visas som en ruta på filmväggen när två eller fler av dem finns i biblioteket. Ett tryck på knappen OK visar dem i kronologisk ordning.</string>
+    <string name="set_sort_article">Sorteringsordning utan inledande artikel</string>
+    <string name="set_sort_article_hint">På = ”The Matrix” sorteras under M, ”L\'Odyssée” under O.\nAv = titlarna sorteras som de skrivs, ”The Score” sorteras under T.</string>
+    <string name="set_added_date">Datum för sektionen \"Nyligen adderade\"</string>
+    <string name="set_added_date_found">När CineFuze identifierade den</string>
+    <string name="set_added_date_file">När filen senast ändrades</string>
+    <string name="set_added_date_hint">Sektionerna \"Nyligen adderade\" och sortering efter datum.\n· datum då CineFuze identifierade filen första gången\n· datum när filen senast ändrades</string>
+    <string name="set_local_nfo">Lokala NFO-filer</string>
+    <string name="set_local_nfo_hint">Applikationen Kodis .nfo-filer samt bilder till affischer och\nbakgrundsbilder placerade tillsammans filmer och serier.</string>
+    <string name="set_uhd_band">Banderoll med 4K på affischer</string>
+    <string name="set_uhd_band_hint">En banderoll med texten ”4K ULTRA HD” överst på 4K-filmers affischer, som på fodralet för en UHD Blu-ray.</string>
+    <string name="set_uhd_mark">Märkning av 4K-filmer på affischer</string>
+    <string name="set_uhd_mark_hint">Av = ingen 4K-logo visas\nBand = ett band med texten ”4K ULTRA HD\" överst på affischen\nLiten logo = en liten 4K-logo uppe till höger på affischen</string>
+    <string name="set_uhd_mark_band">Band</string>
+    <string name="set_uhd_mark_badge">Liten logo</string>
+    <string name="set_poster_watched">Grön bock på affischen på det man sett</string>
+    <string name="set_poster_watched_hint">En grön bock visas uppe till höger på affischen på filmer och serier man har sett.</string>
+    <string name="set_debug_drops">Felsökning: tappade bilder</string>
+    <string name="set_debug_drops_hint">Raden ”Tappade bilder” i INFO-panelen under uppspelning.</string>
+    <string name="set_debug_log">Felsökningslogg</string>
+    <string name="set_debug_log_hint">Vid felsökning = enheten sparar en längre loggfil (med root-behörighet på en Dune eller Zappiti.\nDet inkluderar även den interna spelarens meddelanden).\nSlå på loggningen, återskapa felet och skicka sedan loggfilen.\nÄven om enheten hänger sig och måste startas om, starta om enheten\noch skicka loggningsfilen (med root-behörighet).</string>
+    <string name="set_debug_log_send">Skicka felsökningsloggen</string>
+    <string name="set_debug_log_send_hint">Skickar loggen till CineFuzes utvecklare, utan några personliga lösenord, tokens eller nycklar. En kod visas när loggen skickats. Den kan forumet eller GitHub för att informera utvecklaren.</string>
+    <string name="debug_log_sending">Skickar…</string>
+    <string name="debug_log_sent">Skickad. Kod: %1$s (var vänlig och rapportera den i forumet eller på GitHub)</string>
+    <string name="debug_log_failed">Inte skickad: %1$s</string>
+    <string name="set_file_name">Filnamn på filmens detaljsida</string>
+    <string name="set_file_name_hint">Filens namn visas efter rubriken FIL i sektionen \"Tekniska detaljer\" på filmens detailjsida.</string>
+    <string name="set_spoiler">Spoilerskydd</string>
+    <string name="set_spoiler_hint">Information döljs på avsnitt du inte sett.\nBilder = Den bild som visas för avsnittet blir suddig.\nBilder och beskrivningar = Bilden blir suddig och avsnittets beskrivning visas inte.</string>
+    <string name="set_rating_watched">Betyg markerar filmen som sedd</string>
+    <string name="set_rating_watched_hint">En film du betygsätter markeras samtidigt som sedd</string>
+    <string name="spoiler_stills">Bilder</string>
+    <string name="spoiler_all">Bilder och beskrivningar</string>
+    <string name="spoiler_plot_hidden">Beskrivningen visas inte förrän du sett avsnittet (spoilerskydd)</string>
     <string name="collection_label">Samling</string>
     <plurals name="collection_films">
         <item quantity="one">%1$d film</item>
         <item quantity="other">%1$d filmer</item>
     </plurals>
     <string name="collection_part">Del %1$d</string>
-    <string name="collection_hint">OK: filmens sida   ·   PLAY: spela   ·   MENU / håll OK: omslagsbilder</string>
+    <string name="collection_hint">OK = filmens sida   ·   PLAY = spela   ·   MENU / långt tryck på OK = omslagsbilder</string>
     <!-- the artwork picker (TMDB's posters and backdrops) -->
     <string name="art_change_poster">Byt affisch</string>
-    <string name="art_change_backdrop">Byt bakgrund</string>
-    <string name="art_loading">Laddar bilderna från TMDB …</string>
-    <string name="art_none">TMDB har ingen sådan bild av den</string>
+    <string name="art_change_backdrop">Byt bakgrundsbild</string>
+    <string name="art_loading">Laddar bilder från TMDB …</string>
+    <string name="art_none">TMDB har ingen bild av den typen</string>
     <string name="art_saving">Sparar …</string>
     <string name="art_no_text">ingen text</string>
     <string name="art_auto">auto</string>
+    <string name="art_own">Egen bild</string>
+    <string name="art_own_pick">Välj en fil…</string>
     <!-- editions (Editions.kt) -->
     <string name="edition_extended_directors_cut">Extended Director\'s Cut</string>
     <string name="edition_directors_cut">Director\'s Cut</string>
@@ -528,11 +792,11 @@
     <string name="edition_standard">Standard</string>
 
     <!-- live TV (IPTV) -->
-    <string name="menu_live">Live-TV</string>
-    <string name="live_playlists">Live-TV-spellistor</string>
-    <string name="live_playlists_btn">Live-TV (IPTV)</string>
-    <string name="live_note">CineFuze innehåller inga kanaler: lägg till M3U-spellistan eller Xtream Codes-inloggningen du fått av din TV-leverantör.</string>
-    <string name="live_no_playlists">Ingen spellista ännu.</string>
+    <string name="menu_live">Direktsänd TV</string>
+    <string name="live_playlists">Spellistor för direktsänd TV</string>
+    <string name="live_playlists_btn">Direktsänd TV (IPTV)</string>
+    <string name="live_note">I CineFuze finns inga TV-kanaler. För att addera kanaler får du lägga till M3U-spellistan eller inloggningen för Xtream Codes som du fått av din leverantör.</string>
+    <string name="live_no_playlists">Det finns ingen spellista ännu.</string>
     <string name="live_add_playlist">Lägg till en spellista</string>
     <string name="live_type_fmt">Typ: %1$s</string>
     <string name="live_type_m3u">M3U-spellista</string>
@@ -540,45 +804,45 @@
     <string name="live_name">Namn</string>
     <string name="live_url">Spellistans URL</string>
     <string name="live_url_hint">http://…, smb://server/resurs/… eller en filsökväg</string>
-    <string name="live_epg">Tablå (XMLTV)</string>
-    <string name="live_epg_hint">tomt: spellistans egen</string>
+    <string name="live_epg">Programtablå (XMLTV)</string>
+    <string name="live_epg_hint">Om inget anges = spellistans egen programtablå används</string>
     <string name="live_n_channels">%1$d kanaler</string>
-    <string name="live_need_url">Ange spellistans URL (Xtream: servern, användaren och lösenordet).</string>
-    <string name="live_added">Tillagd: %1$s, laddar dess kanaler</string>
-    <string name="live_refresh">Uppdatera kanaler och tablå</string>
+    <string name="live_need_url">Ange URL till spellistan (Xtream = server, användarnamn och lösenord)</string>
+    <string name="live_added">Adderad: %1$s, laddar sina kanaler</string>
+    <string name="live_refresh">Uppdatera kanaler och programtablå</string>
     <string name="live_loading_channels">Laddar kanalerna: %1$s</string>
-    <string name="live_loading_epg">Laddar tablån: %1$s</string>
-    <string name="live_login_failed">Inloggningen nekades (%1$s)</string>
+    <string name="live_loading_epg">Laddar programtablå: %1$s</string>
+    <string name="live_login_failed">Inloggningen lyckades inte (%1$s)</string>
     <string name="live_no_channels">Spellistan har inga kanaler</string>
     <string name="live_favourites">Favoriter</string>
     <string name="live_all">Alla kanaler</string>
     <string name="live_no_group">Övrigt</string>
-    <string name="live_no_epg">Ingen programinformation</string>
+    <string name="live_no_epg">Det finns ingen programinformation</string>
     <string name="live_next">Nästa</string>
-    <string name="live_hint">OK: titta   ·   MENU / håll OK: favorit</string>
-    <string name="live_fav_added">Tillagd i favoriterna</string>
-    <string name="live_fav_removed">Borttagen från favoriterna</string>
+    <string name="live_hint">OK = titta   ·   MENU / långt tryck på OK = favorit</string>
+    <string name="live_fav_added">Markera som favoritkanal</string>
+    <string name="live_fav_removed">Borttagen från favoritkanaler</string>
     <string name="live_reconnecting">Ansluter igen …</string>
-    <string name="live_no_signal">Kanalen spelas inte</string>
-    <string name="live_empty_fav">Inga favoriter ännu: MENU / håll OK på en kanal lägger till den.</string>
-    <string name="live_min_left">%1$d min kvar</string>
-    <string name="connected_live">OK: %1$s, %2$s</string>
+    <string name="live_no_signal">Inget program visas på kanalen</string>
+    <string name="live_empty_fav">Det finns inga favoritkanaler finns ännu. Knappen MENU eller långt tryck på OK på en kanal lägger till den.</string>
+    <string name="live_min_left">%1$d minuter återstår</string>
+    <string name="connected_live">OK = %1$s, %2$s</string>
     <string name="live_no_channel_n">Ingen kanal %1$d</string>
     <string name="live_archive">Arkiv</string>
     <string name="live_archive_of">Arkiv · %1$s</string>
     <string name="live_archive_days">Arkiv: %1$d dagar   →</string>
-    <string name="live_hint_archive">OK: titta   ·   →: arkiv   ·   MENU / långt OK: favorit</string>
+    <string name="live_hint_archive">OK = titta   ·   → = arkiv   ·   MENU / långt tryck på OK = favorit</string>
     <string name="live_today">Idag</string>
     <string name="live_yesterday">Igår</string>
     <string name="live_archive_now">Sänds nu</string>
     <string name="live_n_min">%1$d min</string>
     <string name="live_archive_empty">Programguiden har inga tidigare program för den här kanalen.</string>
-    <string name="live_archive_hint">OK: titta från början   ·   ←: dagar   ·   TILLBAKA: kanaler</string>
-    <string name="live_archive_keys">OK: paus   ·   ←/→: 30 s   ·   ◀◀/▶▶: 5 min   ·   ▲/▼: program</string>
-    <string name="live_archive_failed">Arkivet spelas inte. Under Live-TV-spellistor kan en annan arkivtyp väljas för spellistan.</string>
-    <string name="live_archive_end">Slut på arkivet</string>
+    <string name="live_archive_hint">OK = titta från början   ·   ← = dagar   ·   TILLBAKA = kanaler</string>
+    <string name="live_archive_keys">OK = paus   ·   ←/→ = ±30 sek   ·   ◀◀/▶▶ = ±5 min   ·   ▲/▼ = program</string>
+    <string name="live_archive_failed">Arkivet spelas inte. I spellistan för Live-TV kan en annan arkivtyp väljas för spellistan.</string>
+    <string name="live_archive_end">Slutet på arkivet</string>
     <string name="live_replay_failed">Det här programmet kan inte ses igen.</string>
-    <string name="live_replay_keys">OK: paus   ·   ←/→: 30 s   ·   ◀◀/▶▶: 5 min   ·   ▲/▼: program   ·   → till nu: live</string>
+    <string name="live_replay_keys">OK = paus   ·   ←/→ = ±30 sek   ·   ◀◀/▶▶ = ±5 min   ·   ▲/▼ = program   ·   → till nu = live</string>
     <string name="live_rewind_none">Det här programmet kan inte spolas tillbaka</string>
     <string name="live_rewind_to">Spola tillbaka till %1$s</string>
     <string name="live_archive_type_fmt">Arkiv: %1$s</string>
@@ -592,48 +856,62 @@
         <item quantity="other">%1$d objekt</item>
     </plurals>
     <string name="folder_reading">Läser …</string>
-    <string name="folder_help">OK: spela / öppna   ·   MENU / håll OK: detaljer   ·   ◀ ▶: ordning   ·   TILLBAKA: överordnad mapp</string>
+    <string name="folder_help">OK = spela / öppna   ·   MENU / långt tryck på OK = detaljer, skanna igen   ·   ◀ ▶ = ordning   ·   TILLBAKA = överliggande mapp</string>
     <string name="folder_sort_name">Namn</string>
     <string name="folder_sort_newest">Nyast först</string>
     <string name="folder_sort_oldest">Äldst först</string>
     <string name="folder_in_library">i biblioteket: %1$d</string>
     <string name="folder_n_films">%1$d filmer</string>
     <string name="folder_dir">mapp</string>
-    <string name="folder_disc_image">skivavbildning</string>
+    <string name="folder_disc_image">kopia av disk</string>
     <string name="folder_bluray">Blu-ray-mapp</string>
-    <string name="folder_disc_banner">Mappen är en Blu-ray-skiva (BDMV)</string>
+    <string name="folder_dvd">DVD-mapp</string>
+    <string name="folder_disc_banner">Mappen är en Blu-ray-disk (BDMV)</string>
+    <string name="folder_dvd_banner">Mappen är en DVD-disk (VIDEO_TS)</string>
     <string name="folder_watched">✓ Sedd</string>
-    <string name="folder_no_films">Inga biblioteksfilmer i den</string>
+    <string name="folder_no_films">Det finns inga filmer i biblioteket</string>
     <string name="folder_films_in_library">Filmer i biblioteket: %1$d</string>
-    <string name="folder_not_library">Inte i biblioteket  ·  %1$s</string>
-    <string name="folder_file_hint">OK spelar den med CineFuze-spelaren (ingen återupptagningspunkt).</string>
+    <string name="folder_not_library">Saknas i biblioteket: %1$s</string>
+    <string name="folder_file_hint">OK = spelar den med CineFuze-spelaren (inget stöd för att återuppta inte uppspelningen).</string>
     <string name="folder_items_in_library">Objekt i biblioteket: %1$d</string>
 
     <!-- Settings: the header's tabs -->
-    <string name="set_tabs">Menyflikar</string>
+    <string name="set_tabs">Alternativ i raden högst upp på startsidan</string>
     <string name="set_tabs_value">%1$d / %2$d</string>
-    <string name="set_tabs_hint">Vilka flikar toppmenyn visar (till exempel bara filmer); en bortvald flik finns kvar för sitt innehåll</string>
-    <string name="set_tabs_last">sista väggen: kvarstår</string>
-    <string name="set_sub_color">Undertextfärg</string>
-    <string name="set_sub_color_hint">I CineFuze-spelaren, från nästa film; ASS- och bildundertexter behåller sina egna färger</string>
+    <string name="set_tabs_hint">Välj vad som ska visas i raden högst upp på startsidan - och i vilken ordning (t.ex. Filmer).\nEtt alternativ som ej valts behåller ändå sitt innehåll och kan adderas senare.\nNu visas:</string>
+    <string name="set_tabs_order">◀ ▶ = flytta alternativet   ·   OK = på / av</string>
+    <string name="set_tabs_last">sista väggen: stannar kvar</string>
+    <string name="set_sub_color">Färg på undertext</string>
+    <string name="set_sub_color_hint">Från och med nästa film kommer undertexterna i ASS-format och i bildformat att behålla sina färger i CineFuze-spelaren.</string>
+    <string name="set_sub_scene_color">Undertexter i scenens färg</string>
+    <string name="set_sub_scene_color_hint">En blek ton av scenens huvudfärg används i stället för den valda färgen på undertexten.\nFärgen följer med vid scenbyten och ändring av färg. Ljusa vita rader gör inte en\nprojektors eller TV:s tonmappning ljusare. Den påverkar endast undertexterna.</string>
+    <string name="set_sub_scene_bright">Undertextens ljusstyrka följer scenen</string>
+    <string name="set_sub_scene_bright_hint">Undertexterna blir svagare i mörka scener (ner till 45%) och full styrka i ljusa scener.\nDetta gäller endast för egna undertexter i CineFuze.</string>
     <string name="set_sub_color_white">Vit</string>
     <string name="set_sub_color_yellow">Gul</string>
     <string name="set_sub_color_green">Grön</string>
     <string name="set_sub_color_cyan">Cyan</string>
     <string name="set_sub_color_orange">Orange</string>
     <string name="set_sub_color_grey">Ljusgrå</string>
-    <string name="set_sub_color_sample">En rad undertext</string>
-    <string name="skip_intro">OK: hoppa över introt</string>
+    <string name="set_sub_color_warm">Varmvit</string>
+    <string name="set_sub_color_pale_yellow">Blekgul</string>
+    <string name="set_sub_color_dark_grey">Grå</string>
+    <string name="set_sub_brightness">Undertextens ljusstyrka</string>
+    <string name="set_sub_brightness_hint">Svagare ljusstyrka används i ett mörkt rum eller en projektors tonmappning tillsammans med färgen ovan. ASS- och texter i bildformat behåller sina egna.</string>
+    <string name="set_sub_color_sample">Exempel på en undertext</string>
+    <string name="skip_intro">OK = hoppa över intro</string>
+    <string name="skip_recap">OK = hoppa över resumé</string>
+    <string name="skip_preview">OK = hoppa över förhandsvisning</string>
     <string name="content_mixed">Filmer och serier</string>
     <string name="source_auto_refresh">Automatisk uppdatering: %1$s</string>
-    <string name="local_offline">Enheten är inte ansluten: dess titlar döljs tills den är tillbaka</string>
-    <string name="browse_add_mixed">✓ Lägg till mappen: filmer och serier tillsammans (särskiljs automatiskt)</string>
-    <string name="mixed_as_show">Ett avsnitt av en serie</string>
+    <string name="local_offline">Enheten är inte ansluten. Titlarna på enheten visas inte på väggen förrän enheten är tillgänglig igen.</string>
+    <string name="browse_add_mixed">✓ Lägg till den här mappen. Filmer och serier lagrade tillsammans. De separeras automatiskt av CineFuze.</string>
+    <string name="mixed_as_show">Ett avsnitt i en serie</string>
     <string name="mixed_folder_as_show">Mappen innehåller en serie</string>
     <string name="mixed_as_films">Det här är filmer, inte en serie</string>
     <string name="categories">Kategorier</string>
-    <string name="categories_about">Dina egna väggar: en typ och de källor den hämtas från, i toppmenyn om du vill ha den där</string>
-    <string name="set_categories_hint">Dina egna väggar av en typ från källorna du väljer, som flikar i toppmenyn</string>
+    <string name="categories_about">Dina egna väggar = välj en typ och källa som den ska visa.\nDu kan se den i toppmenyn på startsidan om du vill.</string>
+    <string name="set_categories_hint">Dina egna väggar av en typ som du väljer från dina källor.\nDe visas som alternativ i toppmenyn på startsidan.</string>
     <string name="category_open">Öppna</string>
     <string name="category_edit">Redigera</string>
     <string name="category_in_menu">I toppmenyn: %1$s</string>
@@ -643,51 +921,58 @@
     <string name="category_name">Namn</string>
     <string name="category_type">Typ: %1$s</string>
     <string name="category_sources">Källor</string>
-    <string name="category_no_fitting">Ingen källa innehåller den här typen ännu</string>
+    <string name="category_no_fitting">Det finns ännu ingen källa som innehåller denna typ</string>
     <string name="category_save">Spara</string>
     <string name="category_cancel">Avbryt</string>
     <string name="category_need_name">Ange ett namn</string>
     <string name="category_need_source">Välj minst en källa</string>
     <string name="category_saved">Sparad: %1$s</string>
-    <string name="set_ui_lang">Gränssnittsspråk</string>
-    <string name="set_ui_lang_system">Som boxen (%1$s)</string>
-    <string name="set_ui_lang_hint">Menyernas språk; appen startar om</string>
-    <string name="category_empty">Inget i den här kategorin ännu.</string>
+    <string name="set_ui_lang">Språk i gränssnittet</string>
+    <string name="set_ui_lang_system">Samma som på enheten (%1$s)</string>
+    <string name="set_ui_lang_hint">Språk i menyerna. CineFuze kommer att startas om vid en ändring av språk.</string>
+    <string name="category_empty">Det finns ännu inget i denna kategori</string>
     <string name="category_add_source">Ny källa för den här kategorin</string>
-    <string name="category_add_source_note">Syns bara i kategorierna, inte på väggarna Filmer, Serier …</string>
+    <string name="category_add_source_note">Visas bara i kategorierna, inte på väggarna Filmer, Serie osv.</string>
     <string name="category_only_tag">bara kategorier</string>
-    <string name="source_category_only">Bara i kategorier: %1$s</string>
-    <string name="category_source_added">Tillagd: %1$s (bara i kategorier)</string>
-    <string name="category_sources_kept">Dess egna källor finns kvar, bara i kategorier: på sidan Källor kan de tas bort eller kopplas tillbaka</string>
-    <string name="folder_n_tracks">%1$d spår</string>
+    <string name="source_category_only">Visas bara i kategorier: %1$s</string>
+    <string name="source_extras">Mapparna \"Extras\": %1$s</string>
+    <string name="help_source_extras">Av = Mapparna \"Extras\", \"Featurettes\", \"Trailers\" för filmer och serier lämnas\nutanför biblioteket, så att trailers och bonusmaterial inte visas som filmer.\nPå = dessa mappar inkluderas också. Användbart för en film vars mapp \"Extras\"\ninnehåller andra versioner av filmen (t.ex. UHD, DVD, 3D). En enskild mapp kan\nfortfarande uteslutas genom att addera filen .nomedia i mappen.</string>
+    <string name="category_source_added">Adderad: %1$s (bara i kategorier)</string>
+    <string name="category_sources_kept">Dess egna källor finns kvar, bara i kategorier. På sidan Källor kan de tas bort eller kopplas tillbaka</string>
+    <string name="folder_n_tracks">%1$d melodier</string>
     <string name="folder_n_albums">%1$d album</string>
-    <string name="folder_n_photos">%1$d foton</string>
-    <string name="folder_track_of">Spår %1$d av %2$d</string>
-    <string name="folder_song_hint">OK spelar albumet från den här låten.</string>
-    <string name="folder_photo_hint">OK öppnar mappens foton i visaren.</string>
+    <string name="folder_n_photos">%1$d fotografier</string>
+    <string name="folder_track_of">Melodi %1$d av %2$d</string>
+    <string name="folder_song_hint">OK = spelar albumet från och med den här melodin.</string>
+    <string name="folder_photo_hint">OK = öppnar fotografierna i mappen i visaren.</string>
 
     <!-- One TV -->
     <string name="live_type_onetv">One TV</string>
     <string name="onetv_user">One-användare</string>
-    <string name="onetv_hint">Ditt One-konto (det du använder i One TV-appen). CineFuze loggar in som en Android-telefon; kanalerna och tablån kommer från One TV.</string>
+    <string name="onetv_hint">Ditt One-konto (det du använder i One TV-appen). CineFuze loggar in som\nen Android-telefon. Kanalerna och tablån kommer från One TV.</string>
     <string name="onetv_err_canceled">One-kontot är avslutat</string>
     <string name="onetv_err_suspended">One-kontot är spärrat</string>
     <string name="onetv_err_device_disabled">One TV har stängt av den här enheten</string>
-    <string name="onetv_err_device_limit">One TV: kontots enhetsgräns är nådd (ta bort en enhet i One TV-appen)</string>
-    <string name="onetv_err_sessions">One TV tillåter bara några få kanalbyten på 5 minuter: försök igen om en stund</string>
+    <string name="onetv_err_device_limit">Gränsen för antalet enheter i One TV är nådd (ta bort en enhet i One TV-appen)</string>
+    <string name="onetv_err_sessions">One TV tillåter bara några få kanalbyten på 5 minuter. Försök igen om en stund</string>
     <!-- add-ons (Addons.kt, AddonsScreen.kt) -->
     <string name="menu_addons">Tillägg</string>
     <string name="set_addons">Tillägg</string>
-    <string name="set_addons_value">%1$d installerade</string>
-    <string name="set_addons_hint">Stremio-tillägg och CineFuze-tilläggsfiler: kataloger med filmer, serier och direktsändningar</string>
-    <string name="addons_none">Inga tillägg ännu</string>
-    <string name="addons_note">Ett Stremio-tillägg via manifestets adress (…/manifest.json eller stremio://…), en CineFuze-tilläggsfil via adress eller sökväg (http://, smb://, en fil på boxen).</string>
-    <string name="addons_add">Lägg till ett tillägg</string>
+    <string name="set_addons_value">%1$d installerad</string>
+    <string name="set_addons_hint">Tilläggsfiler för bland annat Stremio och CineFuze.\nInnehåller kataloger med filmer, serier och direktsändningar.</string>
+    <string name="addons_none">Inga tillägg har installerats</string>
+    <string name="addons_note">Ett Stremio-tillägg via manifestets adress (…/manifest.json eller stremio://…).\nEn tilläggsfil för CineFuze via en adress eller sökväg (http://, smb://, en fil på enheten).</string>
+    <string name="addons_add">Addera till ett tillägg</string>
     <string name="addons_url">Adress</string>
-    <string name="addons_url_hint">https://…/manifest.json, smb://… eller en filsökväg</string>
+    <string name="addons_url_hint">https://…/manifest.json, smb://… eller en angiven sökväg</string>
+    <string name="addons_stremio_file">Det här är ett manifest för ett Stremio-tillägg. Lägg till det med serverns adress (…/manifest.json), eller skriv in adressen i filen som \"transportUrl\".</string>
+    <string name="addons_file_empty">Filen är tom</string>
+    <string name="addons_file_web_page">Det här är en webbsida, inte en tilläggsfil. Ladda ner själva filen. På GitHub använder man knappen Raw.</string>
+    <string name="addons_file_not_json">Det här är ingen tilläggsfil, den ska börja med {. Den här börjar med %1$s.</string>
+    <string name="addons_file_broken">Tilläggsfilen är skadad: %1$s</string>
     <string name="addons_installing">Installerar…</string>
     <string name="addons_installed">Installerat: %1$s</string>
-    <string name="addons_own_tab">Egen flik</string>
+    <string name="addons_own_tab">Egen alternativ i toppmenyn</string>
     <string name="addons_up">Upp</string>
     <string name="addons_update">Uppdatera</string>
     <string name="addons_catalogs">%1$d kataloger</string>
@@ -697,29 +982,457 @@
     <string name="addons_error">Katalogen kunde inte läsas in</string>
     <string name="addons_empty">Katalogen är tom</string>
     <string name="addons_not_available">Inte tillgängligt just nu</string>
-    <string name="addons_no_stream">Ingen ström finns</string>
-    <string name="addons_gate">Endast för vuxna: det här tillägget är för tittare över 18 år</string>
-    <string name="addons_gate_ok">Jag är över 18</string>
-    <string name="addons_later">Informationssida och uppspelning för filmer och serier från tillägg kommer i nästa version</string>
+    <string name="addons_no_stream">Det finns inga strömmar för tillägget</string>
+    <string name="addons_gate">Endast avsedd för vuxna. Detta tillägg är för tittare över 18 år</string>
+    <string name="addons_gate_ok">Jag är över 18 år</string>
+    <string name="addons_later">Tilläggens informationssida och möjlighet att spela filmer och serier kommer i nästa version</string>
     <string name="addons_type_movie">Filmer</string>
     <string name="addons_type_series">Serier</string>
-    <string name="addons_type_tv">Direkt</string>
+    <string name="addons_type_tv">Direktsändningar</string>
     <string name="addons_search">Sök</string>
     <string name="addons_search_hint">En titel…</string>
     <string name="addons_year">År</string>
     <string name="addons_genre">Genre</string>
     <string name="addons_all">Alla</string>
     <string name="addons_sources">Källor</string>
+    <string name="addons_sources_all">Alla</string>
     <string name="addons_sources_loading">Söker källor…</string>
-    <string name="addons_no_videos">Inga videor för detta just nu.</string>
+    <string name="addons_no_videos">Det finns för tillfället inga videor för detta tillägg</string>
+    <string name="addons_item_missing">Titelns tillägg (%1$s) är inte installerat eller är avstängt</string>
     <string name="addons_login">Logga in</string>
     <string name="addons_logout">Logga ut</string>
-    <string name="addons_logged_in">Inloggad: %1$s</string>
+    <string name="addons_live_now">LIVE</string>
+    <string name="addons_live_keys">←/→ = ±30 sek   ·   ◀◀/▶▶ = ±5 min   ·   ▶❚❚ = paus   ·   ▲/▼ = ±kanal</string>
+    <string name="addons_devices">Enheter</string>
+    <string name="addons_device_remove">Koppla ifrån</string>
+    <string name="addons_device_sure">Ska enheten kopplas ifrån?</string>
+    <string name="addons_device_this">den här enheten</string>
+    <string name="addons_devices_none">Inga enheter tillgängliga</string>
+    <string name="addons_logged_in">Loggade in: %1$s</string>
     <string name="addons_not_logged_in">Inte inloggad</string>
     <string name="addons_browse_network">Bläddra i nätverket</string>
-    <string name="addons_browse_local">Bläddra i boxens enheter</string>
-    <string name="addons_no_sources">Ingen källa hittades. Källor kommer från ett strömtillägg (t.ex. StremHU Source): lägg till det under Inställningar → Tillägg.</string>
+    <string name="addons_browse_local">Bläddra i enhetens lagringsenheter</string>
+    <string name="addons_no_sources">Ingen källa hittades. Källor kommer från ett tillägg för en strömningstjänst (t.ex. StremHU Source).\nAddera det under Inställningar › Tillägg.</string>
     <string name="player_buffering">Läser in…</string>
     <string name="player_buffering_pct">Buffrar… %1$d %%</string>
-    <string name="player_slow_source">Källan kommer långsamt…</string>
+    <string name="player_slow_source">Det går långsamt att läsa från källan...</string>
+    <string name="p5_no_dv">Formatet är Dolby Vision profil 5. Den här enheten saknar stöd för Dolby Vision. Filmens färger kommer att visas felaktigt.</string>
+    <string name="search_hint">Titel, originaltitel eller personnamn</string>
+    <string name="search_none">Inget i ditt bibliotek som matchar ”%1$s”</string>
+    <string name="menu_home">Hem</string>
+    <string name="home_new_episodes">Nyligen adderade avsnitt</string>
+    <string name="home_top_rated">Högst betyg</string>
+    <string name="set_home">Hemsida</string>
+    <string name="set_home_hint">Hemsida som visar utvalda delar av biblioteket. Vad som visas styrs av inställningen \"XXX\" här under. Det är sidan som visas när CineFuze startar.</string>
+    <string name="set_home_spotlight">Spotlight på Hemsidan</string>
+    <string name="set_home_spotlight_hint">På = en titel visas detaljerat på hemsidan med bild, logo och beskrivning. Ändras var 10:e sekund.\nAv = raderna med affischer visas med start högst upp på hemsidan.</string>
+    <string name="set_start_page">Startsida</string>
+    <string name="set_start_library">Bibliotek</string>
+    <string name="set_start_home">Hemsida</string>
+    <string name="set_start_page_hint">Bestämmer vad CineFuze öppnar. Det kan vara biblioteket eller ett tillägg med sina kategorier.</string>
+    <string name="set_home_rows">Rader som visas på \"Hemsidan\"</string>
+    <string name="set_home_rows_hint">Visar vilka rader som visas och i vilken ordning. Nu är det detta som visas:</string>
+    <string name="set_genre_tiles">Knappar för genre</string>
+    <string name="set_genre_tiles_both">Filmer och serier</string>
+    <string name="set_genre_tiles_hint">Bestämmer vad en knapp för genre visar och räknar på Hemsidan. En genre som endast finns på serier visar alltid bara serier - naturligtvis.</string>
+    <string name="set_home_rows_order">◀ ▶ = flytta raden   ·   OK = på / av</string>
+    <string name="home_tiles_n">Rad med rutor %1$d</string>
+    <string name="home_row_menu_hint">MENU = byt namn, ta bort</string>
+    <string name="home_row_new">Ny rad med rutor</string>
+    <string name="home_row_rename">Byt namn</string>
+    <string name="home_row_name">Radens namn</string>
+    <string name="home_row_delete">Radera raden</string>
+    <string name="home_row_delete_q">Vill du radera raden ”%1$s”?</string>
+    <string name="home_tiles_edit">Redigera</string>
+    <string name="home_tiles_order">◀ ▶ = flytta rutan   ·   OK = i raden / ut</string>
+    <string name="home_cover_net">Hämta omslagsbilden från nätverket</string>
+    <string name="home_cover_drive">Hämta omslagsbild från enhetens lagringsenheter</string>
+    <string name="home_cover_reset">Ursprunglig bild</string>
+    <string name="addons_official">Officiella tillägg för Stremio</string>
+    <string name="addon_cinemeta_desc">Kataloger med filmer och serier (populära, nya, utvalda) med detaljerad information.</string>
+    <string name="live_public">Öppna kanaler (iptv-org)</string>
+    <string name="live_public_note">Gratiskanaler som programföretagen själva lägger ut på internet. De finns i listor från iptv-org, som sköts av frivilliga (github.com/iptv-org/iptv). De kanaler som fungerar ändras från dag till dag.</string>
+    <string name="live_country_fmt">Land: %1$s</string>
+    <string name="live_country">Land</string>
+    <string name="live_public_none">Det finns ingen lista från iptv-org för %1$s.</string>
+    <string name="live_public_have">Listan för %1$s är redan tillagd.</string>
+    <string name="set_rvideo">Import from R_video</string>
+    <string name="set_rvideo_value">Start</string>
+    <string name="set_rvideo_hint">En lokal backup på denna spelare från R_video. Den innehåller titlar, beskrivningar,\naffischer, bakgrundsbilder och information om filmer och serier som visats.</string>
+    <string name="help_rvideo">Importerar biblioteket från en säkerhetskopia  skapad i R_video, med en spelare från R_volution\neller Zappiti. Varje film identifierad av R_video adderas i biblioteket med titel, beskrivning, betyg,\naffisch och bakgrundsbild. Information om filmen setts importeras också.\nBörja med att göra en backup i R_video. Efter importen skapas en rapport i katalogen Android/data/hu.djnice.cinefuze/files/ med namnet rvideo-import.txt.</string>
+    <string name="rvideo_phase">Import från R_video</string>
+    <string name="rvideo_busy">En skanning av biblioteket körs nu. Starta säkerhetskopieringen när den är färdig genom att välja detta alternativ igen.</string>
+    <string name="rvideo_none">Det finns ingen backup från R_video på den här spelaren.</string>
+    <string name="rvideo_done">%1$d av %2$d filmer har importerats</string>
+    <string name="rvideo_permission">Tillåt åtkomst till lagringsenheten. Tryck sedan på OK igen.</string>
+    <string name="set_poster_labels">Etiketter på affischerna</string>
+    <string name="set_poster_labels_hint">Visa antalet filmer i en samling samt filmens version i nederkant av affischen.</string>
+    <string name="help_poster_labels">På = Den blå etiketten i nederkant av en affisch visas. Där ser man många filmer som ingår i samlingen, hur många versioner av filmen som finns och vilka versioner det är (Director\'s Cut, 3D etc.)\nAv = Inget av denna information visas och affischen är lättare att se. All information visas på detaljsidan.</string>
+    <string name="set_stats">Statistik</string>
+    <string name="set_stats_hint">Filmer, filer i alla versioner, 4K, 3D, Dolby Vision, samlingar, serier.</string>
+    <string name="help_stats">Statistik över biblioteket. På väggen räknas antalet affischer. En film som består av flera filer (Blu-ray och 3D, Theatrical och Extended) räknas som en film. Statistiken innehåller även antalet filer samt antalet i 4K, 3D, Dolby Vision eller HDR10+.</string>
+    <string name="stats_films">Filmer</string>
+    <string name="stats_files">Filer (inklusive alla versioner)</string>
+    <string name="stats_multi">Filmer med flera versioner</string>
+    <string name="stats_4k">Filmer i 4K/UHD-format</string>
+    <string name="stats_3d">Filmer i 3D-format</string>
+    <string name="stats_dv">Filmer i Dolby Vision format</string>
+    <string name="stats_hdr10plus">Filmer i HDR10+ format</string>
+    <string name="stats_discs">Blu-ray mappar och kopior av diskar (ISO-filer)</string>
+    <string name="stats_collections">Samlingar (med 2 eller fler filmer)</string>
+    <string name="stats_watched">Filmer man tittat på</string>
+    <string name="stats_unidentified">Ej möjliga att identifiera</string>
+    <string name="stats_shows">Serier</string>
+    <string name="stats_episodes">Avsnitt i serier</string>
+    <!-- Jellyfin (Jellyfin.kt, JellyfinAdd.kt) -->
+    <string name="jellyfin_found">Hittade i nätverket:</string>
+    <string name="jellyfin_btn">Jellyfin / Emby-server</string>
+    <string name="help_jellyfin">Ett bibliotek på en Jellyfin / Emby-server. Beskrivningar av filmer och serier, bilder och\nstatus avseende vad som visats samt favoriter synkroniseras.\nDet inkluderar även musik och fotografier.\nAllt spelas och visas i CineFuze utan omkodning.</string>
+    <string name="jellyfin_add_title">Jellyfin / Emby-server</string>
+    <string name="jellyfin_server_hint">192.168.1.10:8096</string>
+    <string name="jellyfin_connect">Anslut</string>
+    <string name="jellyfin_server_found">%1$s: %2$s %3$s</string>
+    <string name="jellyfin_login">Logga in</string>
+    <string name="jellyfin_quick_connect">Quick Connect (en kod)</string>
+    <string name="jellyfin_quick_connect_wait">Väntar på att koden ska godkännas …</string>
+    <string name="jellyfin_quick_connect_how">Godkänn koden på servern i en webbläsare: %1$s → din profil → Quick Connect</string>
+    <string name="jellyfin_quick_connect_expired">Koden har gått ut. Be om en ny.</string>
+    <string name="jellyfin_sign_in">Logga in med lösenord</string>
+    <string name="jellyfin_logged_in">Inloggad: %1$s</string>
+    <string name="jellyfin_no_libraries">Det finns inget film-, serie- eller videobibliotek på den här servern</string>
+    <string name="jellyfin_libraries">Bibliotek</string>
+    <string name="jellyfin_added">Adderad ✓</string>
+    <string name="jellyfin_done">Färdig</string>
+    <string name="jellyfin_unauthorized">Inloggningen på Jellyfin-servern är inte längre giltig. Addera biblioteket på nytt.</string>
+    <string name="jellyfin_not_server">Det här är ingen Jellyfin-server.</string>
+    <string name="phase_jellyfin_art">Bilder från Jellyfin eller Emby</string>
+    <string name="set_module_ask">Fråga på nytt om modulen för FEL / 3D</string>
+    <string name="set_module_ask_hint">Du valde att inte göra installationen.\nOK = frågan kommer att visas nästa gång du startar en liknande film\noch CineFuze kommer då att startas om.</string>
+    <string name="help_module_ask">Dolby Vision FEL och 3D Blu-ray (MVC) kräver en Java kernel-modul som CineFuze installerar med root-behörighet. När root-behörighet saknas eller om du svarar Nej på frågan om den ska installeras kommer inte frågan igen.\nSvarar du OK kommer CineFuze att startas om och när nästa Dolby Vision FEL eller 3D film som spelas kommer frågan på nytt.</string>
+    <string name="set_bdj">Blu-ray Java-menyer (BD-J)</string>
+    <string name="set_bdj_on">Installerad</string>
+    <string name="set_bdj_off">Inte installerad</string>
+    <string name="set_bdj_hint">Blu-ray-menyer för 3D i CineFuze.\nOK = ladda ner Java (%1$d MB) eller ta bort det.</string>
+    <string name="set_bdj_downloading">Laddar ner… %1$d %%</string>
+    <string name="set_bdj_failed">Nedladdningen misslyckades</string>
+    <string name="bdj_remove_ask">Vill du ta bort stödet för Java som används i Blu-ray-menyerna?</string>
+    <string name="bdj_remove_note">3D Blu-ray-menyer kommer att visas i den externa Dunes spelaren. Den kan laddas ner igen här.</string>
+    <string name="bdj_remove_yes">Ta bort</string>
+    <string name="help_bdj">Många diskar i Blu-ray-format har menyer i Java (BD-J). En 3D Blu-ray med menyer spelar upp av CineFuze som också spelar upp filmen i 3D. (Den externa Dune-spelaren hanterar bara 2D-filmer.)\nFör att göra det krävs Java (OpenJDK 17). Det är cirka 22 MB som laddas ner och kräver cirka 60 MB utrymme på spelaren.\nNedladdningen behöver bara göras en gång. Detta är ännu en experimentell funktion.</string>
+    <string name="set_backup_save">Spara en säkerhetskopia av biblioteket</string>
+    <string name="set_backup_save_hint">Biblioteket, affischer, bilder och information om vad\nsom visats sparas I en mapp på denna enhet.</string>
+    <string name="set_backup_place">Plats där säkerhetskopian sparas</string>
+    <string name="set_backup_place_hint">Platsen där säkerhetskopian av biblioteket och listan i CSV-format lagras.\nDet kan vara enhetens eget utrymme eller en av des anslutna enheter.\nKopian sparas då på en plats som är säker vid en fabriksåterställning.</string>
+    <string name="backup_place_missing">%1$s (är inte ansluten)</string>
+    <string name="help_backup_save">Sparar biblioteket i en mapp för CineFuze-backup i enhetens eget lagringsutrymme. Varje film och avsnitts ID, titel, beskrivning, affisch, bakgrundsbild samt information om det man sett och påbörjat titta på sparas.\nInformation om serier, samlingar och källor där de lagras finns också med - men utan information om användarnamn och lösenord.\nCineFuze kan sedan läsa in en komplett backup som ersätta informationen som finns i CineFuze.</string>
+    <string name="set_backup_restore">Återskapa biblioteket från en säkerhetskopia</string>
+    <string name="set_backup_restore_hint">Återskapa från CineFuze mapp med en säkerhetskopia.\nSamma källa som användes för säkerhetskopieringen krävs.\nNär den är färdig startas CineFuze om automatiskt.</string>
+    <string name="help_backup_restore">Läser in den säkerhetskopia som finns av biblioteket i CineFuze.\nVarje film, serie eller avsnitt matchas mot information som finns på den lagringsplats där de ligger.\n(Samma mapp, NAS eller bibliotek i Jellyfin eller Emby.)\nInformationen om filmer och serier samt bilder och vad man tittat på ersätter den\ninformation som finns i CineFuze just nu. Efteråt startar CineFuze om.</string>
+    <string name="backup_no_access">Rättighet att läsa information på lagringsenheten saknas.\nEnheten saknar inställningar som tillåter det.</string>
+    <string name="backup_saving">Sparar …</string>
+    <string name="backup_pictures">%1$d bilder …</string>
+    <string name="backup_saved">Sparade: %1$d filer, %2$d bilder</string>
+    <string name="backup_restoring">Återskapar …</string>
+    <string name="backup_restored">Återskapade: %1$d filer – startar om CineFuze</string>
+    <string name="backup_restored_missing">Återskapade: %1$d filer; antal filer som saknades: %2$s – startar om CineFuze</string>
+    <string name="backup_info">%1$s · %2$d filer</string>
+    <string name="backup_restore_ask">Vill du återskapa biblioteket från en säkerhetskopia?</string>
+    <string name="backup_restore_note">Information i säkerhetskopian avseende filmer och avsnitt ersätter informationen i biblioteket. CineFuze startar om när återskapandet är färdigt.</string>
+    <string name="backup_restore_yes">Återskapa</string>
+    <string name="set_passthrough_force">Format som HDMI-enheten inte stödjer</string>
+    <string name="set_passthrough_force_hint">På = de bitstream-format som valts ovan skickas som en bitström även när spelaren inte stödjer dem.\nTill exempel en spelare med HDMI-utgång som bara har stöd för AC-3 och DTS, medan den AV-receiver som den är ansluten till stödjer fler format.\nInget ljud kommer att höras om TV:n eller AV-receivern inte får ljud i rätt format.</string>
+    <string name="help_layout_set">Anger vilka layouter som knappen Layout i överkant på menyn på startsidan - och den\nröda knappen på fjärrkontrollen, skall kunna visa när man stegar igenom dem.\n16:9 = layouter för en TV eller skärm i formatet 16:9.\nCinemaScope = layouter för en filmduk i formatet 2.39:1.\nAlla = alla tillgängliga layouter.</string>
+    <string name="help_audio_best">En film har ibland flera ljudspår på ditt språk.\nPå = CineFuze väljer det bästa. Först förlustfria som TrueHD, DTS-HD MA och Atmos / DTS:X.\nSedan ljudspår med flest kanaler. Ljudspår med kommentarer välj aldrig.\nAv = det första spåret på ditt språk kommer att väljas.</string>
+    <string name="help_audio_delay">Används när ljudet ligger före eller efter bilden i ALLA filmer. Ändra det genom att använda + för att senarelägga ljudet och - för att tidigarelägga det.\nDet går också att justera det för en enstaka film i filmens ljudpanel med pilarna till Vänster / Höger.</string>
+    <string name="help_track_keys">Bestämmer vad fjärrkontrollens knappar AUDIO och SUBTITLE gör under en uppspelning.\nLista = öppnar listan med ljudspår eller undertexter, som spelarens knappar. Tryck igen för att stänga den.\nNästa spår = byter direkt till nästa kapitel utan att visa några ljudspår eller undertexter.</string>
+    <string name="help_audio_delay_fine">På = ljudfördröjningen i steg om 5 ms (använder inställningen ovan och spelarens ljudpanel). Används när AV-receivern ligger med en liten förskjutning. Använder du knapparna Vänster / Höger i panelen justeras den fortfarande 25 ms.</string>
+    <string name="help_afr_direct">Används på Amlogic-spelare som saknar Dune-firmware för bildfrekvensväxling (Zidoo, Ugoos …).\nDirekt = CineFuze växlar själv HDMI-läge till filmens frekvens (23,976 → 24 Hz, 25 → 25 Hz …)\nvid aktuell upplösning innan filmen startar och återställer den efteråt.\nAndroid = använder enhetens egen matchning av frekvensen som kan innebära att videor\nmed låg upplösning inte spelas.</string>
+    <string name="help_afr_resolution">När CineFuze eller Android ändrar HDMI-läge (inte Dune-firmware): även filmens egen upplösning, inte bara dess bildfrekvens (1080p, 720p vid 50/60 Hz; aldrig högra än menyns upplösning, bara ett läge som skärmen accepterar. Uppskalningen sköts då av TN:n eller projektorn, som med Dune-firmwarens automatiska upplösningsväxling. Efter filmens spelats klart återgår den till inställningen i menyn.</string>
+    <string name="help_sub_foreign">För filmer vars ljudspår inte är på ditt eget språk.\nPå = din undertext slås på när filmen startar. Gäller även när du väljer ett ljudspår på ett annat språk.\nNär ljudspåret är på ditt eget språk visas inte undertexten.\nSpråk för undertexten styrs av inställningen av språk för undertexter ovan eller inställningen för språk\npå ljudet när valet av undertexten är avstängd.</string>
+    <string name="help_sub_brightness">Ljusstyrkan för en undertext i procent av sin färg. Lägre tal för ett mörkt rum, en OLED-skärm eller en projektor vars tonmappning får vita undertexter att blänka. ASS-undertexter med egna stilar och undertexter i bildformat (PGS, DVD) behåller sin ljusstyrka.</string>
+    <string name="help_passthrough_force">Normalt skickas ett format som bitström bara när spelaren stödjer det. En spelare med HDMI-utgång nämner oftast bara AC-3 och DTS fast AV-receivern som är ansluten stödjer fler.\nPå = de bitstream-format som valts skickas ändå. Inget ljud kommer att höras om TV:n eller AV-receivern inte får ljud i rätt format.</string>
+    <string name="help_zidoo_multichannel">Detta gäller endast Zidoo-spelare. En DSD-fil med flera kanaler på en lagringsenhet i enheten spelas alltid genom Zidoos egen musikspelare.\nPå = övriga flerkanalsspår (5.1 FLAC m.m) hanteras också där men kräver då Zidoos egna inställningar för flerkanals-/SACD-ljud.\nAv = omvandlas till PCM och spelas genom Android.</string>
+    <string name="own_poster">Affisch från en bildfil</string>
+    <string name="own_backdrop">Bakgrundsbild från en bildfil</string>
+    <string name="title_edit">Titel och år</string>
+    <string name="title_save">Spara</string>
+    <string name="coll_film_poster">Byt affisch för filmen</string>
+    <string name="coll_film_backdrop">Byt bakgrundsbild för filmen</string>
+    <string name="coll_poster">Byt affisch för samlingen</string>
+    <string name="coll_backdrop">Byt bakgrundsbild för samlingen</string>
+    <string name="coll_own_poster">Samlingens affisch från en bildfil</string>
+    <string name="coll_own_poster_off">Samlingens affisch = Återställ till den första filmens affisch</string>
+    <string name="coll_own_backdrop">Samlingens bakgrundsbild från en bildfil</string>
+    <string name="coll_own_backdrop_off">Samlingens bakgrundsbild = Återställ till den första filmens bakgrundsbild</string>
+    <string name="identify_is_show">Det här är en serie eller miniserie enligt informationen i TMDB - inte en film. Flytta den till en källa för serier eller filmer och serier tillsammans.</string>
+    <string name="identify_show_tag">Serie</string>
+    <!-- own ratings (djnice/cinefuze#28) -->
+    <string name="my_rating_title">Mitt betyg</string>
+    <string name="my_rating_hint">◀ ▶ = halv poäng   ·   1–9, 0 = 10   ·   OK = spara</string>
+    <string name="my_rating_remove">Ta bort mitt betyg</string>
+    <string name="my_rating_button">Mitt betyg</string>
+    <string name="my_rating_button_set">Mitt betyg: %1$s</string>
+    <string name="my_rating_fact">Mitt ★ %1$s</string>
+    <string name="sort_my_rating_desc">Mitt betyg: högst först</string>
+    <string name="sort_my_rating_asc">Mitt betyg: lägst först</string>
+    <string name="home_my_rated">Mina toppbetyg</string>
+    <!-- own lists (djnice/cinefuze#28) -->
+    <string name="list_favourites">Favoriter</string>
+    <string name="home_fav_films">Favoritfilmer</string>
+    <string name="home_fav_shows">Favoritserier</string>
+    <string name="list_watchlist">Se senare</string>
+    <string name="list_default_name">Min lista</string>
+    <string name="lists_title">Listor</string>
+    <string name="lists_hint">Ett tryck på OK adderar eller tar bort den. En titel kan finnas i flera listor.</string>
+    <string name="list_new">Ny lista</string>
+    <string name="list_name">Namn</string>
+    <string name="list_added">Tillagd i %1$s</string>
+    <string name="list_removed">Borttagen från %1$s</string>
+    <string name="list_rename">Byt namn</string>
+    <string name="list_in_menu">Alternativ i toppmenyn</string>
+    <string name="list_delete">Ta bort listan</string>
+    <string name="list_delete_q">Ta bort listan %1$s?</string>
+    <string name="list_empty_it">Töm listan</string>
+    <string name="list_empty_q">Ta bort alla titlar ur %1$s?</string>
+    <string name="set_lists">Mina listor</string>
+    <string name="set_lists_hint">Dina favoriter, listan med det du vill se senare samt andra listor du skapat.</string>
+    <string name="lists_button">Listor…</string>
+    <string name="lists_button_n">Listor (%1$d)…</string>
+    <string name="list_empty_wall">Listan är tom. Tryck på MENU eller ett långt tryck på OK på en affisch → Listor… lägger till en titel.</string>
+    <string name="home_most_listed">Finns med i flest listor</string>
+    <string name="set_poster_bar">Visa tittarförlopp på affischen</string>
+    <string name="set_poster_bar_hint">Visar var en film eller serie stoppades. Visas längst ner på affischen.</string>
+    <string name="help_poster_bar">På = en linje längst ner på affischen som visar hur långt man har sett av en film eller en serie.\nAv = affischer visas utan linje. De breda bilden i sektionen \"Fortsätt titta\" visar alltid linjen.</string>
+    <string name="set_realtek_4k">Filmer med enhetens egen spelare</string>
+    <string name="set_realtek_4k_hint">Som Dune-spelaren spelar dem = jämn 4K, TrueHD och DTS-HD MA som bitstream\nAv = CineFuzes egen spelare</string>
+    <string name="set_theme">Tema</string>
+    <string name="set_theme_hint">Gränssnittets färger och logo. Affischer och bilder behåller sina färger</string>
+    <string name="theme_blue">CineFuze blå</string>
+    <string name="theme_gold">Vision Discovery Gold</string>
+    <string name="theme_black">Svart</string>
+    <string name="webdav_btn">WebDAV-server</string>
+    <string name="webdav_choose_folders">Välj mappar</string>
+    <string name="help_webdav">En mapp på en WebDAV-server (en molntjänst som Premiumize, Nextcloud, en WebDAV på en NAS). Dess filmer, serier, musik eller foton, lästa över Internet eller nätverket med din inloggning.</string>
+    <string name="webdav_add_title">WebDAV-server</string>
+    <string name="webdav_address">Adress</string>
+    <string name="webdav_address_hint">https://webdav.example.com/Filmer/</string>
+    <string name="webdav_note">Mappens adress på servern (https://… eller bara serverns namn) samt ditt användarnamn och lösenord. CineFuze läser bara från servern och skriver inget där.</string>
+    <string name="webdav_bad_address">Det här är ingen WebDAV-adress. Skriv den som https://server/mapp/</string>
+    <string name="webdav_unauthorized">Användarnamnet eller lösenordet för WebDAV accepterades inte</string>
+    <string name="webdav_forbidden">WebDAV-servern nekar åtkomst till den här mappen</string>
+    <string name="webdav_not_dav">Adressen är ingen WebDAV-mapp (servern visar den inte)</string>
+    <string name="webdav_already">Den här mappen är redan en källa med det här innehållet</string>
+    <string name="set_lyrics_online">Ladda ner låttexter från lrclib.net</string>
+    <string name="set_lyrics_online_hint">Låttexter från lrclib.net för melodier utan egen text (som finns i filen eller en .lrc bredvid), när panelen för låttexter öppnas visar de där.</string>
+    <string name="set_music_own_tags">Bara filernas egna taggar och omslagsbilder</string>
+    <string name="set_music_own_tags_hint">Albumtitlar, artister och omslag hämtas från filernas taggar och mapparnas bilder, inget hämtas från internet.</string>
+    <string name="disc_opening">Öppnar skivan…</string>
+    <string name="sort_watched_recent">Senast sedda först</string>
+    <string name="sort_list_order">Listans egen ordning</string>
+    <string name="sort_arrange">Ordna för hand…</string>
+    <string name="arrange_pick">Används för att ordna listan: OK = tar upp en titel   ·   TILLBAKA = klar</string>
+    <string name="arrange_put">%1$s: OK på en titel lägger den där   ·   Tillbaka = lämna</string>
+    <string name="edit_sort_genres">Sorteringstitel och genrer…</string>
+    <string name="coll_menu">Samling: %1$s</string>
+    <string name="coll_title">Samling</string>
+    <string name="coll_tmdb">Som på TMDB (%1$s)</string>
+    <string name="coll_none">Ingen</string>
+    <string name="coll_last">%1$s (senast använd)</string>
+    <string name="coll_new">Ny samling</string>
+    <string name="coll_new_name">Samlingens namn</string>
+    <string name="coll_new_hint">t.ex. IMAX</string>
+    <string name="edit_sort_title">Titel för sortering</string>
+    <string name="edit_sort_title_none">Ej angiven = Filmens egen titel</string>
+    <string name="edit_sort_title_hint">Ordningen som titlar visas på väggen och raden från A-Ö använder detta istället för filmens egen titel, t.ex. Alien 1, Alien 2, Alien 3 istället för deras filmtitlar.</string>
+    <string name="edit_sort_title_clear">Rensa = sortera efter filmens titel</string>
+    <string name="edit_genres">Genrer</string>
+    <string name="edit_genres_none">Inga</string>
+    <string name="edit_own">registrerat manuelt</string>
+    <string name="edit_genre_new">Ny genre…</string>
+    <string name="edit_genre_name">Genre</string>
+    <string name="edit_genres_reset">Genrer från TMDB:s igen</string>
+    <string name="edit_done">Klar</string>
+    <string name="season_menu">Säsong %1$d…</string>
+    <string name="season_rating">Betygsätt säsongen</string>
+    <string name="season_rating_n">Denna säsong: mitt ★ %1$s</string>
+    <string name="my_rating_season_fact">Säsong %1$d: mitt ★ %2$s</string>
+    <string name="watch_count_title">Sedd antal gånger</string>
+    <string name="watch_count_hint">◀ ▶ = en mindre / fler   ·   skriv antalet med siffror (upp till 999)   ·   OK = sparar</string>
+    <string name="watch_count_remove">Ta bort räknaren</string>
+    <string name="watch_count_button">Sedd antal gånger</string>
+    <string name="watch_count_button_set">Sedd antal gånger: %1$d</string>
+    <string name="watch_count_fact">Sedd %1$d×</string>
+    <string name="watch_count_season_fact">Säsong %1$d: sedd %2$d×</string>
+    <string name="season_fact_both">Säsong %1$d: mitt ★ %2$s, sedd %3$d×</string>
+    <string name="season_views">Antal gånger säsongen setts</string>
+    <string name="season_views_n">Den här säsongen: har setts %1$d×</string>
+    <string name="sort_views_desc">Antal gånger sedd: flest gånger först</string>
+    <string name="sort_views_asc">Antal gånger sedd: minst gånger först</string>
+    <string name="sort_season_rating_desc">Säsonger efter mitt betyg: högst betyg först</string>
+    <string name="sort_season_rating_asc">Säsonger efter mitt betyg: lägst betyg först</string>
+    <string name="sort_season_views_desc">Säsonger efter antal gånger sedda: flest gånger först</string>
+    <string name="sort_season_views_asc">Säsonger efter antal gånger sedda: minst antal först</string>
+    <string name="season_apart">Ta ut ur serien</string>
+    <string name="season_apart_sub">Dess mapp blir en egen serie på väggen</string>
+    <string name="season_merge">Tillbaka in i serien</string>
+    <string name="set_disc_start">Spela en skiva</string>
+    <string name="set_disc_start_ask">Fråga varje gång</string>
+    <string name="set_disc_start_menu">Med menyn</string>
+    <string name="set_disc_start_no_menu">Utan menyn</string>
+    <string name="set_disc_start_resume">Fortsätt där den stoppades</string>
+    <string name="set_disc_start_hint">Avgör vad knappen PLAY gör med en Blu-ray eller DVD. Filmens meny (MENU / långt tryck på OK) erbjuder Spela fortfarande alla val.</string>
+    <string name="fav_actor_added">%1$s är nu en favoritskådespelare</string>
+    <string name="fav_actor_removed">%1$s är inte längre en favoritskådespelare</string>
+    <string name="fav_actor_hint">Grön knapp = favoritskådespelare</string>
+    <string name="fav_actor_hint_on">♥ Favorit   ·   grön knapp = ta bort</string>
+    <string name="changelog_title">Ändringslogg</string>
+    <string name="changelog_hint">Vad varje version innehöll för nyheter och ändringar/rättningar, senaste versionen först</string>
+    <string name="changelog_this_one">Nuvarande version</string>
+    <string name="set_sub_color_own">Egen färg med kod…</string>
+    <string name="set_sub_color_own_n">Egen färg: %1$s</string>
+    <string name="set_sub_color_code">Färgkod (#RRGGBB)</string>
+    <string name="set_sub_color_bad">Ingen färgkod: %1$s</string>
+    <string name="next_episode_button">Nästa avsnitt  ▶</string>
+    <string name="note_no_next_episode">Det här är sista avsnittet</string>
+    <string name="note_no_prev_episode">Det här är första avsnittet</string>
+    <string name="set_page_episodes">P+ / P- i en serie</string>
+    <string name="set_page_episodes_on">Nästa / föregående avsnitt</string>
+    <string name="set_page_episodes_off">Kapitel</string>
+    <string name="set_page_episodes_hint">Vad P+ / P- gör när man spelar upp ett avsnitt</string>
+    <string name="set_next_episode">Knappen ”Nästa avsnitt” visas under eftertexterna</string>
+    <string name="set_next_episode_hint">Visas under ett avsnitts sista minut eller när eftertexterna visas. Ett tryck på knappen TILLBAKA döljer knappen.</string>
+    <string name="set_export">Exportera lista med bibliotekets innehåll</string>
+    <string name="set_export_hint">Alla filmer och serier exporteras i en CSV-fil (med titel, år, upplösning, HDR / Dolby Vision, ljud, fil mm).\nFilen sparas i enhetens lagringsenhet med namnet CineFuze-library.csv.</string>
+    <string name="export_done">Sparad: %1$s</string>
+    <string name="strm_bad">Det finns ingen streamingadress .strm-filen</string>
+    <string name="set_theme_music">Ledmotiv på väggen</string>
+    <string name="set_theme_music_hint">Medan en affisch är markerad spelas ledmotivet i filen theme.mp3 i filmens eller seriens mapp.</string>
+    <string name="set_theme_delay">Ledmotiv efter</string>
+    <string name="set_theme_volume">Volum för ledmotivet</string>
+    <string name="set_storage">Lagring</string>
+    <string name="set_storage_hint">Utrymme som CineFuzes använder på enheten till bilder för förhandsvisning\nvid spolning (trickplay), affischer, bilder och biblioteket.\nDu kan frigöra utrymme genom att radera bilderna för förhandsvisning.</string>
+    <string name="help_storage">Här visas hur mycket utrymme som CineFuze utnyttjar på enheten. Mest plats tar\noftast bilderna för förhandsvisning vid snabbspolning (de små bilderna ovanför\nförloppsindikatorn, skapade i bakgrunden för varje film och avsnitt).\nDe kan raderas här utan att något annat påverkas. Biblioteket, affischerna,\ninformationen om vad som visats, betyg och listor finns kvar.\nANVÄND INTE Androids ”Rensa lagringsutrymme” för CineFuze: det raderar hela biblioteket.</string>
+    <string name="storage_trick">Bilder för förhandsvisning vid spolning (trickplay)</string>
+    <string name="storage_trick_value">%1$s  ·  %2$d videor</string>
+    <string name="storage_art">Affischer och bilder</string>
+    <string name="storage_library">Utrymme för biblioteket</string>
+    <string name="storage_cache">Cache</string>
+    <string name="storage_other">Övrigt (uppdatering, BD-J, …)</string>
+    <string name="storage_total">Totalt utrymme för CineFuze</string>
+    <string name="storage_free">Ledigt på enheten</string>
+    <string name="storage_trick_setting_hint">Av = inga nya bilder skapas</string>
+    <string name="storage_trick_clear">Radera bilder för förhandsvisning</string>
+    <string name="storage_trick_clear_hint">Allt annat finns kvar = bibliotek, affischer, information om vad man sett</string>
+    <string name="storage_trick_clear_ask">Radera bilder för förhandsvisning (%1$s)?</string>
+    <string name="storage_trick_clear_note_on">På = Bilderna skapas på nytt i bakgrunden. Stäng av den för att hålla utrymmet fritt.</string>
+    <string name="storage_trick_clear_note_off">Av = Inga nya bilder skapas i bakgrunden.</string>
+    <string name="storage_trick_clear_yes">Radera</string>
+    <string name="storage_trick_clearing">Raderar…</string>
+    <string name="storage_trick_cleared">%1$s har frigjorts</string>
+    <string name="home_best_seasons">Säsonger som fått mitt högst betyg</string>
+    <string name="collection_hint_order">OK = filmens sida   ·   PLAY = spela   ·   MENU / långt tryck på OK = bilder, ordning</string>
+    <string name="coll_order">Filmernas ordning</string>
+    <string name="coll_order_button">Ordning: %1$s</string>
+    <string name="coll_order_release">Efter premiärdatum</string>
+    <string name="coll_order_title">Efter titel (A–Ö)</string>
+    <string name="coll_order_own">Egen egen ordning (manuellt hanterad)</string>
+    <string name="coll_arrange_hint">◀ ▶ = flytta filmen   ·   OK / Tillbaka = klart</string>
+    <string name="film_part_n">Del %1$d</string>
+    <string name="film_part_of">Del %1$d av %2$d</string>
+    <string name="film_parts_title">Filmens delar</string>
+    <string name="next_part_button">Nästa del  ▶</string>
+    <string name="slideshow_vintage">Vintage</string>
+    <string name="slideshow_watercolor">Akvarell</string>
+    <string name="set_saver">Skärmsläckare</string>
+    <string name="set_saver_hint">Visas efter den tid som anges här när en film pausats och ingen knapp trycks ner. Under uppspelning startar INTE enhetens egen skärmsläckare. Skärmsläckaren är gjord för OLED-skärmar. Tryck på valfri knapp stänger den.</string>
+    <string name="set_saver_style">Skärmsläckarens stil</string>
+    <string name="set_saver_style_hint">Neonblommor = lysande konturblommor slår ut och bleknar\nFlöde = tusentals korta linjer följer en långsamt virvlande ström\nNorrsken = norrsken över en stjärnhimmel\nFlytande neon = svävande former ritade som lysande höjdkurvor\nStjärnstoft = en långsam flykt genom stjärnorna\nSiden = ett band av tunna lysande linjer slingrar sig över skärmen\nRetroboll = en rutig rödvit boll som studsar och snurrar framför ett lila rutnät, som i demo på en hemdator från 80-talet\nJul = snö faller kring en gran med ljusslinga och stjärna, och en vinkande snögubbe\nSlumpvis =växlar var 5:e minut mellan olika varianter</string>
+    <string name="set_saver_clock">Klocka och titel</string>
+    <string name="set_saver_clock_hint">Klockslag och titeln på den pausade filmen visas samtidigt som skärmsläckaren. Den flyttar till en ny plats på skärmen var 20:e sekund.</string>
+    <string name="set_saver_try">Testa skärmsläckaren</string>
+    <string name="set_saver_try_hint">Tryck på knappen OK för att se den skärmsläckare som valts. Tryck på valfri knapp för att stänga skärmsläckaren</string>
+    <string name="saver_minutes">%d min</string>
+    <string name="saver_neon">Neonblommor</string>
+    <string name="saver_flow">Flöde</string>
+    <string name="saver_aurora">Norrsken</string>
+    <string name="saver_liquid">Flytande neon</string>
+    <string name="saver_stars">Stjärnstoft</string>
+    <string name="saver_silk">Siden</string>
+    <string name="saver_ball">Retroboll</string>
+    <string name="saver_xmas">Jul</string>
+    <string name="saver_random">Slumpvis</string>
+    <string name="set_saver_system">Även enhetens skärmsläckare</string>
+    <string name="set_saver_system_hint">Startar även när menyer och andra appar visas, precis som enhetens Android-skärmsläckare, efter tiden som ställts in ovan (boxens egen väntetid ställs in på dem).\nAv = den föregående skärmsläckaren och väntetiden kommer tillbaka</string>
+    <string name="set_saver_system_noroot">Utan root-behörighet väljs den i enhetens inställningar: Enhetsinställningar › Skärmsläckare › CineFuze (OK öppnar dem)</string>
+    <string name="version_split">Visa den här filen som en egen film</string>
+    <string name="version_join">Lägg tillbaka den bland filmens versioner</string>
+    <string name="set_group_versions">Gruppera en films versioner</string>
+    <string name="set_group_versions_hint">På = en films filer (4K och 1080p, dess versioner, en 3D-skiva) som EN affisch. Versionen väljs sedan på detaljsidan.\nAv = varje fil eller version visas som en egen affisch.</string>
+    <string name="disc_playlist_title">%1$s: vilken spellista är filmen?</string>
+    <string name="disc_playlist_tracks">%1$d ljud, %2$d undertexter, %3$d kapitel</string>
+    <string name="disc_playlist_same">samma längd, andra scener</string>
+    <string name="disc_playlist_shorter">%1$d min kortare</string>
+    <string name="disc_playlist_auto">Val i CineFuze</string>
+    <string name="disc_playlist_again">Välj skivans spellista för filmen igen</string>
+    <string name="subtitles_forced_only">%1$s · endast tvingade texter</string>
+    <string name="set_imdb_ratings">IMDb-betyg</string>
+    <string name="set_imdb_ratings_off">Av</string>
+    <string name="set_imdb_ratings_pages">På sidorna</string>
+    <string name="set_imdb_ratings_posters">Även på affischer</string>
+    <string name="set_imdb_ratings_hint">Visa betyget från IMDb på detaljsidan för en film och en serie i stället för TMDB:s.\nMan kan även visa det på affischerna om man vill. (Inställningar › Utseende › IMDb-betyg).\nHämtas var 3:e dag från IMDb:s dagliga betygsfil på cirka 9 MB.</string>
+    <string name="set_versions_button">Knapp för filmens versioner på detaljsida</string>
+    <string name="set_versions_button_short">Kort version</string>
+    <string name="set_versions_button_full">Full version</string>
+    <string name="set_versions_button_hint">Kort version = undviker trailer, namnet på den långa versionen slutar med ...\nFull version = visar hela namnet på versionen</string>
+    <string name="set_osd_area">Spelarens skärm inom ramen för bilden</string>
+    <string name="set_osd_area_scope">2.39:1</string>
+    <string name="set_osd_area_film">Bild för filmen</string>
+    <string name="set_picture_zoom">Bildstorlek</string>
+    <string name="set_picture_zoom_fill">Fyll skärmen</string>
+    <string name="set_picture_zoom_ana133">Anamorfisk 1,33×</string>
+    <string name="set_picture_zoom_ana125">Anamorfisk 1,25×</string>
+    <string name="set_picture_zoom_hint">De svarta fälten över och under filmen hittas i förhandsbilderna för snabbspolning.\nFyll skärmen = skär bort dem.\nAnamorfisk = sträcker ut scope-filmer för en CIH-lins (Constant Image Height)\nScope-duk = anpassar varje film till skärmens bildband</string>
+    <string name="set_picture_zoom_scope">Scope-duk</string>
+    <string name="set_picture_zoom_hint_live">De svarta fälten följs löpande (en IMAX-scen fylls ut).\nFyll = skär bort dem\nAnamorfisk = sträcker ut scope-filmer för en CIH-lins\nScope-duk = anpassar varje film till dukens bildband</string>
+    <string name="set_screen_aspect">Skärmens format</string>
+    <string name="set_screen_aspect_hint">Scope-dukens bredd mot höjd.\nProjektorn är zoomad så att det här bandet av bilden fyller duken</string>
+    <string name="set_scope_nls">Icke-linjär sträckning (16:9)</string>
+    <string name="set_scope_nls_hint">En 16:9-film fyller scope-duken. Mitten behåller sin riktiga form, sidorna sträcks mer.</string>
+    <string name="set_osd_area_hint">Spelarens förloppslist, paneler och meddelanden hålls borta från de svarta fälten, så att en videoprocessors avkänning av bildformatet (madVR Envy, Lumagen) inte störs.\n2,39:1 = alltid inom CinemaScope-bandet.\nFilmens bild = efter filmens egen bild – filens bildformat, eller de svarta fälten som hittas i förhandsbilderna för snabbspolning (en 2,39:1-film på en UHD-skiva i en 16:9-ram)</string>
+    <string name="set_cat_backup">Säkerhetskopia och lagring</string>
+    <string name="set_cat_home">Hemskärm och meny</string>
+    <string name="set_cat_trailers">Trailers och ledmotiv</string>
+    <string name="set_cat_saver">Skärmsläckare och bildspel</string>
+    <string name="set_speaker_room">3D-rum på INFO-panelen</string>
+    <string name="set_speaker_room_hint">Högtalarna i ett 3D-rum ovanför nivåstaplarna</string>
+    <string name="help_speaker_room">När en film spelas visar INFO högtalarna uppe till vänster.\nPå = de står i ett rum i 3D och man ser varifrån ljudet kommer.\nAv = bara nivåstaplarna visas. Lättare att hantera för långsammare enheter.</string>
+    <string name="set_fav_heart">Visa ett hjärta på favoriter</string>
+    <string name="set_fav_heart_hint">Ett hjärta visas på affischer och sidor för filmer och serier som är Favoriter</string>
+    <string name="set_rewind_after">Backa filmen efter längre paus</string>
+    <string name="set_rewind_after_s">Efter %d sek</string>
+    <string name="set_rewind_after_min">Efter %d min</string>
+    <string name="set_rewind_after_hint">En film som pausats minst så länge backar en bit innan den fortsätter,\ndetta för att man skall komma ihåg var man slutade titta.</string>
+    <string name="set_rewind_by">Tid som filmen ska backa</string>
+    <string name="set_rewind_by_s">%d sek</string>
+    <string name="set_rewind_by_hint">Hur långt en film backar efter en längre paus</string>
+    <string name="set_lang_flags">Flaggor för språk</string>
+    <string name="set_lang_flags_hint">Filmens ljudspår och undertexter visar en flagga i stället för språket som text</string>
+    <string name="set_http_ahead">Läsning i förväg över HTTP</string>
+    <string name="set_http_ahead_auto">Automatisk</string>
+    <string name="set_http_ahead_hint">Hur långt i förväg en film från WebDAV, Jellyfin / Emby eller ett tillägg läses.\nMer tid hjälper om överföringshastigheten är långsam när man är långt från källan.</string>
+    <string name="set_osd_timeout">Tid innan fältet för spelaren döljs</string>
+    <string name="set_osd_timeout_hint">Bestämmer hur länge spelarens fält och knappar visas efter tryck på en tangent</string>
+    <string name="set_sub_from_picture">Ovanför bildens nederkant</string>
+    <string name="set_sub_from_picture_hint">Undertexternas höjd räknas från nederkanten av bilden för en film letterbox-format.\nInte skärmens = i bilden, inte i det svarta fältet</string>
+    <string name="set_episode_code">Avsnittens ordningsnummer</string>
+    <string name="set_episode_code_hint">Avsnitten ska numreras som 1×02 eller S01E02.</string>
+    <string name="cast_main">Huvudroller</string>
+    <string name="cast_full">Alla medverkande</string>
+    <string name="set_lyrics_synced">Enast synkroniserade låttexter</string>
+    <string name="set_lyrics_synced_hint">Texter på melodier från LRCLIB bara när de följer melodin rad för rad.</string>
+    <string name="set_photo_map">Storlek på kartan för fotografiet</string>
+    <string name="set_photo_map_hint">Kartan som INFO visar för ett fotografi</string>
+    <string name="set_photo_map_small">Liten</string>
+    <string name="set_photo_map_medium">Mellan</string>
+    <string name="set_photo_map_large">Stor</string>
 </resources>

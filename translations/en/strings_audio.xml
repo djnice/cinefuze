@@ -18,6 +18,7 @@
     <string name="audio_out_box_wraps">packed by the box</string>
     <string name="osd_bitstream">bitstream</string>
     <string name="osd_audio_delay">Audio delay</string>
+    <string name="osd_sub_delay">Subtitle delay</string>
     <string name="info_audio_out">Audio out</string>
     <string name="info_codec">Codec</string>
     <string name="info_channels">Channels</string>
@@ -28,4 +29,10 @@
     <string name="set_music_native_rate_hint">The music player sends 44.1, 96 and 192 kHz stereo to HDMI as it is (16 bit), not converted to 48 kHz. Off: 48 kHz, as before. From the next track.</string>
     <string name="set_zidoo_multichannel">Multichannel music on the Zidoo engine (experimental)</string>
     <string name="set_zidoo_multichannel_hint">A multichannel DSD file on a drive of the box (USB) goes to the Zidoo engine anyway; with this on, the other multichannel tracks (5.1 FLAC) too - it takes them only with Zidoo\'s own multichannel / SACD settings. Off: those play through Android (converted to PCM), as in Zidoo\'s music app with raw output.</string>
+    <string name="info_speakers">Speakers</string>
+    <string name="info_speakers_live">live · %d sounding</string>
+    <string name="info_speakers_bitstream">the track\'s; the amplifier renders them</string>
+    <string name="info_atmos_objects">%1$s bed + %2$d objects</string>
+    <string name="info_atmos_objects_only">%d objects</string>
+    <string name="info_atmos_complexity">complexity %d</string>
 </resources>

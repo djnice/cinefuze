@@ -14,13 +14,13 @@ This also works when CineFuze is not running: it starts and opens the item once 
 
 | Form | Example | What it is |
 |---|---|---|
-| Emby / Jellyfin item ID | `id=8f3c2a…` | A film or an episode of an Emby / Jellyfin source in CineFuze. |
+| Emby / Jellyfin item ID | `id=8f3c2a…` | A film or an episode of an Emby / Jellyfin source in CineFuze; from 2.0 also a TV show or one of its seasons (opens the show's page). |
 | `tmdb:<n>` | `id=tmdb:603` | A film by its TMDB ID. |
 | `tmdbtv:<n>` | `id=tmdbtv:1399` | A TV show by its TMDB ID (opens its page). |
 | CineFuze ID | `id=cf40908556829a` | Any file or TV show in the library, also from network shares and the box's drives. |
 
 The CineFuze ID stays the same as long as the file keeps its name and place. You find it in the library list:
-**Settings → Library → Export the library list** writes `CineFuze-library.csv`, with a **CineFuze ID** column for every
+**Settings → Backup and storage → Export the library list** writes `CineFuze-library.csv`, with a **CineFuze ID** column for every
 film and TV show.
 
 ### `do` – what to do
@@ -32,6 +32,8 @@ film and TV show.
 | `start` | Plays from the beginning. |
 | `play` | Plays from `t` seconds, e.g. `do=play&t=754.5`. Without `t`: like `resume`. |
 
+A TV show's or a season's ID opens the show's page whatever `do` says.
+
 ### `version` – one of several files
 
 For a film with several files (4K and 1080p, editions), `version=<n>` picks the n-th one as the film's page lists them
@@ -42,7 +44,8 @@ belong to it.
 ### `part` – one part of a film in parts
 
 For a film split into several files ("Part 1", "Part 2"), `part=<n>` opens or plays its n-th part (1 = the first). It
-can be combined with `version`.
+can be combined with `version`. From 2.0 this works for files on network shares and the box's drives too, not only for an
+Emby server's films.
 
 ### Examples
 
@@ -109,7 +112,8 @@ An example while an episode plays:
 - `id` is the file's CineFuze ID, `serverId` its Emby / Jellyfin item ID (empty for other sources), `showId` the show's
   CineFuze ID – all of them work with `cinefuze://open?id=…`.
 - `kind`: `movie`, `episode` or `video` (a trailer, an extra, a stream).
-- `hdr`: `SDR`, `HDR10`, `HDR10+`, `HLG` or `Dolby Vision`; `dolbyVision` the profile, e.g. `P7 FEL`.
+- `hdr`: `SDR`, `HDR10`, `HDR10+`, `HLG` or `Dolby Vision`; `dolbyVision` the profile, e.g. `P7 FEL`. A film with
+  both Dolby Vision and HDR10+ that plays as HDR10+ says `HDR10+`, with the file's profile in `dolbyVision`.
 
 The endpoint is read only and answers on the local network only while the setting is on.
 
@@ -164,8 +168,29 @@ data:
   command: 'am start -a android.intent.action.VIEW -d "cinefuze://control?do=seek&t={{ intro_end_seconds }}"'
 ```
 
+## Go to a page (CineFuze 2.0)
+
+The same `cinefuze://control` link opens a page of CineFuze, whichever page it shows – for a dashboard's buttons:
+
+| Request | What opens |
+|---|---|
+| `do=home` | The home screen; the Movies wall when the home screen is off. |
+| `do=settings` | The settings. |
+| `do=genre&name=Action` | The wall of a genre, by its name in your library (your own genres too). Its TV shows are on it as on the home screen's genre buttons (Settings → Home screen and menu → Genre buttons). |
+| `do=category&name=Kids` | A category or a list of your own, by its name or a part of it. |
+| `do=wall&name=recent` | A wall: `films`, `tv`, `recent`, `watching`, `uhd`, `3d`, `collections`, `videos`, `photos`, `music`, `folders`, `scenes`, `live` or `addons`. |
+
+If something is playing, it stops first (its resume point is kept). Write a space in a name as `%20`:
+
+```
+adb shell am start -a android.intent.action.VIEW -d "cinefuze://control?do=genre&name=Science%20Fiction"
+```
+
+The remote's yellow key (home screen) and blue key (settings) do the same from any page of CineFuze but the players and
+live TV.
+
 ## The box's screensaver
 
-`cinefuze://` requests end CineFuze's own screensaver first (Settings → Playback → screensaver, when it is the box's
+`cinefuze://` requests end CineFuze's own screensaver first (Settings → Screensaver and slideshow, when it is the box's
 screensaver too), so the page or the film asked for is on the screen. Another app's screensaver stays: the request is
 carried out behind it.

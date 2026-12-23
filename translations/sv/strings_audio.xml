@@ -19,6 +19,7 @@
     <string name="audio_out_box_wraps">paketeras av boxen</string>
     <string name="osd_bitstream">bitstream</string>
     <string name="osd_audio_delay">Ljudfördröjning</string>
+    <string name="osd_sub_delay">Undertextfördröjning</string>
     <string name="info_audio_out">Ljudutgång</string>
     <string name="info_codec">Kodek</string>
     <string name="info_channels">Kanaler</string>
@@ -29,4 +30,10 @@
     <string name="set_music_native_rate_hint">Musikspelaren skickar stereo i 44,1, 96 och 192 kHz oförändrat till HDMI (16 bitar), utan omvandling till 48 kHz. Av: 48 kHz som tidigare. Från nästa spår.</string>
     <string name="set_zidoo_multichannel">Flerkanalsmusik via Zidoo-motorn (experimentell)</string>
     <string name="set_zidoo_multichannel_hint">En flerkanals-DSD-fil på en enhet i boxen (USB) går ändå till Zidoo-motorn; påslaget även övriga flerkanalsspår (5.1 FLAC) – den tar dem bara med Zidoos egna flerkanals-/SACD-inställningar. Av: de spelas via Android (som PCM), som i Zidoos musikapp med raw-utgång.</string>
+    <string name="info_speakers">Högtalare</string>
+    <string name="info_speakers_live">live · %d ljuder</string>
+    <string name="info_speakers_bitstream">spårets; förstärkaren återger dem</string>
+    <string name="info_atmos_objects">%1$s-bädd + %2$d objekt</string>
+    <string name="info_atmos_objects_only">%d objekt</string>
+    <string name="info_atmos_complexity">komplexitet %d</string>
 </resources>

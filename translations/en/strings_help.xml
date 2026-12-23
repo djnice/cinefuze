@@ -4,16 +4,25 @@
     <!-- Settings: Library -->
     <string name="help_sources">Where your movies, TV shows, music and photos are: network shares (NAS, PC) and the box\'s own drives. Add a folder once, CineFuze scans it.</string>
     <string name="help_addons">Extra catalogs and streams from the internet: Stremio add-ons or CineFuze add-on files. They show in the Add-ons tab.</string>
-    <string name="help_tmdb_lang">Changing it downloads the titles, plots and posters of the whole library again, in the new language.</string>
+    <string name="help_tmdb_lang">Changing it downloads the titles, plots and posters of the whole library again, in the new language. Its country is the age ratings\' country.</string>
+    <string name="help_tmdb_server">Where TMDB\'s addresses are blocked: a mirror\'s or proxy\'s address (a host alone gets /3, for the images /t/p) and your own API key. Saving looks up the movies not found yet.</string>
     <string name="help_categories">Your own walls, such as Kids or Concerts, made of the sources you pick; each can have a tab of its own in the top menu.</string>
     <!-- Appearance -->
     <string name="help_layout">How the movies and TV shows walls look. Pick the one that suits your screen; you can change it back any time.</string>
     <string name="help_full_wall">More room for the posters: the top menu stays hidden until you press Up on the first row or Back.</string>
     <string name="help_group_collections">Keeps the movies wall shorter: the parts of a series take one tile instead of one tile each.</string>
+    <string name="help_sort_article">Leaves a title\'s leading article out of the title order and the A–Z row, as Kodi does: English The / A / An always, and those of the TMDB language (Le / La / Les / L\', Der / Die / Das, A / Az…). The library search ignores the article either way.</string>
+    <string name="help_local_nfo">Reads the .nfo files Kodi (or a media manager) keeps beside the files: a movie’s “&lt;file name&gt;.nfo” or “movie.nfo”, a show’s “tvshow.nfo”, an episode’s “&lt;file name&gt;.nfo”. A TMDB, IMDb or TVDB id in it identifies the title instead of its name; its title, sort title, year, plot, genres and rating are shown over TMDB’s. Without an id its own data is used, nothing is looked up. Changed files are read again at the next scan. Images beside them (poster.jpg, folder.jpg, fanart.jpg, “&lt;file name&gt;-poster.jpg”, “&lt;file name&gt;-fanart.jpg”) are the poster and background either way. Off: names and TMDB only.</string>
+    <string name="help_uhd_band">Shows at a glance on the wall which movies are 4K. The resolution is read from the file: a movie not examined yet gets no band.</string>
+    <string name="help_file_name">Shows the file\'s own name (a disc folder\'s name) on the movie page, under Technical details: which copy of the movie it is.</string>
     <string name="help_tabs">Hide the tabs you never use (Music or Photos, say) to keep the top menu short; your own categories can be shown here too.</string>
     <string name="help_ui_lang">The language of CineFuze\'s menus, whatever the box\'s own language is. The movie data\'s language is the TMDB language.</string>
     <!-- Playback -->
     <string name="help_fel_demo">For comparing: shows what the Dolby Vision FEL layer adds to the picture. Leave it off for normal watching.</string>
+    <string name="help_dtm">For projectors and screens that cannot reach HDR brightness. The box measures every picture (black bars and burned-in subtitles left out) and fits each scene to the screen: what fits stays 1:1, the highlights roll off instead of clipping, an HDR10 film\'s raised black is brought down. HDR10 and HDR10+ films (HDR10+ unless it is played as Dolby Vision); Dolby Vision (profile 7, 8) too. The picture controls: press INFO twice during the film.</string>
+    <string name="help_hdr10plus_dv">Plays HDR10+ movies as Dolby Vision: their HDR10+ brightness data becomes Dolby Vision metadata. For a TV without HDR10+ (LG, Sony).</string>
+    <string name="help_hybrid_hdr">A movie with both Dolby Vision and HDR10+. Dolby Vision: it goes to the TV without its HDR10+ data, so the TV shows Dolby Vision. HDR10+: it plays without Dolby Vision, the TV gets HDR10+. If the box knows that the TV has HDR10+ but no Dolby Vision, the movie plays as HDR10+ with either choice. A movie whose second layer (FEL) the box composes keeps Dolby Vision unless you choose HDR10+.</string>
+    <string name="help_picture_zoom">Fill: the picture covers the whole screen, its black bars (even ones inside the file) and what overhangs are cut off. Anamorphic: for a constant image height screen with an anamorphic lens, scope films (2.0:1 and wider) are stretched up by the lens\'s factor. Needs the film\'s seek preview images. Scope screen: for a projector zoomed out over a scope screen, every film is fitted into the screen\'s band across the middle of the picture, a scope film fills it and a 16:9 one is as high as it, nothing lands on the masking above and below. On the S928X the black bars are followed live, so an IMAX film\'s taller scenes open up as they come. With the scope screen the player\'s bar, panels and subtitles stay in the band too.</string>
     <string name="help_mvc_decoder">How 3D Blu-ray movies (MVC) are decoded on this box. Software is the default; switch if a 3D movie does not play well.</string>
     <string name="help_audio_lang">Pick your language and movies start with that audio track whenever the file has one.</string>
     <string name="help_sub_lang">Pick a language to get its subtitles from the start, or Off for no subtitles at all.</string>
@@ -21,8 +30,10 @@
     <string name="help_sub_size">Bigger subtitles for a seat far from the screen, or smaller ones that cover less of the picture.</string>
     <string name="help_sub_bg">A background behind the subtitle lines keeps them readable on bright scenes.</string>
     <string name="help_sub_color">The color of text subtitles (SRT and the like); some find yellow easier to read than white.</string>
+    <string name="help_ai_subs">English text subtitles (a file next to the movie, one loaded by hand or from OpenSubtitles, the movie\'s own SRT/ASS track) translated by Google\'s Gemini into the language chosen here while the movie plays: its row in the subtitle panel. A free API key is enough (aistudio.google.com/apikey): type it, or scan the QR code with your phone and paste it there. The lines translated once are kept for the next time.</string>
     <string name="help_iphone_dv">Only videos shot on an iPhone in Dolby Vision are affected; movies are not.</string>
     <string name="help_trickplay">The small pictures over the seek bar while you skip forward or back in a movie.</string>
+    <string name="help_debug_drops">For testing: the INFO panel counts the pictures the box dropped on the way to the screen since the last start or seek. Off: the row is not shown.</string>
     <string name="help_trailer_auto">On: a movie\'s page plays its trailer in the background, as streaming services do. Off: a quiet page.</string>
     <string name="help_trailer_volume">Turn it down if the trailers are too loud while you browse.</string>
     <string name="help_player">Which player plays your movies: CineFuze\'s own, or the Dune\'s built-in player with its own menus and settings.</string>
@@ -47,8 +58,10 @@
     <string name="help_restore_hidden">Brings back the movies and TV shows you hid from the walls.</string>
     <string name="help_live_playlists">Your IPTV playlists (M3U, Xtream Codes, One TV) for the Live TV tab.</string>
     <string name="help_auto_refresh">On: new and deleted files in this folder show on the walls by themselves, with no Refresh the library needed.</string>
+    <string name="help_source_move">The order the sources are listed in, here and in the Folders view: this one a place up or down.</string>
     <string name="help_category_only">On: the folder\'s movies and TV shows show only in the categories that use it (Kids, say), not on the main Movies, TV shows walls.</string>
     <string name="help_nfs_export">For Blu-ray folders and ISOs: the Dune\'s own Blu-ray player opens them over NFS. Empty: the share\'s name is used.</string>
+    <string name="help_jf_dune_share">This library\'s folder as the Dune reads it over the network - the folder Jellyfin keeps this library in (a library of several folders: the folder that holds them). Its Blu-ray folders and disc images then play in the Dune\'s own Blu-ray player, with or without the menu as Settings / Playback / Play on a disc says, from the next library refresh. An SMB address without a login uses the login of an SMB source of the same server. Empty: Jellyfin\'s stream, as before</string>
     <string name="help_browse_network">Finds the SMB servers (NAS, PC) on the network: open a folder and add it with its type of content.</string>
     <string name="help_browse_local">A USB drive or disk in the box: open a folder and add it with its type of content.</string>
     <string name="help_source_content">What the folder holds: movies, TV shows, other videos, photos or music. OK changes it.</string>
@@ -74,4 +87,17 @@
     <string name="help_live_type">M3U: a playlist address from your provider. Xtream Codes: a server with a user and a password. One TV: your One account.</string>
     <string name="help_live_epg">The program guide\'s address (XMLTV), if your provider gives it apart from the playlist.</string>
     <string name="help_live_test">Loads the channels once to check the address and the login, without adding the playlist.</string>
+    <string name="help_spoiler">No spoilers from a series you are still watching: the episodes ahead show their picture blurred until you watch or start them.</string>
+    <string name="help_rating_watched">When you give a movie your own rating, it is marked watched as well, so you need not do it separately. Off: the rating alone, for movies you rate without having seen them (or not to the end). TV shows are not marked.</string>
+    <!-- the library search page: shown while nothing is typed or found -->
+    <string name="help_search">Searches your own movies, TV shows, collections and albums by title, original title or artist; accents and a leading “The” do not matter. Down: the results, OK: a title\'s page, Back: the field, then the wall.</string>
+    <string name="help_home">On: a Home tab comes first in the menu and CineFuze starts on it – a large spotlight of what you\'re watching and what\'s new (the next one every 10 s, Left / Right steps through them), then rows: Watching, Recently added, New episodes, Collections, two tile rows of your choice, Top rated. Off: the menu as before.</string>
+    <string name="help_home_rows">Switch the home screen\'s rows on or off with OK and move them with Left / Right; an empty row is not shown.</string>
+    <string name="help_addon_official">Installs the add-on from Stremio\'s own server.</string>
+    <string name="help_live_public">Picks a country and adds its free channels from iptv-org\'s public list as an M3U playlist.</string>
+    <string name="help_lists">Favourites, Watch later and lists of your own: any movie or TV show in any of them, whatever folder it is in. A poster’s MENU (or a long OK) → Lists… puts it in, the green key puts it in Favourites. A title watched leaves Watch later. Each list can have a tab in the menu and a home tile.</string>
+    <string name="help_realtek_4k">Movies of any resolution (MKV, MP4, TS, Blu-ray folders and images) play with this Realtek player\'s own engine, as the Dune player plays them: smooth 4K at 23.976 Hz, TrueHD and DTS-HD MA sent to the amplifier as a bitstream, with the subtitle files next to the movie and the audio and subtitle delay. If it gives no picture, CineFuze\'s own player takes over. Off: CineFuze\'s own player, which can drop pictures with 4K here and sends TrueHD as PCM and DTS-HD as its DTS core.</string>
+    <string name="help_lyrics_online">When a track has no lyrics of its own, CineFuze asks lrclib.net, a free lyrics database, for them – only when you open the lyrics panel (MENU in the music player), and keeps them on the box. The track\'s artist, title, album and length are sent; nothing is written to your drives.</string>
+    <string name="help_music_own_tags">Your music library is built from the tags in the files (title, artist, album, album artist, track, disc, year) and from the pictures embedded in them or beside them (cover.jpg, folder.jpg …). CineFuze then looks up no cover, disc art or spelling of the names on the internet (MusicBrainz, fanart.tv, Discogs, iTunes, Deezer), and covers fetched earlier are not shown. An album you identify by hand keeps what you picked. Off: the internet\'s cover is shown first, and MusicBrainz\'s spelling gives back accents a tagger dropped.</string>
+    <string name="help_group_versions">Off: each file has its own poster, page and collection. One file can also be taken out from its page\'s menu.</string>
 </resources>

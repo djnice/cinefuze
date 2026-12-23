@@ -1,9 +1,9 @@
 # CineFuze translations
 
-The interface texts of CineFuze 1.3 as Android string resources:
+The interface texts of CineFuze 2.0 as Android string resources:
 
 - `en/` – the English source texts
-- `sv/` – Swedish (machine translated, to be reviewed)
+- `sv/` – Swedish (reviewed by @Cotignac)
 - `zh-CN/` – Simplified Chinese (machine translated, to be reviewed)
 
 Each folder has `strings.xml`, `strings_audio.xml` and `strings_help.xml`. To review a language, edit the text between

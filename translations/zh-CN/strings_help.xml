@@ -4,16 +4,25 @@
     <!-- Settings: Library -->
     <string name="help_sources">你的电影、剧集、音乐和照片所在位置：网络共享（NAS、电脑）和盒子自身的存储设备。文件夹只需添加一次，CineFuze 会自动扫描。</string>
     <string name="help_addons">来自互联网的更多目录和流：Stremio 插件或 CineFuze 插件文件。它们显示在“插件”标签页中。</string>
-    <string name="help_tmdb_lang">更改后，将以新语言重新下载整个媒体库的标题、简介和海报。</string>
+    <string name="help_tmdb_lang">更改后会以新语言重新下载整个媒体库的标题、简介和海报。其国家/地区决定年龄分级。</string>
+    <string name="help_tmdb_server">TMDB 地址被屏蔽时：填写镜像或代理地址（只填主机名会加上 /3，图片加上 /t/p）和自己的 API 密钥。保存后会重新查找尚未匹配的影片。</string>
     <string name="help_categories">你自己的海报墙，例如“儿童”或“演唱会”，由你选择的媒体源组成；每个都可以在顶部菜单中拥有独立标签页。</string>
     <!-- Appearance -->
     <string name="help_layout">电影和剧集海报墙的外观。选择适合你屏幕的一种；随时可以改回。</string>
     <string name="help_full_wall">为海报留出更多空间：顶部菜单保持隐藏，直到你在第一排按上或按返回。</string>
     <string name="help_group_collections">让电影海报墙更简洁：系列电影合并为一个图块，而不是每部一个。</string>
+    <string name="help_sort_article">标题开头的冠词不计入标题排序和 A–Z 栏，与 Kodi 相同：英语 The / A / An 始终忽略，另加 TMDB 语言的冠词（Le / La / Les / L\'、Der / Die / Das…）。资料库搜索无论如何都忽略冠词。</string>
+    <string name="help_local_nfo">读取 Kodi（或媒体管理工具）放在文件旁的 .nfo 文件：电影的“&lt;文件名&gt;.nfo”或“movie.nfo”，剧集的“tvshow.nfo”，单集的“&lt;文件名&gt;.nfo”。其中的 TMDB、IMDb 或 TVDB ID 代替名称来识别标题；其标题、排序标题、年份、简介、类型和评分优先于 TMDB 的数据。没有 ID 时使用其自身数据，不进行搜索。已更改的文件会在下次扫描时重新读取。旁边的图片（poster.jpg、folder.jpg、fanart.jpg、“&lt;文件名&gt;-poster.jpg”、“&lt;文件名&gt;-fanart.jpg”）无论如何都用作海报和背景。关闭：仅使用名称和 TMDB。</string>
+    <string name="help_uhd_band">在海报墙上一眼看出哪些影片是 4K。分辨率读取自文件：尚未分析的影片不显示横条。</string>
+    <string name="help_file_name">在影片页面的技术信息下显示文件本身的名称（光盘文件夹则显示文件夹名）：可以知道是哪一份影片拷贝。</string>
     <string name="help_tabs">隐藏从不使用的标签页（例如音乐或照片），让顶部菜单更简洁；你自己的分类也可以显示在这里。</string>
     <string name="help_ui_lang">CineFuze 菜单的语言，与盒子自身的语言无关。影片资料的语言由 TMDB 语言决定。</string>
     <!-- Playback -->
     <string name="help_fel_demo">用于对比：显示 Dolby Vision FEL 层为画面增加了什么。正常观看时请保持关闭。</string>
+    <string name="help_dtm">适用于达不到 HDR 亮度的投影机和显示器。盒子测量每一帧（不含黑边和内嵌字幕），将每个场景适配到屏幕：能容纳的部分保持 1:1，高光平滑过渡而不是截断，HDR10 影片抬高的黑位会被压低。HDR10 和 HDR10+ 影片（HDR10+ 未以 Dolby Vision 播放时）；也适用于 Dolby Vision（配置文件 7、8）。画面调节：观影时按两次 INFO。</string>
+    <string name="help_hdr10plus_dv">将 HDR10+ 影片按 Dolby Vision 播放：其 HDR10+ 亮度数据转换为 Dolby Vision 元数据。适用于不支持 HDR10+ 的电视（LG、Sony）。</string>
+    <string name="help_hybrid_hdr">同时带有杜比视界和 HDR10+ 的影片。杜比视界：去掉 HDR10+ 数据后发送给电视，电视显示杜比视界。HDR10+：不使用杜比视界播放，电视接收 HDR10+。如果盒子知道电视支持 HDR10+ 但不支持杜比视界，则无论选择哪一项，影片都以 HDR10+ 播放。盒子能合成第二层（FEL）的影片仍保持杜比视界，除非选择 HDR10+。</string>
+    <string name="help_picture_zoom">填满：画面覆盖整个屏幕，裁掉黑边（包括文件内的）和多出的部分。变形：用于恒定画面高度（CIH）幕布和变形镜头，宽银幕影片（2.0:1 及更宽）按镜头倍率拉伸。需要影片的拖动预览图。 宽银幕幕布：适用于放大投射到宽银幕幕布上的投影机，每部影片都放进画面中间的幕布条带内，宽银幕影片填满它，16:9 影片与它同高，上下遮幅上不会有画面。在 S928X 上实时跟随黑边，因此 IMAX 影片较高的场景出现时会随之展开。 使用宽银幕幕布时，播放器的控制栏、面板和字幕也保持在条带内。</string>
     <string name="help_mvc_decoder">此盒子上 3D 蓝光电影（MVC）的解码方式。默认为软件；如果 3D 电影播放不佳，请切换。</string>
     <string name="help_audio_lang">选择你的语言，只要文件中有该语言的音轨，电影就会以该音轨开始播放。</string>
     <string name="help_sub_lang">选择一种语言，从一开始就显示该语言的字幕；选择“关闭”则完全不显示字幕。</string>
@@ -21,8 +30,10 @@
     <string name="help_sub_size">离屏幕较远时可用更大的字幕，或用更小的字幕减少对画面的遮挡。</string>
     <string name="help_sub_bg">字幕下方的背景可让字幕在明亮场景中依然清晰可读。</string>
     <string name="help_sub_color">文本字幕（SRT 等）的颜色；有些人觉得黄色比白色更易阅读。</string>
+    <string name="help_ai_subs">英文文本字幕（影片旁的文件、手动或从 OpenSubtitles 加载的文件、影片自带的 SRT/ASS 轨道）在播放时由 Google Gemini 译成此处选择的语言：在字幕面板中选择对应行。免费 API 密钥即可（aistudio.google.com/apikey）：输入，或用手机扫描二维码后在手机上粘贴。已翻译的行会保存供下次使用。</string>
     <string name="help_iphone_dv">仅影响用 iPhone 拍摄的 Dolby Vision 视频；电影不受影响。</string>
     <string name="help_trickplay">在电影中快进或快退时，进度条上方显示的小预览图。</string>
+    <string name="help_debug_drops">用于测试：INFO 面板统计自上次开始或跳转以来盒子在送往屏幕途中丢弃的帧数。关闭：不显示该行。</string>
     <string name="help_trailer_auto">开启：电影页面会像流媒体服务一样在背景中播放预告片。关闭：页面保持安静。</string>
     <string name="help_trailer_volume">如果浏览时预告片声音太大，请调低。</string>
     <string name="help_player">用哪个播放器播放电影：CineFuze 自己的播放器，或 Dune 内置播放器（使用其自身的菜单和设置）。</string>
@@ -47,8 +58,10 @@
     <string name="help_restore_hidden">恢复你从海报墙上隐藏的电影和剧集。</string>
     <string name="help_live_playlists">用于“直播电视”标签页的 IPTV 播放列表（M3U、Xtream Codes、One TV）。</string>
     <string name="help_auto_refresh">开启：此文件夹中新增和删除的文件会自动反映在海报墙上，无需刷新媒体库。</string>
+    <string name="help_source_move">源在此处和文件夹视图中的排列顺序：把这个源上移或下移一位。</string>
     <string name="help_category_only">开启：此文件夹的电影和剧集只显示在使用它的分类中（例如“儿童”），不显示在主电影、剧集海报墙上。</string>
     <string name="help_nfs_export">用于蓝光文件夹和 ISO：Dune 自带的蓝光播放器通过 NFS 打开它们。留空：使用共享名称。</string>
+    <string name="help_jf_dune_share">此媒体库的文件夹在网络上供 Dune 读取的地址——即 Jellyfin 存放此媒体库的文件夹（多个文件夹时：包含它们的文件夹）。之后其中的蓝光文件夹和光盘镜像会在 Dune 自带的蓝光播放器中播放，是否带菜单按 设置 / 播放 / 光盘播放，从下次刷新媒体库起生效。不带登录信息的 SMB 地址会使用同一服务器的 SMB 来源的登录信息。留空：照旧使用 Jellyfin 的串流</string>
     <string name="help_browse_network">查找网络上的 SMB 服务器（NAS、电脑）：打开一个文件夹，并按内容类型添加。</string>
     <string name="help_browse_local">盒子上的 USB 存储或硬盘：打开一个文件夹，并按内容类型添加。</string>
     <string name="help_source_content">文件夹中的内容：电影、剧集、其他视频、照片或音乐。按 OK 更改。</string>
@@ -74,4 +87,16 @@
     <string name="help_live_type">M3U：服务商提供的播放列表地址。Xtream Codes：服务器加用户名和密码。One TV：你的 One 账户。</string>
     <string name="help_live_epg">节目指南的地址（XMLTV），如果服务商在播放列表之外单独提供。</string>
     <string name="help_live_test">加载一次频道以检查地址和登录信息，但不添加播放列表。</string>
+    <string name="help_spoiler">追剧不被剧透：尚未观看或开始播放的剧集，剧照会模糊显示。</string>
+    <string name="help_rating_watched">当你为影片打出自己的评分时，它也会被标记为已看，无需另外操作。关闭：只保存评分，适用于未看过（或未看完）就评分的影片。剧集不会被标记。</string>
+    <string name="help_search">在你自己的电影、剧集、合集和专辑中按标题、原标题或艺术家搜索；重音符号和开头的冠词不影响结果。下：结果，OK：打开页面，返回：先回到输入框，再回到海报墙。</string>
+    <string name="help_home">开启：菜单最前面出现“首页”标签，CineFuze 从这里启动——大幅焦点图显示正在观看和新加入的内容（每 10 秒切换下一个，左 / 右键可切换），下面是各行：正在观看、最近添加、新剧集、合集、两行自选磁贴、评分最高。关闭：菜单保持原样。</string>
+    <string name="help_home_rows">用 OK 开启或关闭首页的各行，用左 / 右键移动它们；空行不显示。</string>
+    <string name="help_addon_official">从 Stremio 自己的服务器安装此附加组件。</string>
+    <string name="help_live_public">选择一个国家/地区，并将 iptv-org 公开列表中的免费频道添加为 M3U 列表。</string>
+    <string name="help_lists">收藏、稍后观看和你自己的列表：任何电影或剧集都可以放进任意列表，无论在哪个文件夹。在海报上按 MENU（或长按 OK）→ 列表… 即可加入，绿色键加入收藏。看完的标题会离开稍后观看。每个列表都可以在菜单中有标签，在主页上有磁贴。</string>
+    <string name="help_realtek_4k">任意分辨率的影片（MKV、MP4、TS、蓝光文件夹和镜像）使用此 Realtek 播放器自带的引擎播放，与 Dune 播放器相同：23.976 Hz 下的 4K 也很流畅，TrueHD 和 DTS-HD MA 以源码送到功放，并支持影片旁的字幕文件以及音频和字幕延迟。若没有画面，则由 CineFuze 自己的播放器接手。关闭：使用 CineFuze 自己的播放器，它在这里播放 4K 时可能丢帧，并以 PCM 输出 TrueHD、以 DTS 核心输出 DTS-HD。</string>
+    <string name="help_lyrics_online">当曲目没有自带歌词时，CineFuze 会向免费歌词数据库 lrclib.net 查询——仅在你打开歌词面板（音乐播放器中按 MENU）时进行，并保存在盒子上。发送的是曲目的艺术家、标题、专辑和时长；不会向你的硬盘写入任何内容。</string>
+    <string name="help_music_own_tags">音乐库根据文件中的标签(标题、艺术家、专辑、专辑艺术家、曲目号、碟号、年份)以及内嵌或旁边的图片(cover.jpg、folder.jpg …)建立。此时 CineFuze 不在网上查找封面、碟面图或名称写法(MusicBrainz、fanart.tv、Discogs、iTunes、Deezer),之前下载的封面也不显示。手动识别的专辑保留你的选择。关闭:优先显示网上的封面,并由 MusicBrainz 的写法补回标签中丢失的重音符号。</string>
+    <string name="help_group_versions">关闭后每个文件都有自己的海报、页面和合集。也可以在页面菜单中单独拆分某个文件。</string>
 </resources>

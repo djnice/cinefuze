@@ -18,6 +18,7 @@
     <string name="audio_out_box_wraps">由盒子封装</string>
     <string name="osd_bitstream">直通</string>
     <string name="osd_audio_delay">音频延迟</string>
+    <string name="osd_sub_delay">字幕延迟</string>
     <string name="info_audio_out">音频输出</string>
     <string name="info_codec">编码</string>
     <string name="info_channels">声道</string>
@@ -28,4 +29,10 @@
     <string name="set_music_native_rate_hint">音乐播放器将 44.1、96 和 192 kHz 立体声原样（16 bit）输出到 HDMI，不转换为 48 kHz。关闭：48 kHz，与之前相同。下一首起生效。</string>
     <string name="set_zidoo_multichannel">多声道音乐使用 Zidoo 引擎（实验性）</string>
     <string name="set_zidoo_multichannel_hint">盒子本地存储（USB）上的多声道 DSD 文件始终交给 Zidoo 引擎；开启后，其他多声道曲目（5.1 FLAC）也交给它——仅在 Zidoo 自身的多声道 / SACD 设置允许时才会接收。关闭：这些曲目通过 Android 播放（转换为 PCM），与 Zidoo 音乐应用的 RAW 输出相同。</string>
+    <string name="info_speakers">扬声器</string>
+    <string name="info_speakers_live">实时 · %d 个发声</string>
+    <string name="info_speakers_bitstream">音轨所含；由功放渲染</string>
+    <string name="info_atmos_objects">%1$s 底层 + %2$d 个对象</string>
+    <string name="info_atmos_objects_only">%d 个对象</string>
+    <string name="info_atmos_complexity">复杂度 %d</string>
 </resources>
