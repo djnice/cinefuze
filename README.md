@@ -514,10 +514,10 @@ New in 2.0:
 
 | | |
 |---|---|
-| ![The speakers of a Dolby Atmos track](screenshots/2.0/speakers-atmos.jpg)<br><sub>The speakers on screen: the levels live, and a Dolby Atmos track's objects (the blue balls) where they are in the room</sub> | ![INFO panel with the speakers and the brightness](screenshots/2.0/info-atmos.jpg)<br><sub>The INFO panel with the speakers and the measured brightness, here a TrueHD Atmos bitstream with 13 objects</sub> |
+| ![The speakers of a Dolby Atmos track](screenshots/2.0/speakers-atmos.jpg)<br><sub>The speakers on screen: the levels live, and a Dolby Atmos track's objects (the blue balls) where they are in the room</sub> | ![INFO panel with the speakers and the brightness](screenshots/2.0/info-atmos.jpg)<br><sub>The INFO panel with the speakers and the measured brightness: TrueHD Atmos with 13 objects, and an HDR10 scene of about 600 nits fitted to a 100-nit screen</sub> |
 | ![Dynamic tone mapping](screenshots/2.0/tone-mapping.jpg)<br><sub>Dynamic tone mapping: the scene's brightness, the target, and the picture controls (INFO twice)</sub> | ![Settings, Picture](screenshots/2.0/settings-picture.jpg)<br><sub>Settings → Picture: the video processor's settings</sub> |
 
-<sub>The box's screen capture leaves out the video plane: the movie plays where the pictures are black.</sub>
+<sub>The box's screen capture leaves out the video plane; the movie frame behind the panels is added from the same file, at about the same moment.</sub>
 
 New in 1.7.2:
 
