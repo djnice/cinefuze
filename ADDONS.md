@@ -127,8 +127,8 @@ The catalog row contains, in order:
 2. one chip per browsable catalog (two catalogs with the same name get their type added: *Popular · Movies*,
    *Popular · Series*);
 3. **Genre: …** or **Year: …**, if the selected catalog has a `genre` extra with options. The label is
-   *Year* when every option is a four-digit number. OK opens a list of the options, with **All** at the top
-   unless the genre is required.
+   *Year* when every option is a four-digit number, or the extra's own `label` (4.2, CineFuze 2.0.3+). OK
+   opens a list of the options, with **All** at the top unless the genre is required.
 
 The catalog row is left out when the add-on has a single catalog and no search. Catalogs whose `available`
 check fails (a catalog that needs an account flag, see 13.1) are hidden. The status text at the right shows
@@ -237,6 +237,7 @@ and the item's id starts with one of its id prefixes (or it has none).
 | `name` | The chip's text; defaults to `id`. |
 | `posterShape` | `landscape` gives the live wall; anything else (`poster`, `square`, none) the poster wall. |
 | `extra` | Objects `{"name", "isRequired", "options"}`. Supported names: `skip`, `search`, `genre`. Other extras are ignored, but a required one makes the catalog not browsable. |
+| `label` (in a `genre` or `year` extra) | A CineFuze extension (2.0.3+), ignored by Stremio: the chip's own label instead of *Genre* / *Year*. A text, `"label": "Service"`, or one per language, `"label": {"en": "Service", "sv": "Tjänst"}`: the interface language's, else the `en` one, else the first. |
 | `genres` | Old form of the `genre` options; used when the `genre` extra has no `options`. |
 | `extraSupported` | Old form: each name is added as a non-required extra. (`extraRequired` is not read.) |
 
@@ -689,6 +690,7 @@ by CineFuze by the items' `name` in the user's TMDB language: without a leading 
 "Der", …, as the library's lists) and without quotes before the first letter. The sorted list is kept for
 30 minutes per catalog, genre and language. Needs CineFuze 1.7.2 or later; an older CineFuze pages through
 the API's own order, so give the URL the closest order the API has (`sort_by=original_title.asc` for TMDB).
+A list catalog (section 9) takes the same `params` from CineFuze 2.0.3 on; an older one shows it in the API's order.
 
 ```json
 {"type": "movie", "id": "abc", "name": "A-Z", "extra": [{"name": "skip"}, {"name": "genre", "options": ["Comedy"]}],
@@ -746,7 +748,8 @@ Some sites have no paged listing, only a page made of several lists ("rows", "ri
 
 A list's pages are fetched from `firstPage` in steps of `pageStep` until `maxPages`, an error, an answer
 without the `items` array, or an empty array. Up to six lists are fetched at a time. Items with the same id
-appear once. Searches are not supported in list catalogs, and a `skip` beyond 0 returns nothing.
+appear once. Searches are not supported in list catalogs, and a `skip` beyond 0 returns nothing. With `"order": "name"`
+(or `"name.desc"`) in the catalog's `params` the items come sorted by name (8.3, CineFuze 2.0.3+).
 
 `enrich`: `url` (a template or an array of templates, filled from the card) is fetched for each item and
 `releaseInfo` (a template) is filled from that answer, replacing the item's `releaseInfo`. When the call

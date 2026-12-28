@@ -12,7 +12,14 @@ player under CineFuze's controls.
 
 ![Movies wall](screenshots/movies.jpg)
 
-> **New in CineFuze 2.0.2 – Christmas Edition:** **tone mapping of Dolby Vision** movies with right blacks, shadows and
+> **New in CineFuze 2.0.3:** movies from a **NAS** ride out short network stalls, wait for a
+> connection that drops and go on from the same place, and stay in the library when the NAS fails to answer for a moment;
+> on **Zidoo** players Dolby Vision FEL movies hardly lose pictures with the Dolby Vision output; on **Realtek** players
+> Blu-ray discs show their **forced subtitles**; Avatar's **3D Blu-ray** image plays, with a "3D output: Always" setting
+> for TVs behind a splitter; **tone mapping** switched on and off during a movie; the technical details of **WebDAV**
+> movies and the real audio tracks of discs; free and ad-supported services under "Streaming on".
+>
+> **CineFuze 2.0.2 – Christmas Edition:** **tone mapping of Dolby Vision** movies with right blacks, shadows and
 > highlights, and it stays on when the TV is switched to another input and back; on **Zidoo** players no pictures are
 > lost when a subtitle changes, and FEL movies stay in 4K; the live black bar detection follows **IMAX scenes** sooner;
 > **Blu-ray folders and ISO files** with full details on the INFO panel; the speaker and tone mapping cards no longer
@@ -363,14 +370,17 @@ firmware loads (Realtek plays 3D without one).<br>
     every picture and fits each scene to your screen – what fits stays as it is, the highlights roll off instead of
     clipping. To SDR or HDR10, with a target of 100 to 1000 nits in steps of 10; for HDR10, HDR10+ and Dolby Vision
     profile 7 and 8 movies, the enhancement layer kept.
-  - **Picture controls** while the movie plays: with the tone mapping on, a second press of INFO brings up brightness,
-    highlights, shadows, highlight whitening, peak protection and reaction; the INFO panel shows the measured brightness.
+  - **Picture controls** while the movie plays: a second press of INFO brings up brightness, highlights, shadows,
+    highlight whitening, peak protection and reaction, and switches the tone mapping itself on and off (for a disc image
+    or a DVD from its next start); the INFO panel shows the measured brightness.
   - **Black bars followed live**, so an IMAX movie's taller scenes open up as they come. **Picture size:** fill the
     screen, an anamorphic lens (1.33× or 1.25×) or a **scope screen** (2.40, 2.35, 2.20 or 2.00:1) that every movie is
     fitted into, with the player's bar, panels and subtitles inside it. Other boxes have the picture size too, there the
     bars are found in the movie's seek preview images.
   - **Subtitles that follow the scene:** a pale tint of its main color, and dimmer lines in dark scenes (text subtitles).
-- **3D Blu-ray (MVC)** in frame packing for 3D projectors and TVs (MKV / MK3D, m2ts, SSIF).
+- **3D Blu-ray (MVC)** in frame packing for 3D projectors and TVs (MKV / MK3D, m2ts, SSIF). On a display that reports no
+  3D the movie plays in 2D, and CineFuze says so at its start; with "3D output: Always" (Settings → Picture) it goes out
+  in 3D anyway, for a TV or projector whose 3D is hidden by a splitter, a switch or a receiver.
 - **Audio as an HDMI bitstream:** Dolby TrueHD / Atmos, DTS-HD MA / DTS:X, E-AC-3, AC-3, DTS – per format, only what
   the receiver takes.
 - **The speakers on screen:** press INFO during a movie and a card shows its speakers in a 3D room with their level bars,
@@ -395,7 +405,11 @@ firmware loads (Realtek plays 3D without one).<br>
 - **Player bar:** hidden 3 to 30 seconds after the last key, as you set it; a seek shows the bar alone. It can be kept
   within the movie's picture, off the black bars – also those inside a UHD Blu-ray's 16:9 picture.
 - **Read-ahead over HTTP:** how far ahead a movie from WebDAV, Jellyfin / Emby or an add-on is read, automatic or 3 to 30
-  seconds, for slow lines.
+  seconds, for slow lines. From an SMB or NFS share up to 64 MB is read ahead by itself (32 MB on a box with 2 GB of
+  memory).
+- **A lost connection does not end the movie:** when the NAS or the network drops out, CineFuze looks for the movie for up
+  to five minutes and goes on from the same place. (Library movies and episodes over SMB and NFS; not over WebDAV, and
+  not for 3D discs, DVDs, Blu-ray menus and add-on streams.)
 - **Blu-ray folders and ISO images:** you choose how a disc starts – with its menu in the player's own Blu-ray player
   (HDMV and BD-J; when the main movie starts, CineFuze takes over, over SMB or NFS), or without the menu, straight into
   the main movie in CineFuze; a movie can resume without the menu too. A 3D Blu-ray's Java (BD-J) menu can be played by
@@ -435,6 +449,7 @@ firmware loads (Realtek plays 3D without one).<br>
 - **Forced subtitles:** a forced subtitle of the audio's language comes on by itself, as in Kodi; a Blu-ray track
   whose forced captions are flagged inside the full track gets a "forced captions only" entry of its own. A Blu-ray
   played without its menu shows the forced captions of its first subtitle track by itself while you have picked none.
+  On Realtek players too (not on the Zappiti 4K HDR series), from a drive or an SMB share with a login.
 - Subtitle files next to the movie (`Movie.hu.srt`, a `Subs` folder) are found by themselves; any file can be loaded
   from the network (SMB) or the box's drives while the movie plays, in its language's usual code page when it is not
   UTF-8.
@@ -512,7 +527,7 @@ firmware loads (Realtek plays 3D without one).<br>
   the refresh rate follows Android's "match content frame rate" setting.
 - Zappiti 4K HDR series (Android 6, RTD1295: Zappiti One, Duo, Mini 4K HDR) – experimental: install
   `CineFuze-<version>-zappiti-android6.apk` from the latest release that has one (now
-  [2.0.2](https://github.com/djnice/cinefuze/releases/tag/v2.0.2); the main APK needs Android 7). Movies play in the box's own
+  [2.0.3](https://github.com/djnice/cinefuze/releases/tag/v2.0.3); the main APK needs Android 7). Movies play in the box's own
   Realtek player with frame rate and HDR switching; Blu-ray menus in the box's own navigation or, from a NAS share,
   in CineFuze's player (BD-J too); DVD folders and images with their menus. No Dolby Vision or HDR10+ on this chip
   (they play in HDR10). Tested on a Zappiti Mini 4K HDR.
@@ -599,8 +614,8 @@ The APK is under [Releases](https://github.com/djnice/cinefuze/releases). Instal
 
 | File | For |
 |---|---|
-| `CineFuze-2.0.2-armeabi-v7a.apk` | every player but the Zappiti 4K HDR series |
-| `CineFuze-2.0.2-zappiti-android6.apk` | the Zappiti 4K HDR series (Android 6: Zappiti One, Duo, Mini 4K HDR) – experimental |
+| `CineFuze-2.0.3-armeabi-v7a.apk` | every player but the Zappiti 4K HDR series |
+| `CineFuze-2.0.3-zappiti-android6.apk` | the Zappiti 4K HDR series (Android 6: Zappiti One, Duo, Mini 4K HDR) – experimental |
 
 - **Updates (from 1.0):** at its start CineFuze looks for a newer release here and offers it with its changelog;
   Settings → About shows the version and checks by hand. The first time, Android asks you to allow CineFuze to install
